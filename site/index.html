@@ -141,6 +141,8 @@
 <script defer src="/gremlin.js"></script>
 <script defer src="/share.js"></script>
 <script defer src="/play.js"></script>
+<script defer src="/bands.js"></script>
+<script defer src="/waitlist.js"></script>
 </head>
 <body class="home">
 
@@ -156,7 +158,7 @@
     <h1 id="hero-title">Your Tamagotchi died in 1998. This one holds <span class="mark orange">a grudge.</span></h1>
     <p class="lede">A pocket pet for grown-ups. Feed it, pet it, play four tiny games. Forget about it and it won't die. It will just get furious.</p>
     <p class="cta"><a class="store has-peek" href="https://apps.apple.com/app/id6816104570"><span class="peek" data-gremlin="head"></span><span class="store-small">Download on the</span><span class="store-big">App Store</span></a></p>
-    <p class="fine">For iPhone. No account. No ads. No tracking.</p>
+    <p class="fine">For iPhone. No account. No ads. No tracking. <a href="#android">On Android? Join the waitlist.</a></p>
   </div>
   <div class="hero-art">
     <span class="blob" aria-hidden="true"></span>
@@ -192,11 +194,11 @@
       <h2>Pet it till it <span class="mark yellow">giggles.</span></h2>
       <p>Rub its fuzzy head, feed it a snack, tuck it in when it gets sleepy. Every bit of care earns points, and it naps on its own when it's had enough of you.</p>
     </div>
-    <div class="phone tilt-l"><img src="/img/feeding.webp" alt="Feeding time: the gremlin grins with its eyes shut and a speech bubble says gone. mysterious. The score has climbed to 1,265." width="640" height="1391" loading="lazy"></div>
+    <div class="phone tilt-l mini-phone" data-mini="feed"><div class="screen mini" role="group" aria-label="Try it: feed the gremlin."><div class="score"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.8 6.2 6.8.7-5.1 4.6 1.5 6.7L12 17.2l-6 3.5 1.5-6.7-5.1-4.6 6.8-.7z" fill="#FFD46B" stroke="#FFD46B" stroke-width="2" stroke-linejoin="round"/></svg><span class="score-n">1,248</span></div><p class="bubble" aria-live="polite"></p><button class="pet-zone" type="button" aria-label="Pet it"><span class="hat" aria-hidden="true"></span><span data-gremlin="full"></span></button><div class="mini-actions"><button class="mini-btn" type="button" data-act="feed">Feed it</button></div><span class="home-ind" aria-hidden="true"></span></div><span class="try" aria-hidden="true">try it</span></div>
   </div>
 
   <div class="band band-yellow">
-    <div class="phone tilt-r"><img src="/img/scoreboard.webp" alt="The home screen scoreboard: 1,248 points, with plus 78 and minus 10 for today, above the wide-eyed gremlin." width="640" height="1391" loading="lazy"></div>
+    <div class="phone tilt-r mini-phone" data-mini="poke"><div class="screen mini" role="group" aria-label="Try it: poke the gremlin and watch the score."><div class="score"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.8 6.2 6.8.7-5.1 4.6 1.5 6.7L12 17.2l-6 3.5 1.5-6.7-5.1-4.6 6.8-.7z" fill="#FFD46B" stroke="#FFD46B" stroke-width="2" stroke-linejoin="round"/></svg><span class="score-n">1,248</span></div><p class="bubble" aria-live="polite"></p><button class="pet-zone" type="button" aria-label="Poke it"><span class="hat" aria-hidden="true"></span><span data-gremlin="full"></span></button><div class="mini-actions"><button class="mini-btn" type="button" data-act="poke">Poke it</button></div><span class="home-ind" aria-hidden="true"></span></div><span class="try" aria-hidden="true">try it</span></div>
     <div class="band-copy">
       <p class="kicker">02 · Points</p>
       <h2>Poke it too much? It <span class="mark">keeps score.</span></h2>
@@ -213,14 +215,11 @@
       <h2>Four tiny games. <span class="mark">Big bragging</span> rights.</h2>
       <p>Snack toss, sock tug, cushion hunt and Copycat Dance, where it dances and you copy the moves. Quick rounds, real points, and a gremlin that is very smug when it wins.</p>
     </div>
-    <div class="duo">
-      <div class="phone"><img src="/img/snack-toss.webp" alt="Snack toss: tap to toss a cookie up to the gremlin." width="640" height="1391" loading="lazy"></div>
-      <div class="phone"><img src="/img/round-won.webp" alt="Round won: a grinning gremlin card with plus 26 points." width="640" height="1391" loading="lazy"></div>
-    </div>
+    <div class="phone tilt-l mini-phone" data-mini="toss"><div class="screen mini" role="group" aria-label="Try it: toss snacks to the gremlin."><div class="score"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.8 6.2 6.8.7-5.1 4.6 1.5 6.7L12 17.2l-6 3.5 1.5-6.7-5.1-4.6 6.8-.7z" fill="#FFD46B" stroke="#FFD46B" stroke-width="2" stroke-linejoin="round"/></svg><span class="score-n">1,248</span></div><p class="bubble" aria-live="polite"></p><button class="pet-zone" type="button" aria-label="Pet it"><span class="hat" aria-hidden="true"></span><span data-gremlin="full"></span></button><div class="mini-actions"><button class="mini-btn" type="button" data-act="toss">Toss a snack</button></div><span class="home-ind" aria-hidden="true"></span></div><span class="try" aria-hidden="true">try it</span></div>
   </div>
 
   <div class="band band-midnight">
-    <div class="phone tilt-r"><img src="/img/mischief.webp" alt="A mischief event: a bubble above the gremlin says Up to something…" width="640" height="1391" loading="lazy"></div>
+    <div class="phone tilt-r mini-phone" data-mini="mischief"><div class="screen mini" role="group" aria-label="Try it: catch the gremlin up to something."><div class="score"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.8 6.2 6.8.7-5.1 4.6 1.5 6.7L12 17.2l-6 3.5 1.5-6.7-5.1-4.6 6.8-.7z" fill="#FFD46B" stroke="#FFD46B" stroke-width="2" stroke-linejoin="round"/></svg><span class="score-n">1,248</span></div><p class="bubble" aria-live="polite"></p><button class="prop" type="button" aria-label="It found something"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2h6v9l4 5a3.5 3.5 0 0 1-5.5 4.3L7.4 14A3 3 0 0 1 8 11Z" fill="#fff"/><path d="M8 5h6" stroke="#FF7A2F" stroke-width="2"/></svg></button><button class="pet-zone" type="button" aria-label="Pet it"><span class="hat" aria-hidden="true"></span><span data-gremlin="full"></span></button><div class="mini-actions"><button class="mini-btn" type="button" data-act="let">Let it</button><button class="mini-btn" type="button" data-act="stop">Stop it</button></div><span class="home-ind" aria-hidden="true"></span></div><span class="try" aria-hidden="true">try it</span></div>
     <div class="band-copy">
       <p class="kicker">04 · Mischief</p>
       <h2>It's up to <span class="mark yellow">something…</span></h2>
@@ -234,7 +233,7 @@
       <h2>Dress your <span class="mark yellow">menace.</span></h2>
       <p>Hats, neckwear, backgrounds and tug socks. Fill your weekly stamp card, unlock more, then share a card of your little monster looking its absolute best.</p>
     </div>
-    <div class="phone tilt-l"><img src="/img/wardrobe.webp" alt="The wardrobe: the gremlin on an orange backdrop above tabs for hats, neckwear, backgrounds and tug socks." width="640" height="1391" loading="lazy"></div>
+    <div class="phone tilt-l mini-phone" data-mini="wardrobe"><div class="screen mini" role="group" aria-label="Try it: dress the gremlin."><div class="score"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.8 6.2 6.8.7-5.1 4.6 1.5 6.7L12 17.2l-6 3.5 1.5-6.7-5.1-4.6 6.8-.7z" fill="#FFD46B" stroke="#FFD46B" stroke-width="2" stroke-linejoin="round"/></svg><span class="score-n">1,248</span></div><p class="bubble" aria-live="polite"></p><button class="pet-zone" type="button" aria-label="Pet it"><span class="hat" aria-hidden="true"></span><span data-gremlin="full"></span></button><div class="mini-actions"><button class="mini-btn" type="button" data-act="crown">Crown</button><button class="mini-btn" type="button" data-act="party">Party hat</button><button class="mini-btn" type="button" data-act="leaf">Leaf</button><button class="mini-btn" type="button" data-act="none">None</button></div><span class="home-ind" aria-hidden="true"></span></div><span class="try" aria-hidden="true">try it</span></div>
   </div>
 </section>
 
@@ -287,6 +286,18 @@
       <p>Yes. Everything works without an internet connection. Only buying or restoring Midnight Snack needs to reach the App Store.</p>
     </div>
   </div>
+</section>
+
+<section class="android" id="android" aria-labelledby="android-title">
+  <h2 id="android-title">On Android? <span class="mark yellow">It’s coming.</span></h2>
+  <p>Leave your email and we’ll send one message when Little Menace lands on Google Play. Nothing else, ever.</p>
+  <form class="waitlist-form" action="/api/waitlist" method="post">
+    <label class="sr-only" for="waitlist-email">Email</label>
+    <input id="waitlist-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com" maxlength="254">
+    <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="submit">Tell me</button>
+    <p class="waitlist-note" role="status" aria-live="polite"></p>
+  </form>
 </section>
 </main>
 
