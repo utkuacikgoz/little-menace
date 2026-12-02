@@ -13,8 +13,11 @@ module.exports = async (req, res) => {
   if (body.website) return done(200, true);
   const email = String(body.email || '').trim().toLowerCase();
   if (!EMAIL.test(email)) return done(400, false, 'That email doesn’t look right.');
-  const url = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL;
-  const token = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
+  // Vercel may add a custom prefix to the Upstash keys, so accept any.
+  const env = process.env;
+  const pick = (re) => env[Object.keys(env).find((k) => re.test(k) && env[k])];
+  const url = env.KV_REST_API_URL || env.UPSTASH_REDIS_REST_URL || pick(/_(KV_REST_API|REDIS_REST)_URL$/);
+  const token = env.KV_REST_API_TOKEN || env.UPSTASH_REDIS_REST_TOKEN || pick(/_(KV_REST_API|REDIS_REST)_TOKEN$/);
   if (!url || !token) return done(503, false, 'The waitlist isn’t open yet. Try again soon.');
   try {
     const r = await fetch(url, {
