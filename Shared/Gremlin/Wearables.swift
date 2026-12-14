@@ -56,6 +56,8 @@ struct Wearables: View {
                 .offset(y: 1)
             }
             .offset(y: 16)
+        case "bobble":
+            WinterHat()
         case "starclip":
             ZStack {
                 Capsule().fill(Color(hex: 0x9A6A00)).frame(width: 22, height: 5).rotationEffect(.degrees(-20)).offset(x: -4, y: 12)

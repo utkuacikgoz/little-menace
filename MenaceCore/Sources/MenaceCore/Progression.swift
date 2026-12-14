@@ -44,7 +44,7 @@ public enum ChallengeKind: String, CaseIterable, Sendable {
 
 public enum Discovery: String, CaseIterable, Sendable {
     case firstBite, firstNap, firstTugWin, perfectToss, firstTryFind, nightOwl
-    case menace, softie, fullCard, regular
+    case menace, softie, fullCard, regular, firstSnow
 
     public var symbol: String {
         switch self {
@@ -58,6 +58,7 @@ public enum Discovery: String, CaseIterable, Sendable {
         case .softie: return "heart.fill"
         case .fullCard: return "seal.fill"
         case .regular: return "house.fill"
+        case .firstSnow: return "snowflake"
         }
     }
 
@@ -73,6 +74,7 @@ public enum Discovery: String, CaseIterable, Sendable {
         case .softie: return "Turned soft"
         case .fullCard: return "Seven stamps in a week"
         case .regular: return "Visited on five days"
+        case .firstSnow: return "Saw the first snow"
         }
     }
 
@@ -89,6 +91,7 @@ public enum Discovery: String, CaseIterable, Sendable {
         case .softie: return "Stop its mischief. Often."
         case .fullCard: return "Get a stamp all 7 days of a week."
         case .regular: return "Visit on 5 different days."
+        case .firstSnow: return "Visit between 15 December and 6 January."
         }
     }
 
@@ -105,6 +108,7 @@ public enum Discovery: String, CaseIterable, Sendable {
         case .softie: return "What if you always said no?"
         case .fullCard: return "Every day. All week."
         case .regular: return "Keep coming back."
+        case .firstSnow: return "Come back when it snows."
         }
     }
 }
@@ -120,5 +124,7 @@ public enum GameEvent: Equatable, Sendable {
     case stamp(gold: Bool)
     case stampBonus
     case weeklyGift(String)
+    /// The free winter hat, given on the first visit of the winter event.
+    case seasonGift(String)
     case autoWoke
 }

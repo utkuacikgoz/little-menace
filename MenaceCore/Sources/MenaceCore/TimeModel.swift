@@ -28,6 +28,16 @@ public struct DayClock: Sendable {
     }
 
     public func hour(_ date: Date) -> Int { calendar.component(.hour, from: date) }
+
+    /// Screenshot tours only: true or false pins the season instead of reading the date.
+    public var forceWinter: Bool?
+
+    /// The winter event: 15 December to 6 January, in the player's own time zone, every year.
+    public func isWinter(_ date: Date) -> Bool {
+        if let forceWinter { return forceWinter }
+        let c = calendar.dateComponents([.month, .day], from: date)
+        return (c.month == 12 && (c.day ?? 0) >= 15) || (c.month == 1 && (c.day ?? 99) <= 6)
+    }
 }
 
 public enum TimeModel {

@@ -75,6 +75,12 @@ public struct Game: Sendable {
             state.counters.visitDays += 1
             if state.counters.visitDays >= 5 { discover(.regular, now: now, events: &events) }
         }
+        if days.isWinter(now) {
+            if state.wardrobe.earned.insert(Catalog.winterGift).inserted {
+                events.append(.seasonGift(Catalog.winterGift))
+            }
+            discover(.firstSnow, now: now, events: &events)
+        }
         // Hunger is charged per whole hour spent hungry.
         let hungryHours = Int(state.points.hungryHours)
         if hungryHours > 0 {

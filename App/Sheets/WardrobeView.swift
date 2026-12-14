@@ -56,6 +56,7 @@ struct WardrobeView: View {
         switch item.source {
         case .level(let n): note = "Unlocks at level \(n)"
         case .weeklyGift: note = "A weekly gift: 5 stamps in a week"
+        case .season: note = "A winter gift: visit between 15 December and 6 January"
         default: return
         }
         lockNote = note
@@ -254,6 +255,8 @@ struct WardrobeView: View {
                 Text("\(n)").font(.system(.caption, design: .rounded).weight(.heavy))
             case .weeklyGift:
                 Image(systemName: "gift.fill").font(.caption.weight(.bold))
+            case .season:
+                Image(systemName: "snowflake").font(.caption.weight(.bold))
             case .collection:
                 Image(systemName: "sparkles").font(.caption.weight(.bold))
             case .starter:
@@ -277,6 +280,7 @@ struct WardrobeView: View {
             switch item.source {
             case .level(let n): label += ", unlocks at level \(n)"
             case .weeklyGift: label += ", weekly stamp gift"
+            case .season: label += ", winter gift"
             case .collection: label += ", in the Midnight Snack collection"
             case .starter: break
             }

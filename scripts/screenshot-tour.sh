@@ -56,11 +56,9 @@ elif [ "$PART" = new ]; then
     local S=$1 N=$2; shift 2
     for V in A B C D; do shot "$PM" "v-$N-$V" -LMVariant "$S$V" "$@"; done
   }
-  # Final check of the owner's picks: S32C hot spots with today's favourite, S33D diary under the rap sheet, S34C moving card.
-  shot "$PM" f-S32-chin -LMScreen pet -LMPetZone chin -LMFavourite chin
-  shot "$PM" f-S32-belly -LMScreen pet -LMPetZone belly -LMFavourite chin
-  shot "$PM" f-S33-diary -LMScreen diary
-  shot "$PM" f-S34-share -LMScreen share
+  # 1.0.4 winter event: S35 the home screen in winter, S36 the free winter hat.
+  abcd S35 winter -LMScreen winter -LMSeason winter -LMHat bobble
+  abcd S36 hat -LMScreen winter -LMSeason winter -LMHat bobble
 elif [ "$PART" = a ]; then
   shot "$PM" 01-home -LMScreen home
   shot "$PM" 02-name-prompt -LMScreen namePrompt

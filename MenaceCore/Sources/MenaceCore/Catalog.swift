@@ -8,6 +8,8 @@ public enum ItemSource: Equatable, Sendable {
     case starter
     case level(Int)
     case weeklyGift
+    /// Given free on the first visit of a seasonal event, then kept for good.
+    case season
     case collection(String) // StoreKit product ID
 }
 
@@ -56,6 +58,7 @@ public enum Catalog {
         Item(id: "bell", slot: .neck, name: "Bell", source: .weeklyGift),
         Item(id: "scarf", slot: .neck, name: "Scarf", source: .level(3)),
         Item(id: "bow", slot: .hat, name: "Bow", source: .weeklyGift),
+        Item(id: "bobble", slot: .hat, name: "Bobble Hat", source: .season),
         // Midnight Snack collection (paid, previewable).
         Item(id: "nightcap", slot: .hat, name: "Nightcap", source: .collection(midnightProductID)),
         Item(id: "moon", slot: .neck, name: "Moon Charm", source: .collection(midnightProductID)),
@@ -91,6 +94,9 @@ public enum Catalog {
     /// Weekly gifts rotate by ISO week so every player sees the same one in a given week.
     public static let weeklyGiftRotation = ["crown", "bell", "bow"]
 
+    /// The winter event's free hat.
+    public static let winterGift = "bobble"
+
     public static func item(_ id: String) -> Item? { items.first { $0.id == id } }
     public static func items(in slot: Slot) -> [Item] { items.filter { $0.slot == slot } }
 
@@ -98,7 +104,7 @@ public enum Catalog {
         switch item.source {
         case .starter: return true
         case .level(let n): return state.level >= n || state.wardrobe.earned.contains(item.id)
-        case .weeklyGift: return state.wardrobe.earned.contains(item.id)
+        case .weeklyGift, .season: return state.wardrobe.earned.contains(item.id)
         case .collection(let product): return entitlements.contains(product)
         }
     }

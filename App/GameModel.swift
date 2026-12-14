@@ -76,6 +76,18 @@ final class GameModel {
 
     var state: PetState { game.state }
 
+    /// The winter event is on (15 December to 6 January).
+    var isWinter: Bool { game.days.isWinter(now) }
+
+    /// S35 option D: a snowball the gremlin threw at the screen.
+    var snowSplat = false
+
+    func wipeSnow() {
+        snowSplat = false
+        haptics.play(.thud, intensity: 0.4)
+        showLine("rematch. I have more.")
+    }
+
     init() {
         #if DEBUG
         // UI tests: `-LMReset YES` starts from a fresh the gremlin.
@@ -83,6 +95,7 @@ final class GameModel {
         #endif
         let (loaded, _) = store.load(now: Date())
         game = Game(state: loaded)
+        game.days = Self.clock()
         lastSaved = store.lastWritten
         #if DEBUG
         // UI tests start fresh but skip the guide unless they ask for it with `-LMGuide YES`.
@@ -103,6 +116,17 @@ final class GameModel {
         NotificationCenter.default.addObserver(forName: .lmSaveChangedElsewhere, object: nil, queue: .main) { [weak self] _ in
             MainActor.assumeIsolated { self?.reloadIfChangedElsewhere(force: true) }
         }
+    }
+
+    /// The player's calendar. Tests and screenshot tours keep winter off unless `-LMSeason winter` asks for it.
+    private static func clock() -> DayClock {
+        var clock = DayClock(timeZone: .current)
+        #if DEBUG
+        if UserDefaults.standard.bool(forKey: "LMReset") || UserDefaults.standard.string(forKey: "LMSeason") != nil {
+            clock.forceWinter = UserDefaults.standard.string(forKey: "LMSeason") == "winter"
+        }
+        #endif
+        return clock
     }
 
     // MARK: Lifecycle
@@ -142,7 +166,7 @@ final class GameModel {
     func refreshClock() {
         reloadIfChangedElsewhere()
         NSTimeZone.resetSystemTimeZone()
-        game.days = DayClock(timeZone: .current)
+        game.days = Self.clock()
         now = Date()
         handle(game.tick(now: now))
         if game.state.pendingWake {
@@ -228,7 +252,7 @@ final class GameModel {
     func say(_ reaction: Reaction, chance: Double = 1) {
         guard Double.random(in: 0..<1, using: &rng) < chance,
               let line = Lines.next(for: reaction, state: &game.state,
-                                    hour: game.days.hour(Date()), using: &rng) else { return }
+                                    hour: game.days.hour(Date()), winter: game.days.isWinter(Date()), using: &rng) else { return }
         showLine(line)
         save()
     }
@@ -548,6 +572,9 @@ final class GameModel {
             case .weeklyGift(let id):
                 let name = Catalog.item(id)?.name ?? id
                 enqueue(Toast(symbol: "gift.fill", text: name, spoken: "Weekly gift: \(name)"))
+            case .seasonGift(let id):
+                let name = Catalog.item(id)?.name ?? id
+                enqueue(Toast(symbol: "snowflake", text: name, spoken: "Winter gift: \(name)"))
             case .autoWoke:
                 break
             }
@@ -748,6 +775,15 @@ final class GameModel {
             _ = feed()
             react(.refuseFood, for: 30)
         case "dialogue": showLine("my alibi is adorable.", duration: 30)
+        case "winter":
+            // `-LMScreen winter -LMSeason winter`: the home screen during the winter event.
+            if Variant.on("S35D") {
+                snowSplat = true
+                react(.mischief, for: 30)
+                showLine("direct hit.", duration: 30)
+            } else {
+                showLine("it's snowing. on purpose?", duration: 30)
+            }
         case "stamps":
             // A believable week: stamps so far, one gold, three discoveries, a challenge under way.
             let today = game.days.weekdayIndex(Date())

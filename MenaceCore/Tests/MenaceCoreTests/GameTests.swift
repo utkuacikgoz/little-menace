@@ -244,3 +244,48 @@ final class GameTests: XCTestCase {
         return monday
     }
 }
+
+final class WinterTests: XCTestCase {
+    let utc = DayClock(timeZone: TimeZone(identifier: "UTC")!)
+    func date(_ s: String) -> Date { ISO8601DateFormatter().date(from: s)! }
+
+    func testWinterDates() {
+        XCTAssertFalse(utc.isWinter(date("2026-12-14T23:59:00Z")))
+        XCTAssertTrue(utc.isWinter(date("2026-12-15T00:00:00Z")))
+        XCTAssertTrue(utc.isWinter(date("2026-12-31T12:00:00Z")))
+        XCTAssertTrue(utc.isWinter(date("2027-01-06T23:59:00Z")))
+        XCTAssertFalse(utc.isWinter(date("2027-01-07T00:00:00Z")))
+        XCTAssertFalse(utc.isWinter(date("2026-07-01T12:00:00Z")))
+        var forced = utc
+        forced.forceWinter = true
+        XCTAssertTrue(forced.isWinter(date("2026-07-01T12:00:00Z")))
+    }
+
+    func testFirstWinterVisitGivesTheHatOnce() {
+        let start = date("2026-12-20T10:00:00Z")
+        var g = Game(state: PetState(now: start), days: utc)
+        let events = g.tick(now: start)
+        XCTAssertTrue(events.contains(.seasonGift(Catalog.winterGift)))
+        XCTAssertTrue(events.contains(.discovery(.firstSnow)))
+        XCTAssertTrue(Catalog.isOwned(Catalog.item(Catalog.winterGift)!, state: g.state, entitlements: []))
+        let later = g.tick(now: start.addingTimeInterval(86400))
+        XCTAssertFalse(later.contains(.seasonGift(Catalog.winterGift)))
+        XCTAssertFalse(later.contains(.discovery(.firstSnow)))
+    }
+
+    func testNoWinterOutsideTheEvent() {
+        let start = date("2026-09-21T10:00:00Z")
+        var g = Game(state: PetState(now: start), days: utc)
+        let events = g.tick(now: start)
+        XCTAssertFalse(events.contains(.seasonGift(Catalog.winterGift)))
+        XCTAssertFalse(Catalog.isOwned(Catalog.item(Catalog.winterGift)!, state: g.state, entitlements: []))
+    }
+
+    func testWinterLinesOnlyInWinter() {
+        let state = PetState(now: date("2026-12-20T10:00:00Z"))
+        let winter = Set(Lines.contexts["winter"] ?? [])
+        XCTAssertFalse(winter.isEmpty)
+        XCTAssertTrue(winter.isSubset(of: Set(Lines.pool(for: .idle, state: state, hour: 12, winter: true))))
+        XCTAssertTrue(winter.isDisjoint(with: Set(Lines.pool(for: .idle, state: state, hour: 12))))
+    }
+}

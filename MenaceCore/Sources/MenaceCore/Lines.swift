@@ -140,11 +140,12 @@ public enum Lines {
         "cross": ["hmph. still cross.", "I'm still a bit cross.", "not talking. mostly.", "a pat might help.", "I remember everything.", "my ears are sulking.", "fine. FINE.", "glaring, quietly."],
         "mess": ["someone should clean that.", "the floor looks sticky.", "not my puddle.", "mop. please.", "I'm not stepping in that.", "it smells like regret."],
         "danceMemory": ["my feet still remember.", "left, left, up, sorry.", "I invented that dance.", "dance-off later?", "my moves are copyrighted.", "rhythm is a snack."],
+        "winter": ["it's snowing. on purpose?", "my ears are cold. fix it.", "I licked a snowflake. it left.", "the window is cold. I checked.", "is snow a snack?", "winter fluff activated.", "I want to bite the snow.", "a blanket. for me. now.", "frosty paws. warm heart.", "I'm a snowball now.", "hot cocoa is a food group.", "the snow started it."],
         "return": ["oh, it's you. excellent.", "I kept the floor company.", "welcome back to my nonsense.", "right where we left our paws.", "you arrived at a good wiggle.", "I have acquired no wisdom.", "another day. still tiny.", "our little routine. I like it."],
     ]
 
     /// Urgent states never borrow cheerful or food-seeking idle lines.
-    static func pool(for reaction: Reaction, state: PetState, hour: Int) -> [String] {
+    static func pool(for reaction: Reaction, state: PetState, hour: Int, winter: Bool = false) -> [String] {
         guard reaction == .idle else { return table[reaction] ?? [] }
         if state.isAsleep { return table[.asleep] ?? [] }
         if state.needs.energy < 30 { return table[.sleepy] ?? [] }
@@ -163,6 +164,8 @@ public enum Lines {
         if state.counters.rounds(.copycat) > 0 { pool += contexts["danceMemory"] ?? [] }
         if state.wardrobe.hat != nil || state.wardrobe.neck != nil { pool += contexts["outfit"] ?? [] }
         if state.counters.visitDays > 1 { pool += contexts["return"] ?? [] }
+        // Winter lines are mixed in twice so the season is heard often.
+        if winter { pool += (contexts["winter"] ?? []) + (contexts["winter"] ?? []) }
         if state.needs.fullness >= Tuning.refuseFoodAt {
             pool.removeAll { ["I could eat a button.", "I heard a wrapper.", "is breakfast a hobby?", "the moon looks like a snack."].contains($0) }
         }
@@ -171,8 +174,9 @@ public enum Lines {
 
     /// Excludes the last 50 utterances. Small pools cycle oldest-first when exhausted.
     /// Saving the history alongside the pet prevents relaunch from restarting its voice.
-    public static func next<G: RandomNumberGenerator>(for reaction: Reaction, state: inout PetState, hour: Int, using rng: inout G) -> String? {
-        let pool = pool(for: reaction, state: state, hour: hour)
+    public static func next<G: RandomNumberGenerator>(for reaction: Reaction, state: inout PetState, hour: Int, winter: Bool = false,
+                                                      using rng: inout G) -> String? {
+        let pool = pool(for: reaction, state: state, hour: hour, winter: winter)
         let unseen = pool.filter { !state.recentLines.contains($0) }
         let line = unseen.randomElement(using: &rng) ?? state.recentLines.first(where: pool.contains)
         guard let line else { return nil }
