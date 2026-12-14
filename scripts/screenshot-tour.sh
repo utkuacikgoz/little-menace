@@ -56,9 +56,8 @@ elif [ "$PART" = new ]; then
     local S=$1 N=$2; shift 2
     for V in A B C D; do shot "$PM" "v-$N-$V" -LMVariant "$S$V" "$@"; done
   }
-  # 1.0.4 winter event: S35 the home screen in winter, S36 the free winter hat.
-  abcd S35 winter -LMScreen winter -LMSeason winter -LMHat bobble
-  abcd S36 hat -LMScreen winter -LMSeason winter -LMHat bobble
+  # Final check of the owner's picks: S35A snowfall and S36A bobble hat for the winter event.
+  shot "$PM" f-S35-winter -LMScreen winter -LMSeason winter -LMHat bobble
 elif [ "$PART" = a ]; then
   shot "$PM" 01-home -LMScreen home
   shot "$PM" 02-name-prompt -LMScreen namePrompt

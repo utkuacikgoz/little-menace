@@ -41,7 +41,8 @@ struct HomeView: View {
             ZStack {
                 ThemeBackground(themeID: model.state.wardrobe.theme, dimmed: model.state.isAsleep)
 
-                if model.isWinter { winterBack }
+                // The winter event: snow falls behind the gremlin.
+                if model.isWinter { Snowfall() }
 
                 if model.state.mood == .furious && !model.state.isAsleep {
                     FuriousSky().transition(.opacity)
@@ -108,19 +109,6 @@ struct HomeView: View {
                 }
                 .padding(.horizontal, 16)
                 .padding(.bottom, 8)
-
-                if model.snowSplat {
-                    // Option D: a snowball stuck to the glass. Tap to wipe it off.
-                    Button { model.wipeSnow() } label: { SnowSplat() }
-                        .buttonStyle(SquishButtonStyle())
-                        .position(x: geo.size.width * 0.7, y: center.y - petSize * 0.15)
-                        .accessibilityLabel("Snowball on the screen")
-                        .accessibilityHint("Double tap to wipe it off")
-                    CleanChip(text: "tap to wipe")
-                        .allowsHitTesting(false)
-                        .accessibilityHidden(true)
-                        .position(x: geo.size.width * 0.7, y: center.y - petSize * 0.15 + 86)
-                }
 
                 if let toast = model.toast {
                     ToastChip(toast: toast)
@@ -315,16 +303,6 @@ struct HomeView: View {
         .animation(.spring(response: 0.35, dampingFraction: 0.7), value: model.pointsDelta)
         .animation(.spring(response: 0.35, dampingFraction: 0.7), value: model.state.points.total)
         .animation(.spring(response: 0.35, dampingFraction: 0.7), value: model.state.mood)
-    }
-
-    // MARK: Winter
-
-    /// The winter event behind the gremlin. S35: A snowfall, B snow bank and frost, C Snow Day sky, D snowball fight.
-    @ViewBuilder private var winterBack: some View {
-        if Variant.on("S35C") { SnowDaySky() }
-        if Variant.on("S35B") { FrostCorners() }
-        Snowfall()
-        if Variant.on("S35B") || Variant.on("S35C") { SnowDrift() }
     }
 
     // MARK: Moods and mess

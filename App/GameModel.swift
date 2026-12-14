@@ -79,14 +79,6 @@ final class GameModel {
     /// The winter event is on (15 December to 6 January).
     var isWinter: Bool { game.days.isWinter(now) }
 
-    /// S35 option D: a snowball the gremlin threw at the screen.
-    var snowSplat = false
-
-    func wipeSnow() {
-        snowSplat = false
-        haptics.play(.thud, intensity: 0.4)
-        showLine("rematch. I have more.")
-    }
 
     init() {
         #if DEBUG
@@ -777,13 +769,7 @@ final class GameModel {
         case "dialogue": showLine("my alibi is adorable.", duration: 30)
         case "winter":
             // `-LMScreen winter -LMSeason winter`: the home screen during the winter event.
-            if Variant.on("S35D") {
-                snowSplat = true
-                react(.mischief, for: 30)
-                showLine("direct hit.", duration: 30)
-            } else {
-                showLine("it's snowing. on purpose?", duration: 30)
-            }
+            showLine("it's snowing. on purpose?", duration: 30)
         case "stamps":
             // A believable week: stamps so far, one gold, three discoveries, a challenge under way.
             let today = game.days.weekdayIndex(Date())
