@@ -8,7 +8,9 @@ Character limits are App Store Connect's. Copy each field as is.
 
 _If “Little Menace” alone is free in the store, you can use that; the suffix helps search._
 
-**Subtitle** (27/30): Tiny gremlin. Big attitude.
+**Subtitle** (29/30): Virtual Pet & Cozy Mini Games
+
+_The subtitle is indexed for search; "Tiny gremlin. Big attitude." ranked for nothing. The joke lives in the screenshots now._
 
 **Primary category**: Games › Casual
 
@@ -22,26 +24,26 @@ _Use your legal seller name if it differs._
 
 > 4+ — answer “None” to every content question; no web access, no user-generated content, no chat, no gambling, no loot boxes.
 
-## Version page (1.0)
+## Version page (1.0.4)
 
-**Promotional text** (136/170):
+**Promotional text** (111/170):
 
-> Pet it, feed it, play with it. Care earns points, neglect costs them. Then dress it up in fur colours, night skies and ready-made looks.
+> Winter is here: it snows in your gremlin's room until 6 January, and your first visit brings a free Bobble Hat.
 
-_Can be changed any time without a new build._
+_Can be changed any time without a new build. After 6 January, swap back to:_ "Pet it, feed it, play with it. Care earns points, neglect costs them. Then dress it up in fur colours, night skies and ready-made looks."
 
-**Description** (1277/4000):
+**Description**:
 
 > Adopt a tiny gremlin with a fang, a tail and opinions. Name it whatever you like. It lives on your phone and it keeps score.
 >
 > CARE FOR IT
 > Pet it until it giggles. Toss snacks into its mouth. Tuck it in for a nap. Just don't poke it eleven times in a row.
 >
-> PLAY THREE TINY GAMES
-> Snack Toss, Sock Tug and Cushion Hunt. Short rounds, big bragging rights. Better rounds earn more points.
+> PLAY FOUR MINI GAMES
+> Snack Toss, Sock Tug, Cushion Hunt and Copycat Dance. Short rounds, big bragging rights. Better rounds earn more points.
 >
 > WATCH YOUR SCORE
-> Every good thing you do earns points. Leave it hungry too long, wake it too early or wear it out, and it costs you. Points can go down, your level never does. Check the full history and the rules any time.
+> Every good thing you do earns points. Leave it hungry too long, wake it too early or wear it out, and it costs you. Points can go down, your level never does.
 >
 > IT GETS UP TO THINGS
 > Every so often your gremlin is up to something. Let it, or stop it. Your choices shape whether it grows into a certified menace or a secret softie.
@@ -49,17 +51,42 @@ _Can be changed any time without a new build._
 > DRESS IT UP
 > Hats, scarves, socks and backgrounds unlock as you level up, plus a weekly gift for daily stamps.
 >
+> KEEP IT ON YOUR HOME SCREEN
+> Add the widget to see its mood at a glance.
+>
+> SEASONAL SURPRISES
+> From 15 December to 6 January it snows, your gremlin has thoughts about the cold, and your first visit brings a free Bobble Hat.
+>
 > SHOW IT OFF
 > Make a share card with its outfit, level and points, and start a rivalry.
 >
 > OPTIONAL: MIDNIGHT SNACK
 > One purchase, yours to keep. 16 items: four fur colours, four night skies, hats, neckwear, two tug socks, three ready-made looks and three midnight performances. Try every piece on your gremlin before you buy.
 >
-> No account. No ads. No tracking. Everything stays on your phone.
+> No account. No ads. No tracking. Works offline. Everything stays on your phone.
 
-**Keywords** (98/100): virtual pet,tamagotchi,cute,cozy,monster,kawaii,dress up,care,feed,mini games,points,idle,creature
+**Keywords, English (U.S.)** (95/100): gremlin,cute,kawaii,monster,creature,dress up,care,feed,widget,offline,cat,kitty,animal,digital
 
-_Comma-separated, no spaces after commas. Words already in the name and subtitle are left out on purpose._
+_No spaces after commas. Words in the name and subtitle (little, menace, pocket, pet, virtual, cozy, mini, games) are already indexed, so they're left out. "tamagotchi" is removed: it is Bandai's trademark, and App Review can reject keywords that use other brands (guideline 2.3.7)._
+
+**Extra keywords via Spanish (Mexico)** (94/100): chibi,fluffy,friend,buddy,critter,cuddle,adopt,squishy,blob,tiny,funny,silly,toy,retro,90s,y2k
+
+_The U.S. store also searches the Spanish (Mexico) listing. Add that localization in App Store Connect, copy the English name, subtitle and description into it, and put these words in its keyword field. That doubles the U.S. keywords for free._
+
+## In-app event: Winter (do this now, it ends 6 January)
+
+App Store Connect › Little Menace › In-App Events › Create.
+
+- **Reference name**: Winter 2026
+- **Event name** (25/30): Snow Day at Little Menace
+- **Short description** (30/50): Snow falls. A free hat awaits.
+- **Long description** (73/120): Visit by 6 January for snow, cold opinions and a free Bobble Hat to keep.
+- **Badge**: Special Event
+- **Event card and details images**: 1920×1080 and 1080×1920, no text on them (Apple overlays the name). Made from a winter screenshot; one screenshot run produces them.
+- **Start**: as soon as it's approved; **End**: 6 January, 23:59.
+- **Purpose**: Appropriate for all users. **Priority**: High.
+
+_Events show up in search results and on the product page, and can be featured. They need their own review, about a day._
 
 **Support URL**: https://littlemenace.fun/support
 
