@@ -90,7 +90,7 @@ async function upload(locId, assetType, file) {
   }
   await api('PATCH', `/v1/appEventScreenshots/${made.data.id}`, {
     type: 'appEventScreenshots', id: made.data.id,
-    attributes: { uploaded: true, sourceFileChecksum: crypto.createHash('md5').update(bytes).digest('hex') },
+    attributes: { uploaded: true },
   });
 }
 
@@ -170,7 +170,12 @@ await step('In-app event: Snow Day', async () => {
     { name: EVENT.name, shortDescription: EVENT.shortDescription, longDescription: EVENT.longDescription });
   const locId = loc?.data?.id ?? (await api('GET', `/v1/appEvents/${id}/localizations`)).data.find((l) => l.attributes.locale === 'en-US')?.id;
   if (!locId) return console.log('  would upload the card and details images');
-  const shots = (await api('GET', `/v1/appEventLocalizations/${locId}/appEventScreenshots`)).data.map((s) => s.attributes.appEventAssetType);
+  const shots = [];
+  for (const s of (await api('GET', `/v1/appEventLocalizations/${locId}/appEventScreenshots`)).data) {
+    const state = s.attributes.assetDeliveryState?.state;
+    if (state === 'COMPLETE' || state === 'UPLOAD_COMPLETE') shots.push(s.attributes.appEventAssetType);
+    else await write(`remove unfinished ${s.attributes.appEventAssetType} upload (${state})`, 'DELETE', `/v1/appEventScreenshots/${s.id}`);
+  }
   if (!shots.includes('EVENT_CARD')) await upload(locId, 'EVENT_CARD', EVENT.card);
   if (!shots.includes('EVENT_DETAILS_PAGE')) await upload(locId, 'EVENT_DETAILS_PAGE', EVENT.details);
 });
