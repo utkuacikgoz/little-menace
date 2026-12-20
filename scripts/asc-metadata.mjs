@@ -16,10 +16,10 @@ const EN = {
   description: fs.readFileSync(new URL('../docs/store-description.txt', import.meta.url), 'utf8').trim(),
 };
 const MX = { ...EN, keywords: 'chibi,fluffy,friend,buddy,critter,cuddle,adopt,squishy,blob,tiny,funny,silly,toy,retro,90s,y2k' };
-// Translated listings; en-GB/en-AU/en-CA reuse English, fr-CA reuses French.
+// Translated listings; fr-CA reuses French. No en-GB/en-AU/en-CA: the name is taken there by another
+// developer, and those stores show the en-US listing anyway.
 const LOCALES = JSON.parse(fs.readFileSync(new URL('../docs/store-locales.json', import.meta.url), 'utf8'));
 const ENEVENT = { name: 'Snow Day at Little Menace', shortDescription: 'Snow falls. A free hat awaits.', longDescription: 'Visit by 6 January for snow, cold opinions and a free Bobble Hat to keep.' };
-for (const l of ['en-GB', 'en-AU', 'en-CA']) LOCALES[l] = { ...EN, event: ENEVENT };
 LOCALES['fr-CA'] = LOCALES['fr-FR'];
 const URLS = { supportUrl: 'https://littlemenace.fun/support', marketingUrl: 'https://littlemenace.fun' };
 
