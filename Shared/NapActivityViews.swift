@@ -12,7 +12,7 @@ struct NapBanner: View {
                         size: 64, animated: false)
                 .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 6) {
-                Text("\(attributes.name) is napping").font(.system(.headline, design: .rounded).weight(.heavy))
+                Text(LF("%@ is napping", attributes.name)).font(.system(.headline, design: .rounded).weight(.heavy))
                     .lineLimit(2).minimumScaleFactor(0.85)
                 HStack(spacing: 4) {
                     Text("Wakes in")

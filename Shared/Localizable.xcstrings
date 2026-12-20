@@ -1,0 +1,3746 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ and %@" : {
+      "comment" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence. / Joins the last two items of a list: 'hungry and bored', 'ate a snack, napped and won 2 of 3 games'. Placeholders: %1$@ = part of the day's list of what happened; %2$@ = text filled in by the app. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@ and %@ swap." : {
+      "comment" : "Cushion Hunt game. VoiceOver only (spoken, not shown). Placeholders: %1$@ = a cushion position (left / middle / right); %2$@ = a cushion position (left / middle / right). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@ found something shiny. Probably yours." : {
+      "comment" : "notification: daily reminder body. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@ has calmed down." : {
+      "comment" : "Game feedback. VoiceOver only (spoken, not shown). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@ hid somewhere. Cushions look suspicious." : {
+      "comment" : "notification: daily reminder body. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@ is %@. Level %lld, %@ points." : {
+      "comment" : "Siri / widget status. Placeholders: %1$@ = the gremlin's name (or 'Your gremlin'); %2$@ = how it feels (e.g. 'hungry and bored'); %3$lld = a number; %4$@ = the score (a formatted number). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@ is angry." : {
+      "comment" : "Game feedback. VoiceOver only (spoken, not shown). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@ is asleep." : {
+      "comment" : "Siri / widget status. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@ is awake and suspiciously energetic." : {
+      "comment" : "notification: reminder body. %@ = the gremlin's name (or 'Your gremlin'). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@ is doing a tiny dance. Come see." : {
+      "comment" : "notification: daily reminder body. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@ is furious. Pet it to calm it down." : {
+      "comment" : "Game feedback. VoiceOver only (spoken, not shown). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@ is napping" : {
+      "comment" : "Nap Live Activity. widget / Live Activity. short. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@ is up to something" : {
+      "comment" : "Home screen. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@ is up to something. Come see." : {
+      "comment" : "notification: reminder body. %@ = the gremlin's name (or 'Your gremlin'). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@ kept the sock. Again." : {
+      "comment" : "Result screen after a mini-game. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@ out-hid me." : {
+      "comment" : "Result screen after a mini-game. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@ saved you a snack. Mostly." : {
+      "comment" : "notification: daily reminder body. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@ wearing %@" : {
+      "comment" : "Wardrobe (outfits) sheet. Placeholders: %1$@ = the gremlin's name (or 'Your gremlin'); %2$@ = wardrobe item name(s). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@ ×%lld" : {
+      "comment" : "Points history row: reason × how many times ('Fed ×3'). Placeholders: %1$@ = why the points changed (a Points history label); %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@'s diary" : {
+      "comment" : "Diary sheet / rap sheet card. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@'s rap sheet" : {
+      "comment" : "Diary sheet / rap sheet card. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@, %@" : {
+      "comment" : "Diary: joins two items of a list (the last one is joined with '%@ and %@'). Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence. Placeholders: %1$@ = part of the day's list of what happened; %2$@ = part of the day's list of what happened. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@, %lld times" : {
+      "comment" : "Points screen. Placeholders: %1$@ = why the points changed (a Points history label); %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@, in the Midnight Snack collection" : {
+      "comment" : "Wardrobe (outfits) sheet. Placeholders: %@ = the item description so far. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@, minus %lld points" : {
+      "comment" : "Points screen. Placeholders: %1$@ = the gremlin's name (or 'Your gremlin'); %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@, plus %lld points" : {
+      "comment" : "Points screen. Placeholders: %1$@ = the gremlin's name (or 'Your gremlin'); %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@, selected" : {
+      "comment" : "Wardrobe (outfits) sheet. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@, unlocks at level %lld" : {
+      "comment" : "Wardrobe (outfits) sheet. Placeholders: %1$@ = the item description so far; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@, wearing" : {
+      "comment" : "Wardrobe (outfits) sheet. Placeholders: %@ = the item description so far. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@, weekly stamp gift" : {
+      "comment" : "Wardrobe (outfits) sheet. Placeholders: %@ = the item description so far. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@, winter gift" : {
+      "comment" : "Wardrobe (outfits) sheet. Placeholders: %@ = the item description so far. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@." : {
+      "comment" : "Diary: ends the day's sentence (e.g. a full stop; use 。 where natural). Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence. Placeholders: %@ = part of the day's list of what happened. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@. %@" : {
+      "comment" : "Joins a title and its explanation for VoiceOver. Placeholders: %1$@ = a title; %2$@ = its explanation. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@. %@." : {
+      "comment" : "Joins an item name and why it's locked, for VoiceOver. Placeholders: %1$@ = wardrobe item name(s); %2$@ = why it is locked. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@. %@. Minus %lld points" : {
+      "comment" : "Result screen after a mini-game. Placeholders: %1$@ = 'Won' or 'Lost'; %2$@ = the round result (e.g. '6 of 8 caught'); %3$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@. %@. Plus %lld points" : {
+      "comment" : "Result screen after a mini-game. Placeholders: %1$@ = 'Won' or 'Lost'; %2$@ = the round result (e.g. '6 of 8 caught'); %3$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@: %@" : {
+      "comment" : "'Name: line' (VoiceOver / widget), e.g. 'Mo: hungry'. First %@ is the gremlin's name. Placeholders: %1$@ = the gremlin's name (or 'Your gremlin'); %2$@ = a gremlin speech line. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@: gold stamp" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%@: stamped" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%lld guesses left" : {
+      "comment" : "Cushion Hunt game. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%lld items" : {
+      "comment" : "Wardrobe (outfits) sheet. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%lld items · %lld reactions" : {
+      "comment" : "Midnight Snack collection screen. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%lld items · yours to keep" : {
+      "comment" : "Wardrobe (outfits) sheet. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%lld more points to level %lld. Levels unlock wardrobe items and never drop." : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%lld moves copied" : {
+      "comment" : "Result screen after a mini-game. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%lld moves!" : {
+      "comment" : "Copycat Dance game. / Copycat Dance game. VoiceOver only (spoken, not shown). Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%lld of %lld" : {
+      "comment" : "First-run guide. / Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%lld of %lld caught" : {
+      "comment" : "Result screen after a mini-game. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%lld of %lld · +%lld points" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %1$lld = a number; %2$lld = a number; %3$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%lld of 7 stamps this week. %lld earns a bonus, %lld earns a gift." : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %1$lld = a number; %2$lld = a number; %3$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%lld of 8 snacks into %@’s mouth. It’s furious." : {
+      "comment" : "Result screen after a mini-game. Placeholders: %1$lld = a number; %2$@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%lld percent" : {
+      "comment" : "Need ring buttons. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%lld points to level %lld" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%lld points. Level %lld. %lld more points to level %lld." : {
+      "comment" : "Points screen. Placeholders: %1$lld = a number; %2$lld = a number; %3$lld = a number; %4$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%lld to Level %lld" : {
+      "comment" : "Points screen. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%lld to level %lld" : {
+      "comment" : "Result screen after a mini-game. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "%lld%% battery. feed it, not me." : {
+      "comment" : "Gremlin speech bubble (something it does on its own). bubble ≤32 Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed. '%%' is a literal percent sign.",
+      "extractionState" : "manual"
+    },
+    "%lld. Today plus %lld, minus %lld." : {
+      "comment" : "Score on the home screen. Placeholders: %1$lld = a number; %2$lld = a number; %3$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "*hic*" : {
+      "comment" : "Gremlin speech bubble (something it does on its own). bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "*sneeze*" : {
+      "comment" : "Gremlin speech bubble (something it does on its own). bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "*yaaawn*" : {
+      "comment" : "Gremlin speech bubble (something it does on its own). bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "*yawn*" : {
+      "comment" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "+%lld at %lld stamps in a week" : {
+      "comment" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "+%lld for cleaning up after it" : {
+      "comment" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "+%lld for dealing with mischief" : {
+      "comment" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "+%lld for each discovery" : {
+      "comment" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "+%lld for today's challenge" : {
+      "comment" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "+%lld per pet, %@" : {
+      "comment" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %1$lld = a number; %2$@ = 'up to 20 a day from care'. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "+%lld per snack, %@" : {
+      "comment" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %1$lld = a number; %2$@ = 'up to 20 a day from care'. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "+%lld points when you reach %lld stamps this week." : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "+%lld to +%lld per round" : {
+      "comment" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "+%lld when you already own every gift" : {
+      "comment" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "...here. Nicely." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "...okay. You may enter." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a blanket. for me. now." : {
+      "comment" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a first for these paws." : {
+      "comment" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "A free wardrobe item when you reach %lld stamps this week." : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "a fresh day to be suspicious." : {
+      "comment" : "Gremlin speech bubble (context: morning). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a little less dignified now." : {
+      "comment" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a little more legendary." : {
+      "comment" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a little rest will do it." : {
+      "comment" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a little stretch first." : {
+      "comment" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a master of almost invisible." : {
+      "comment" : "Gremlin speech bubble (context: huntMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a nap, then a rematch." : {
+      "comment" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "A new one every day. Finish it for +%lld points and a gold stamp." : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries). VoiceOver only (spoken, not shown). Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "a new reason to wiggle." : {
+      "comment" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a pat might help." : {
+      "comment" : "Gremlin speech bubble (context: cross). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a pat would fit, though." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a perfectly normal creature." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a rehearsal, obviously." : {
+      "comment" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a rematch lives in my heart." : {
+      "comment" : "Gremlin speech bubble (context: tugMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a respectable bedtime crime." : {
+      "comment" : "Gremlin speech bubble (context: night). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a small lie-down, perhaps." : {
+      "comment" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a small, suspicious shuffle." : {
+      "comment" : "Gremlin speech bubble (context: menace). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a snack-shaped gap in my day." : {
+      "comment" : "Gremlin speech bubble (context: hungry). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a soft spot. for you." : {
+      "comment" : "Gremlin speech bubble (context: sweet). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "A stamp for every day you play. Gold when you finish the daily challenge." : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+    },
+    "a tiny misunderstanding." : {
+      "comment" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a trophy would suit me." : {
+      "comment" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a very good hand." : {
+      "comment" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a very important little look." : {
+      "comment" : "Gremlin speech bubble (context: outfit). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "a victim of curiosity." : {
+      "comment" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "A weekly gift: 5 stamps in a week" : {
+      "comment" : "Wardrobe (outfits) sheet.",
+      "extractionState" : "manual"
+    },
+    "A winter gift: visit between 15 December and 6 January" : {
+      "comment" : "Wardrobe (outfits) sheet.",
+      "extractionState" : "manual"
+    },
+    "a worthy opponent." : {
+      "comment" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Admire the portrait" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "after-hours nonsense." : {
+      "comment" : "Gremlin speech bubble (context: night). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Again" : {
+      "comment" : "Button: play the same game again. Short."
+    },
+    "again again!" : {
+      "comment" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "again." : {
+      "comment" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "All %lld items" : {
+      "comment" : "Midnight Snack collection screen. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "all systems fluffy." : {
+      "comment" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "allowed %lld pets" : {
+      "comment" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "allowed one pet" : {
+      "comment" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence.",
+      "extractionState" : "manual"
+    },
+    "an artistic decision." : {
+      "comment" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "an educational disaster." : {
+      "comment" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "an outfit with intentions." : {
+      "comment" : "Gremlin speech bubble (context: outfit). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Angry" : {
+      "comment" : "Mood label (temper gauge, VoiceOver). One word.",
+      "extractionState" : "manual"
+    },
+    "angry" : {
+      "comment" : "Siri / widget status.",
+      "extractionState" : "manual"
+    },
+    "Annoyed" : {
+      "comment" : "Mood label (temper gauge, VoiceOver). One word.",
+      "extractionState" : "manual"
+    },
+    "annoyed" : {
+      "comment" : "Siri / widget status.",
+      "extractionState" : "manual"
+    },
+    "another day. still tiny." : {
+      "comment" : "Gremlin speech bubble (context: return). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "anything crunchy nearby?" : {
+      "comment" : "Gremlin speech bubble (context: hungry). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Argyle Sock" : {
+      "comment" : "Wardrobe item name: sock for the Sock Tug game. Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "ask me after some mischief." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Ask nicely for them" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "Ask to be invited" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "Asleep" : {
+      "comment" : "Home screen.",
+      "extractionState" : "manual"
+    },
+    "asleep" : {
+      "comment" : "Siri / widget status.",
+      "extractionState" : "manual"
+    },
+    "At most one gentle nudge a day, and they stop if you're away for a few days." : {
+      "comment" : "Settings."
+    },
+    "ate %lld snacks" : {
+      "comment" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "ate a snack" : {
+      "comment" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence.",
+      "extractionState" : "manual"
+    },
+    "Aurora" : {
+      "comment" : "Wardrobe item name: background theme (sky colour). Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "Aurora Raid" : {
+      "comment" : "Name of a ready-made outfit in the Midnight Snack collection. Short, playful.",
+      "extractionState" : "manual"
+    },
+    "Awake" : {
+      "comment" : "Home screen.",
+      "extractionState" : "manual"
+    },
+    "awake. forever. thanks." : {
+      "comment" : "Gremlin speech bubble (reaction: spite). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "awooo. menacingly." : {
+      "comment" : "Midnight Snack performance. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "being small is a full-time job." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Bell" : {
+      "comment" : "Wardrobe item name: neckwear. Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "belly has a suggestion." : {
+      "comment" : "Gremlin speech bubble (context: hungry). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "belly says thank you." : {
+      "comment" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Best %lld moves" : {
+      "comment" : "Copycat Dance game. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Best day. Worst sock." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "best of approximately ten?" : {
+      "comment" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "big stretch." : {
+      "comment" : "Gremlin speech bubble (something it does on its own). bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "bigger. badder." : {
+      "comment" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Blanket Cape" : {
+      "comment" : "Name of a Midnight Snack performance (the gremlin wears a blanket as a cape). Short.",
+      "extractionState" : "manual"
+    },
+    "blanket fort. no adults" : {
+      "comment" : "Diary fragment for the mischief line “Blanket fort. No adults.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code).",
+      "extractionState" : "manual"
+    },
+    "Blanket fort. No adults." : {
+      "comment" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”').",
+      "extractionState" : "manual"
+    },
+    "Bless ME. Correct." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "bleurgh." : {
+      "comment" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. / Game feedback. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "blinking takes ages now." : {
+      "comment" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Boat. I am captain." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Bobble Hat" : {
+      "comment" : "Wardrobe item name: hat. Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "Bonus at %lld stamps" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "boop incoming?" : {
+      "comment" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "boop limit reached." : {
+      "comment" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Bored" : {
+      "comment" : "Home screen.",
+      "extractionState" : "manual"
+    },
+    "bored" : {
+      "comment" : "Siri / widget status.",
+      "extractionState" : "manual"
+    },
+    "Bored %lld%%" : {
+      "comment" : "Home screen. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed. '%%' is a literal percent sign.",
+      "extractionState" : "manual"
+    },
+    "bored. entertain me." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Bow" : {
+      "comment" : "Wardrobe item name: hat. Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "Brag about it" : {
+      "comment" : "Result screen after a mini-game. button label. short."
+    },
+    "brain says play. feet say nap." : {
+      "comment" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Bubblegum" : {
+      "comment" : "Wardrobe item name: background theme (sky colour). Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "Buy %@" : {
+      "comment" : "Wardrobe (outfits) sheet. Placeholders: %@ = the price, already formatted by the App Store (e.g. $3.99). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Buy %@ for %@" : {
+      "comment" : "Wardrobe (outfits) sheet. Placeholders: %1$@ = the collection or look name; %2$@ = the price, already formatted by the App Store (e.g. $3.99). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Buy for %@" : {
+      "comment" : "Wardrobe (outfits) sheet. Placeholders: %@ = the price, already formatted by the App Store (e.g. $3.99). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Bzzt. Delicious." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Calm" : {
+      "comment" : "Mood label (temper gauge, VoiceOver). One word.",
+      "extractionState" : "manual"
+    },
+    "can we play instead?" : {
+      "comment" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "can't. eyelids." : {
+      "comment" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Cancel" : {
+      "comment" : "Settings. button label. short."
+    },
+    "Care earns points. Neglect costs them. Tap here for the rules." : {
+      "comment" : "First-run guide.",
+      "extractionState" : "manual"
+    },
+    "Catch all 8 snacks in a toss." : {
+      "comment" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction.",
+      "extractionState" : "manual"
+    },
+    "catch first. questions later." : {
+      "comment" : "Gremlin speech bubble (context: snackMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Catch six snacks in one toss" : {
+      "comment" : "Daily challenge: its title on the stamp card and in VoiceOver. Imperative, short.",
+      "extractionState" : "manual"
+    },
+    "catching snacks is a career." : {
+      "comment" : "Gremlin speech bubble (context: snackMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Caught %lld of %lld" : {
+      "comment" : "Snack Toss game. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Caught. %lld of %lld." : {
+      "comment" : "Snack Toss game. VoiceOver only (spoken, not shown). Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "certified menace" : {
+      "comment" : "Share card.",
+      "extractionState" : "manual"
+    },
+    "Channel: Menace TV." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "chaos is a snack." : {
+      "comment" : "Gremlin speech bubble (context: menace). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "chaotic little gremlin" : {
+      "comment" : "Share card.",
+      "extractionState" : "manual"
+    },
+    "chasing a very slow biscuit." : {
+      "comment" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Check On It" : {
+      "comment" : "AppShortcuts. Siri / Shortcuts action title. short."
+    },
+    "Check On Your Gremlin" : {
+      "comment" : "Siri / widget status. Siri / Shortcuts action title. short."
+    },
+    "checking the biscuit forecast." : {
+      "comment" : "Gremlin speech bubble (context: hungry). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Cheerful" : {
+      "comment" : "Home screen.",
+      "extractionState" : "manual"
+    },
+    "chef's tiny kiss." : {
+      "comment" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Chewy. Acceptable." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "chin scratches. finally." : {
+      "comment" : "Gremlin speech bubble (something it does on its own). bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Classic fur" : {
+      "comment" : "Wardrobe (outfits) sheet.",
+      "extractionState" : "manual"
+    },
+    "Cleaned up" : {
+      "comment" : "Points history row: why the score changed. Short.",
+      "extractionState" : "manual"
+    },
+    "Close" : {
+      "comment" : "Mini-game screen. VoiceOver only (spoken, not shown). / Stamp card sheet (weekly stamps, challenge, discoveries). VoiceOver only (spoken, not shown)."
+    },
+    "Close games" : {
+      "comment" : "Home screen.",
+      "extractionState" : "manual"
+    },
+    "closer. suspiciously closer." : {
+      "comment" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Cocoa Fur" : {
+      "comment" : "Wardrobe item name: fur colour. Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "Collection" : {
+      "comment" : "Wardrobe (outfits) sheet.",
+      "extractionState" : "manual"
+    },
+    "Come back and play to stamp it." : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries).",
+      "extractionState" : "manual"
+    },
+    "Come back when it snows." : {
+      "comment" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer.",
+      "extractionState" : "manual"
+    },
+    "compliments to the cupboard." : {
+      "comment" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "consider it redecorated." : {
+      "comment" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "content" : {
+      "comment" : "Siri / widget status.",
+      "extractionState" : "manual"
+    },
+    "Cookie Bib" : {
+      "comment" : "Wardrobe item name: neckwear. Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "Copied %@’s dance %lld moves deep." : {
+      "comment" : "Result screen after a mini-game. Placeholders: %1$@ = the gremlin's name (or 'Your gremlin'); %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Copycat dance" : {
+      "comment" : "Mini-game name (translate): repeat the gremlin's dance moves.",
+      "extractionState" : "manual"
+    },
+    "could investigate a cookie." : {
+      "comment" : "Gremlin speech bubble (context: hungry). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Couldn’t make the video." : {
+      "comment" : "Share card."
+    },
+    "crumbs are a food group." : {
+      "comment" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Crumbs on the counter. Mine!" : {
+      "comment" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”').",
+      "extractionState" : "manual"
+    },
+    "crumbs on the counter. mine!" : {
+      "comment" : "Diary fragment for the mischief line “Crumbs on the counter. Mine!”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code).",
+      "extractionState" : "manual"
+    },
+    "CRUNCH." : {
+      "comment" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Cup. Edge. Gravity?" : {
+      "comment" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”').",
+      "extractionState" : "manual"
+    },
+    "cup. edge. gravity?" : {
+      "comment" : "Diary fragment for the mischief line “Cup. Edge. Gravity?”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code).",
+      "extractionState" : "manual"
+    },
+    "currently shaped like lunch." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "currently very involved." : {
+      "comment" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Cushion hunt" : {
+      "comment" : "Mini-game name (translate): find the gremlin under one of three cushions.",
+      "extractionState" : "manual"
+    },
+    "cushion three looks nervous." : {
+      "comment" : "Gremlin speech bubble (context: huntMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Cushion, %@" : {
+      "comment" : "Cushion Hunt game. Placeholders: %@ = a cushion position (left / middle / right). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Daily challenge" : {
+      "comment" : "Points history row: why the score changed. Short.",
+      "extractionState" : "manual"
+    },
+    "Daily challenge done: %@" : {
+      "comment" : "Game feedback. VoiceOver only (spoken, not shown). Placeholders: %@ = the daily challenge. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Dance" : {
+      "comment" : "Short name of the Copycat Dance game under its icon. Very short.",
+      "extractionState" : "manual"
+    },
+    "dance-off later?" : {
+      "comment" : "Gremlin speech bubble (context: danceMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Deal. Rub." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Deep Sea Fur" : {
+      "comment" : "Wardrobe item name: fur colour. Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "delicious crime." : {
+      "comment" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Diary" : {
+      "comment" : "Noun: menu item that opens the gremlin's diary. Short."
+    },
+    "did you hear that?" : {
+      "comment" : "Gremlin speech bubble (something it does on its own). bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "did you see the technique?" : {
+      "comment" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Ding along" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "DING DUET." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "ding. ding. ding. ding" : {
+      "comment" : "Diary fragment for the mischief line “Ding. Ding. Ding. Ding.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code).",
+      "extractionState" : "manual"
+    },
+    "Ding. Ding. Ding. Ding." : {
+      "comment" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”').",
+      "extractionState" : "manual"
+    },
+    "Ding... zz... ding." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Discoveries" : {
+      "comment" : "Noun: heading of the achievements list. Short."
+    },
+    "Discovery" : {
+      "comment" : "Noun: points history row for finding a discovery (achievement). Short. Points history row: why the score changed. Short.",
+      "extractionState" : "manual"
+    },
+    "Discovery: %@" : {
+      "comment" : "Game feedback. VoiceOver only (spoken, not shown). Placeholders: %@ = the discovery name. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "do my ears look expensive?" : {
+      "comment" : "Gremlin speech bubble (context: outfit). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "do not disturb the fluff." : {
+      "comment" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "do not." : {
+      "comment" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "do the other ear." : {
+      "comment" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "don't check the pockets." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "don't wrinkle my confidence." : {
+      "comment" : "Gremlin speech bubble (context: outfit). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Done" : {
+      "comment" : "Button that closes a sheet. Short."
+    },
+    "Done! Gold stamp earned." : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries).",
+      "extractionState" : "manual"
+    },
+    "Double tap to clean it up" : {
+      "comment" : "Home screen. VoiceOver only (spoken, not shown)."
+    },
+    "Double tap to pet." : {
+      "comment" : "Home screen. VoiceOver only (spoken, not shown)."
+    },
+    "Double tap to throw it at the gremlin." : {
+      "comment" : "Snack Toss game. VoiceOver only (spoken, not shown)."
+    },
+    "Down" : {
+      "comment" : "Dance move direction (VoiceOver). Short."
+    },
+    "dream snack wasn't real. rude." : {
+      "comment" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "dreaming in crumbs." : {
+      "comment" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "dressed for minor trouble." : {
+      "comment" : "Gremlin speech bubble (context: outfit). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "early bird gets my crumbs." : {
+      "comment" : "Gremlin speech bubble (context: morning). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "ears are listening." : {
+      "comment" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "ears are not buttons." : {
+      "comment" : "Gremlin speech bubble (something it does on its own). bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "ears first, please." : {
+      "comment" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "ears off. dreams on." : {
+      "comment" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Eight for eight." : {
+      "comment" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer.",
+      "extractionState" : "manual"
+    },
+    "Empty" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries).",
+      "extractionState" : "manual"
+    },
+    "entirely planned." : {
+      "comment" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "even I have limits." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Every day. All week." : {
+      "comment" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer.",
+      "extractionState" : "manual"
+    },
+    "everything is spinning." : {
+      "comment" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "excellent ceiling." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "experience looks good on me." : {
+      "comment" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "eyes heavy…" : {
+      "comment" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "eyes on the prize." : {
+      "comment" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "eyes say yes. belly says no." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Fancy crumbs." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "fashion has paws now." : {
+      "comment" : "Gremlin speech bubble (context: outfit). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Fed" : {
+      "comment" : "Points history row: you fed it. Short. Points history row: why the score changed. Short.",
+      "extractionState" : "manual"
+    },
+    "Feed" : {
+      "comment" : "Verb: button / action that feeds the gremlin a snack. Short."
+    },
+    "Feed it" : {
+      "comment" : "First-run guide.",
+      "extractionState" : "manual"
+    },
+    "Feed it a snack." : {
+      "comment" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction.",
+      "extractionState" : "manual"
+    },
+    "Feed Your Gremlin" : {
+      "comment" : "Siri / widget status. Siri / Shortcuts action title. short."
+    },
+    "Feeling menacing" : {
+      "comment" : "Home screen.",
+      "extractionState" : "manual"
+    },
+    "Feeling sweet" : {
+      "comment" : "Home screen.",
+      "extractionState" : "manual"
+    },
+    "Find it on your first guess." : {
+      "comment" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction.",
+      "extractionState" : "manual"
+    },
+    "Find the gremlin on the first try" : {
+      "comment" : "Daily challenge: its title on the stamp card and in VoiceOver. Imperative, short.",
+      "extractionState" : "manual"
+    },
+    "fine. but slowly." : {
+      "comment" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Fine. Crunchy ransom." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "fine. FINE." : {
+      "comment" : "Gremlin speech bubble (context: cross). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "fine. one more." : {
+      "comment" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "finger. interesting." : {
+      "comment" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "First nap" : {
+      "comment" : "Discovery (achievement) name, shown once found. Short.",
+      "extractionState" : "manual"
+    },
+    "first scheme of the day." : {
+      "comment" : "Gremlin speech bubble (context: morning). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "First snack" : {
+      "comment" : "Discovery (achievement) name, shown once found. Short.",
+      "extractionState" : "manual"
+    },
+    "five imaginary snacks." : {
+      "comment" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "five more minutes." : {
+      "comment" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Fold it a paper boat" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "for quality control." : {
+      "comment" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Force-fed" : {
+      "comment" : "Points history row: why the score changed. Short.",
+      "extractionState" : "manual"
+    },
+    "Found %@ under a cushion. It was not pleased." : {
+      "comment" : "Result screen after a mini-game. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Found it" : {
+      "comment" : "Result screen after a mini-game.",
+      "extractionState" : "manual"
+    },
+    "Found it first try" : {
+      "comment" : "Result screen after a mini-game.",
+      "extractionState" : "manual"
+    },
+    "Found it on the first try" : {
+      "comment" : "Discovery (achievement) name, shown once found. Short.",
+      "extractionState" : "manual"
+    },
+    "Found it!" : {
+      "comment" : "Cushion Hunt game. VoiceOver only (spoken, not shown).",
+      "extractionState" : "manual"
+    },
+    "Found it, first try!" : {
+      "comment" : "Cushion Hunt game. VoiceOver only (spoken, not shown).",
+      "extractionState" : "manual"
+    },
+    "Found!" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries). VoiceOver only (spoken, not shown).",
+      "extractionState" : "manual"
+    },
+    "Four tiny games. Better rounds earn more points." : {
+      "comment" : "First-run guide.",
+      "extractionState" : "manual"
+    },
+    "Friday" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries).",
+      "extractionState" : "manual"
+    },
+    "Fridge Raid" : {
+      "comment" : "Name of a Midnight Snack performance (the gremlin raids the fridge). Short.",
+      "extractionState" : "manual"
+    },
+    "frosty paws. warm heart." : {
+      "comment" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Full" : {
+      "comment" : "VoiceOver state: its belly is full.",
+      "extractionState" : "manual"
+    },
+    "Full card" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries).",
+      "extractionState" : "manual"
+    },
+    "Fur" : {
+      "comment" : "Wardrobe tab name: fur colours. Short.",
+      "extractionState" : "manual"
+    },
+    "Fur colours, night skies, 3 looks" : {
+      "comment" : "Wardrobe (outfits) sheet."
+    },
+    "Furious" : {
+      "comment" : "Mood label (temper gauge, VoiceOver). One word.",
+      "extractionState" : "manual"
+    },
+    "furious" : {
+      "comment" : "Siri / widget status.",
+      "extractionState" : "manual"
+    },
+    "Galaxy" : {
+      "comment" : "Wardrobe item name: background theme (sky colour). Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "Galaxy Brain" : {
+      "comment" : "Name of a ready-made outfit in the Midnight Snack collection. Short, playful.",
+      "extractionState" : "manual"
+    },
+    "Gallery opening soon." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "game time!" : {
+      "comment" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "games are cancelled." : {
+      "comment" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Games: snack toss, sock tug, cushion hunt, copycat dance." : {
+      "comment" : "Home screen. VoiceOver only (spoken, not shown).",
+      "extractionState" : "manual"
+    },
+    "gentle. or not at all." : {
+      "comment" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Get a stamp all 7 days of a week." : {
+      "comment" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction.",
+      "extractionState" : "manual"
+    },
+    "Gift at %lld stamps" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Give eight pets" : {
+      "comment" : "Daily challenge: its title on the stamp card and in VoiceOver. Imperative, short.",
+      "extractionState" : "manual"
+    },
+    "Gives your gremlin a pet without opening the app." : {
+      "comment" : "Siri / widget status. Shortcuts app: description of the action."
+    },
+    "Gives your gremlin a snack without opening the app." : {
+      "comment" : "Siri / widget status. Shortcuts app: description of the action."
+    },
+    "glaring, quietly." : {
+      "comment" : "Gremlin speech bubble (context: cross). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Glow Sock" : {
+      "comment" : "Wardrobe item name: sock for the Sock Tug game. Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "Glow Stick" : {
+      "comment" : "Wardrobe item name: neckwear. Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "Gold stamp" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries). VoiceOver only (spoken, not shown).",
+      "extractionState" : "manual"
+    },
+    "gone. mysterious." : {
+      "comment" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "good morning to my feet." : {
+      "comment" : "Gremlin speech bubble (context: morning). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "got poked too much" : {
+      "comment" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence.",
+      "extractionState" : "manual"
+    },
+    "Grape" : {
+      "comment" : "Wardrobe item name: background theme (sky colour). Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "great nap." : {
+      "comment" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "grr. hi." : {
+      "comment" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Guard the door" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "Handled mischief" : {
+      "comment" : "Points history row: why the score changed. Short.",
+      "extractionState" : "manual"
+    },
+    "hands off. briefly." : {
+      "comment" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "hang on." : {
+      "comment" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Haptics" : {
+      "comment" : "Settings toggle: vibration feedback on/off. Short."
+    },
+    "Hats" : {
+      "comment" : "Wardrobe tab name. Short.",
+      "extractionState" : "manual"
+    },
+    "heh." : {
+      "comment" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "hehe. a thought." : {
+      "comment" : "Gremlin speech bubble (something it does on its own). bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "hehehe" : {
+      "comment" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Hello, leafy friend." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "hey. that's attached." : {
+      "comment" : "Gremlin speech bubble (something it does on its own). bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "hi. again." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "History" : {
+      "comment" : "Points screen."
+    },
+    "hm." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "hmph." : {
+      "comment" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "hmph. still cross." : {
+      "comment" : "Gremlin speech bubble (context: cross). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "hold it right there." : {
+      "comment" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "hold that thought." : {
+      "comment" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Home Screen" : {
+      "comment" : "Widget preview gallery.",
+      "extractionState" : "manual"
+    },
+    "Honk. Thank you." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "hot cocoa is a food group." : {
+      "comment" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "How to earn" : {
+      "comment" : "Points screen. section heading. short."
+    },
+    "How to lose" : {
+      "comment" : "Points screen."
+    },
+    "How to Play" : {
+      "comment" : "Settings. button label. short."
+    },
+    "How's %@ treating you?" : {
+      "comment" : "Home screen. alert title. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "hug? no? hug." : {
+      "comment" : "Gremlin speech bubble (context: sweet). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Hum a lullaby" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "Hungry" : {
+      "comment" : "Home screen.",
+      "extractionState" : "manual"
+    },
+    "hungry" : {
+      "comment" : "Siri / widget status.",
+      "extractionState" : "manual"
+    },
+    "Hungry %lld%%" : {
+      "comment" : "Home screen. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed. '%%' is a literal percent sign.",
+      "extractionState" : "manual"
+    },
+    "Hunt" : {
+      "comment" : "Short name of the Cushion Hunt game under its icon. Very short.",
+      "extractionState" : "manual"
+    },
+    "I accept this tribute." : {
+      "comment" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I almost caught the biscuit." : {
+      "comment" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I am a storm." : {
+      "comment" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I am the night." : {
+      "comment" : "Midnight Snack performance. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I ate the evidence." : {
+      "comment" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I bite. a bit." : {
+      "comment" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I can hear the cupboard." : {
+      "comment" : "Gremlin speech bubble (context: hungry). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I chose to look this good." : {
+      "comment" : "Gremlin speech bubble (context: outfit). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I could eat a button." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I demand a softer opponent." : {
+      "comment" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I did warn you." : {
+      "comment" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I didn't know I could do that." : {
+      "comment" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I dream in little snack arcs." : {
+      "comment" : "Gremlin speech bubble (context: snackMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "i drew on the wall. it's you" : {
+      "comment" : "Diary fragment for the mischief line “I drew on the wall. It's you.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code).",
+      "extractionState" : "manual"
+    },
+    "I drew on the wall. It's you." : {
+      "comment" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”').",
+      "extractionState" : "manual"
+    },
+    "i found a sock. it's mine now" : {
+      "comment" : "Diary fragment for the mischief line “I found a sock. It's mine now.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code).",
+      "extractionState" : "manual"
+    },
+    "I found a sock. It's mine now." : {
+      "comment" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”').",
+      "extractionState" : "manual"
+    },
+    "I grew?!" : {
+      "comment" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I had my reasons." : {
+      "comment" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I have a cupboard to inspect." : {
+      "comment" : "Gremlin speech bubble (context: menace). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I have a tiny agenda." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I have acquired no wisdom." : {
+      "comment" : "Gremlin speech bubble (context: return). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I have important standing." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I have indoor zoomies." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I have plans." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I heard a wrapper." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I improved it." : {
+      "comment" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I invented that dance." : {
+      "comment" : "Gremlin speech bubble (context: danceMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I just charged these feet." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I kept the floor company." : {
+      "comment" : "Gremlin speech bubble (context: return). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I kept this corner warm." : {
+      "comment" : "Gremlin speech bubble (context: sweet). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I learned absolutely enough." : {
+      "comment" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I let you win." : {
+      "comment" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I licked a snowflake. it left." : {
+      "comment" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I licked it. it's mine." : {
+      "comment" : "Gremlin speech bubble (context: menace). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I live here now." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I meant to do most of that." : {
+      "comment" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I need a digestion break." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I need a minute." : {
+      "comment" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I remember everything." : {
+      "comment" : "Gremlin speech bubble (context: cross). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I saved you a crumb." : {
+      "comment" : "Gremlin speech bubble (context: sweet). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I see that." : {
+      "comment" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I shall act surprised again." : {
+      "comment" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I slept on my scheme." : {
+      "comment" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "i sneezed on purpose" : {
+      "comment" : "Diary fragment for the mischief line “I sneezed on purpose.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code).",
+      "extractionState" : "manual"
+    },
+    "I sneezed on purpose." : {
+      "comment" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”').",
+      "extractionState" : "manual"
+    },
+    "I trained for eleven seconds." : {
+      "comment" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I want to bite the snow." : {
+      "comment" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I was dreaming!" : {
+      "comment" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I was on a dream break." : {
+      "comment" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I was perfectly camouflaged." : {
+      "comment" : "Gremlin speech bubble (context: huntMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I wasn't asleep." : {
+      "comment" : "Gremlin speech bubble (something it does on its own). bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I wasn't purring." : {
+      "comment" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I won the sock off %@. It will not forget this." : {
+      "comment" : "Result screen after a mini-game. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "I would like a tiny podium." : {
+      "comment" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I'll nap when I choose." : {
+      "comment" : "Gremlin speech bubble (reaction: spite). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I'm a snowball now." : {
+      "comment" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I'm awake in instalments." : {
+      "comment" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I'm back." : {
+      "comment" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I'm counting to ten. slowly." : {
+      "comment" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I'm fuming." : {
+      "comment" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I'm gonna win." : {
+      "comment" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I'm keeping you." : {
+      "comment" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I'm not a button." : {
+      "comment" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I'm not stepping in that." : {
+      "comment" : "Gremlin speech bubble (context: mess). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I'm plotting nothing." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I'm still a bit cross." : {
+      "comment" : "Gremlin speech bubble (context: cross). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I'm the best." : {
+      "comment" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I'm up. happy?" : {
+      "comment" : "Gremlin speech bubble (reaction: spite). Its own voice: small, smug, playful; mostly lowercase. / Game feedback. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I've been studying the sock." : {
+      "comment" : "Gremlin speech bubble (context: tugMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I've developed snack reflexes." : {
+      "comment" : "Gremlin speech bubble (context: snackMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "I've rearranged the air." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "important paper. now confetti" : {
+      "comment" : "Diary fragment for the mischief line “Important paper. Now confetti.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code).",
+      "extractionState" : "manual"
+    },
+    "Important paper. Now confetti." : {
+      "comment" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”').",
+      "extractionState" : "manual"
+    },
+    "interesting. suspiciously so." : {
+      "comment" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Introduce them politely" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "is breakfast a hobby?" : {
+      "comment" : "Gremlin speech bubble (context: morning). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "is snow a snack?" : {
+      "comment" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "is that for me?" : {
+      "comment" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "it came back." : {
+      "comment" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "It hid too well" : {
+      "comment" : "Result screen after a mini-game.",
+      "extractionState" : "manual"
+    },
+    "It kept the sock" : {
+      "comment" : "Result screen after a mini-game.",
+      "extractionState" : "manual"
+    },
+    "it smells like regret." : {
+      "comment" : "Gremlin speech bubble (context: mess). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "it was like that already." : {
+      "comment" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "It won’t let go of something." : {
+      "comment" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer.",
+      "extractionState" : "manual"
+    },
+    "It's hiding under the %@ cushion. Listen for the swaps." : {
+      "comment" : "Cushion Hunt game. VoiceOver only (spoken, not shown). Placeholders: %@ = a cushion position (left / middle / right). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "It's OK 😐" : {
+      "comment" : "Home screen. button label. short."
+    },
+    "it's snowing. on purpose?" : {
+      "comment" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. / Game feedback. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "itchy ear. one sec." : {
+      "comment" : "Gremlin speech bubble (something it does on its own). bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "It’s tired of you. Let it be." : {
+      "comment" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer.",
+      "extractionState" : "manual"
+    },
+    "just a little moment." : {
+      "comment" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "just checking on the dark." : {
+      "comment" : "Gremlin speech bubble (context: night). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Keep coming back." : {
+      "comment" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer.",
+      "extractionState" : "manual"
+    },
+    "Known for: “%@”" : {
+      "comment" : "Diary sheet / rap sheet card. Placeholders: %@ = a mischief line. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "later. belly's busy." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Leaf" : {
+      "comment" : "Wardrobe item name: hat. Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "Left" : {
+      "comment" : "Dance move direction (VoiceOver). Short."
+    },
+    "left" : {
+      "comment" : "Cushion position, fills %@ in Cushion Hunt VoiceOver sentences ('under the left cushion').",
+      "extractionState" : "manual"
+    },
+    "Left hungry" : {
+      "comment" : "Points history row: why the score changed. Short.",
+      "extractionState" : "manual"
+    },
+    "left, left, up, sorry." : {
+      "comment" : "Gremlin speech bubble (context: danceMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Let it" : {
+      "comment" : "Mischief choice button: let the gremlin carry on. Very short.",
+      "extractionState" : "manual"
+    },
+    "Let it have a proper nap" : {
+      "comment" : "Daily challenge: its title on the stamp card and in VoiceOver. Imperative, short.",
+      "extractionState" : "manual"
+    },
+    "Let it keep the sock" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "Let it nap" : {
+      "comment" : "First-run guide.",
+      "extractionState" : "manual"
+    },
+    "Let it nap for 5 minutes." : {
+      "comment" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction.",
+      "extractionState" : "manual"
+    },
+    "Let it pick the show" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "Let it vacuum them" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "Let it win the stare-off" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "Let its mischief happen. Often." : {
+      "comment" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction.",
+      "extractionState" : "manual"
+    },
+    "let me finish this bit." : {
+      "comment" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "let me recharge my nonsense." : {
+      "comment" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Let's go" : {
+      "comment" : "First-run guide.",
+      "extractionState" : "manual"
+    },
+    "Level %lld" : {
+      "comment" : "Level number (game progress). Short. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Level %lld. %lld points to level %lld." : {
+      "comment" : "Result screen after a mini-game. Placeholders: %1$lld = a number; %2$lld = a number; %3$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "level up!" : {
+      "comment" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Little Menace" : {
+      "comment" : "App name (brand). Keep in English."
+    },
+    "LITTLE MENACE PD" : {
+      "comment" : "Joke 'police department' header on the mugshot card. Keep the brand in English; 'PD' may be adapted (e.g. the local word for police). All caps."
+    },
+    "Loading price…" : {
+      "comment" : "Wardrobe (outfits) sheet.",
+      "extractionState" : "manual"
+    },
+    "Lock Screen" : {
+      "comment" : "Widget preview gallery.",
+      "extractionState" : "manual"
+    },
+    "Look under this one" : {
+      "comment" : "Cushion Hunt game. VoiceOver only (spoken, not shown).",
+      "extractionState" : "manual"
+    },
+    "losing builds fluff." : {
+      "comment" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Lost" : {
+      "comment" : "Result screen after a mini-game.",
+      "extractionState" : "manual"
+    },
+    "Love it 😀" : {
+      "comment" : "Home screen. button label. short."
+    },
+    "lovely day for an alibi." : {
+      "comment" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Made a mess" : {
+      "comment" : "Home screen.",
+      "extractionState" : "manual"
+    },
+    "Making the video…" : {
+      "comment" : "Share card."
+    },
+    "Masterpiece. Obviously." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "maximum biscuit reached." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "middle" : {
+      "comment" : "Cushion position, fills %@ in Cushion Hunt VoiceOver sentences.",
+      "extractionState" : "manual"
+    },
+    "Midnight" : {
+      "comment" : "Wardrobe item name: background theme (sky colour). Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "Midnight Snack" : {
+      "comment" : "Name of the paid collection. Brand name: keep in English. / Name of the paid collection (brand). Keep in English."
+    },
+    "midnight snack run." : {
+      "comment" : "Midnight Snack performance. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "mine?" : {
+      "comment" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Minus %lld points. %@." : {
+      "comment" : "Game feedback. VoiceOver only (spoken, not shown). Placeholders: %1$lld = a number; %2$@ = why the points changed (a Points history label). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Mischief" : {
+      "comment" : "Diary sheet / rap sheet card.",
+      "extractionState" : "manual"
+    },
+    "Missed." : {
+      "comment" : "Snack Toss game. VoiceOver only (spoken, not shown).",
+      "extractionState" : "manual"
+    },
+    "mmf!" : {
+      "comment" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "mm… blanket…" : {
+      "comment" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "mm… mine…" : {
+      "comment" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Monday" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries).",
+      "extractionState" : "manual"
+    },
+    "Mood: %@" : {
+      "comment" : "Temper gauge. Placeholders: %@ = the mood (Annoyed / Angry / Furious). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Moon Charm" : {
+      "comment" : "Wardrobe item name: neckwear. Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "Moon Howl" : {
+      "comment" : "Name of a Midnight Snack performance (the gremlin howls at the moon). Short.",
+      "extractionState" : "manual"
+    },
+    "Moon Sock" : {
+      "comment" : "Wardrobe item name: sock for the Sock Tug game. Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "moonlight suits my ears." : {
+      "comment" : "Gremlin speech bubble (context: night). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "mop. please." : {
+      "comment" : "Gremlin speech bubble (context: mess). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "More" : {
+      "comment" : "Home screen. VoiceOver only (spoken, not shown)."
+    },
+    "more. now." : {
+      "comment" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "morning hair. all of it." : {
+      "comment" : "Gremlin speech bubble (context: morning). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "morning, human." : {
+      "comment" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Moss Fur" : {
+      "comment" : "Wardrobe item name: fur colour. Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "Move the cup" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "much better." : {
+      "comment" : "Game feedback. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "my alibi is adorable." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. / Game feedback. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "my belly filed a complaint." : {
+      "comment" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "my ears are cold. fix it." : {
+      "comment" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "my ears are on low power." : {
+      "comment" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "my ears are sulking." : {
+      "comment" : "Gremlin speech bubble (context: cross). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "my ears feel qualified." : {
+      "comment" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "my eyelids disagree." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "my eyes aren't dressed yet." : {
+      "comment" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "my feet still remember." : {
+      "comment" : "Gremlin speech bubble (context: danceMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "my grip is mostly confidence." : {
+      "comment" : "Gremlin speech bubble (context: tugMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "my hiding spot is classified." : {
+      "comment" : "Gremlin speech bubble (context: huntMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "my lunch has gone missing." : {
+      "comment" : "Gremlin speech bubble (context: hungry). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "my mouth has excellent aim." : {
+      "comment" : "Gremlin speech bubble (context: snackMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "my moves are copyrighted." : {
+      "comment" : "Gremlin speech bubble (context: danceMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "my one weakness. head pats." : {
+      "comment" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "my paws have clocked out." : {
+      "comment" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "my plans have little legs." : {
+      "comment" : "Gremlin speech bubble (context: menace). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "my snack shelf is full." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "my strategy was decorative." : {
+      "comment" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "my tail gave nothing away." : {
+      "comment" : "Gremlin speech bubble (context: huntMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Name" : {
+      "comment" : "Text field label: the gremlin's name."
+    },
+    "Name me?" : {
+      "comment" : "Placeholder in the name field, in the gremlin's voice. Short."
+    },
+    "Nap" : {
+      "comment" : "Verb: button that puts the gremlin down for a nap. Short.",
+      "extractionState" : "manual"
+    },
+    "nap first." : {
+      "comment" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "nap soon?" : {
+      "comment" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "nap tank: full." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "napped" : {
+      "comment" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence.",
+      "extractionState" : "manual"
+    },
+    "napped %lld times" : {
+      "comment" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Naps restore energy. Waking it early costs points." : {
+      "comment" : "First-run guide.",
+      "extractionState" : "manual"
+    },
+    "nearly. probably." : {
+      "comment" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Neck" : {
+      "comment" : "Wardrobe tab name: neckwear (bells, scarves). Short.",
+      "extractionState" : "manual"
+    },
+    "Neckwear" : {
+      "comment" : "Midnight Snack collection screen.",
+      "extractionState" : "manual"
+    },
+    "Neon Night" : {
+      "comment" : "Wardrobe item name: background theme (sky colour). Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "never again. probably." : {
+      "comment" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "NEW" : {
+      "comment" : "Badge on the newest mini-game. Very short, all caps where the script has caps."
+    },
+    "new level. same feet." : {
+      "comment" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "new nap. same menace." : {
+      "comment" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Next" : {
+      "comment" : "First-run guide.",
+      "extractionState" : "manual"
+    },
+    "next time, hide the ears." : {
+      "comment" : "Gremlin speech bubble (context: huntMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "next time. tiny promise." : {
+      "comment" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Night Owl" : {
+      "comment" : "Name of a ready-made outfit in the Midnight Snack collection. Short, playful.",
+      "extractionState" : "manual"
+    },
+    "night shift. tiny staff." : {
+      "comment" : "Gremlin speech bubble (context: night). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Nightcap" : {
+      "comment" : "Wardrobe item name: hat. Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "No collection purchases to restore." : {
+      "comment" : "Midnight Snack collection screen.",
+      "extractionState" : "manual"
+    },
+    "no regrets." : {
+      "comment" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "no room at the inn." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "no rules about being cute." : {
+      "comment" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "No stamp that day." : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries).",
+      "extractionState" : "manual"
+    },
+    "No thanks" : {
+      "comment" : "Home screen."
+    },
+    "no thoughts. one scheme." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "NO." : {
+      "comment" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "No. %@" : {
+      "comment" : "Mugshot card: case number ('No. 12345'). Placeholders: %@ = a 5-digit case number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "no. I'm awake now." : {
+      "comment" : "Gremlin speech bubble (reaction: spite). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "nom." : {
+      "comment" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Nom. Evidence gone." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "nope. stuffed." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "not a crumb more." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Not found yet" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries). VoiceOver only (spoken, not shown).",
+      "extractionState" : "manual"
+    },
+    "Not great 😠" : {
+      "comment" : "Home screen. button label. short."
+    },
+    "Not hungry" : {
+      "comment" : "Home screen.",
+      "extractionState" : "manual"
+    },
+    "not my puddle." : {
+      "comment" : "Gremlin speech bubble (context: mess). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Not now" : {
+      "comment" : "Button: dismiss (the review question / the name prompt). Short."
+    },
+    "not sleeping. out of spite." : {
+      "comment" : "Gremlin speech bubble (reaction: spite). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "not talking. mostly." : {
+      "comment" : "Gremlin speech bubble (context: cross). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Not there. It was under the %@ cushion." : {
+      "comment" : "Cushion Hunt game. VoiceOver only (spoken, not shown). Placeholders: %@ = a cushion position (left / middle / right). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Not there. One guess left." : {
+      "comment" : "Cushion Hunt game. VoiceOver only (spoken, not shown).",
+      "extractionState" : "manual"
+    },
+    "not tired!" : {
+      "comment" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "not. now." : {
+      "comment" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. / Game feedback. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "noted." : {
+      "comment" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Nothing" : {
+      "comment" : "Wardrobe (outfits) sheet.",
+      "extractionState" : "manual"
+    },
+    "nothing" : {
+      "comment" : "Wardrobe (outfits) sheet.",
+      "extractionState" : "manual"
+    },
+    "nothing happened. suspicious." : {
+      "comment" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence.",
+      "extractionState" : "manual"
+    },
+    "Nothing to restore on this Apple Account." : {
+      "comment" : "Settings.",
+      "extractionState" : "manual"
+    },
+    "nothing written yet. give it a day." : {
+      "comment" : "Diary sheet / rap sheet card."
+    },
+    "Nothing yet. Go say hi." : {
+      "comment" : "Points screen."
+    },
+    "Notifications are off in iOS Settings" : {
+      "comment" : "Settings. button label. short."
+    },
+    "Now!" : {
+      "comment" : "Sock Tug game. VoiceOver only (spoken, not shown).",
+      "extractionState" : "manual"
+    },
+    "Nudge me later?" : {
+      "comment" : "Home screen."
+    },
+    "off-duty menace." : {
+      "comment" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Offer a proper plate" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "Offer a tissue" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "Offer real paper" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "oh, it's you. excellent." : {
+      "comment" : "Gremlin speech bubble (context: return). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "oh, you're on." : {
+      "comment" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "oh. that's nice." : {
+      "comment" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "oh? OH?" : {
+      "comment" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "okay. OKAY." : {
+      "comment" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "one ear is still asleep." : {
+      "comment" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "one eyelid at a time." : {
+      "comment" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "one for me. none for gravity." : {
+      "comment" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "One guess. That’s all." : {
+      "comment" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer.",
+      "extractionState" : "manual"
+    },
+    "one more and I file a report." : {
+      "comment" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "one more and I pop." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "One more stamp and %@'s weekly gift is yours. Last day!" : {
+      "comment" : "notification: reminder body. %@ = the gremlin's name (or 'Your gremlin'). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "One more stamp gets this week's bonus. Last day!" : {
+      "comment" : "notification: reminder body. %@ = the gremlin's name (or 'Your gremlin').",
+      "extractionState" : "manual"
+    },
+    "one more tiny secret." : {
+      "comment" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "One of this week's stamps." : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries).",
+      "extractionState" : "manual"
+    },
+    "One purchase. Yours to keep." : {
+      "comment" : "Wardrobe (outfits) sheet."
+    },
+    "one scheme at a time." : {
+      "comment" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "one thing at a time." : {
+      "comment" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "only two paws, you know." : {
+      "comment" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "ooh, new!" : {
+      "comment" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "ooh. warm cable." : {
+      "comment" : "Gremlin speech bubble (something it does on its own). bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "oops is a complete sentence." : {
+      "comment" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Oops!" : {
+      "comment" : "Copycat Dance game.",
+      "extractionState" : "manual"
+    },
+    "Oops. %lld moves." : {
+      "comment" : "Copycat Dance game. VoiceOver only (spoken, not shown). Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "oops. on the floor." : {
+      "comment" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "our little routine. I like it." : {
+      "comment" : "Gremlin speech bubble (context: return). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Paper Crown" : {
+      "comment" : "Wardrobe item name: hat. Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "Party! Unplanned!" : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Password: snacks." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Past its bedtime. And yours." : {
+      "comment" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer.",
+      "extractionState" : "manual"
+    },
+    "paws are occupied." : {
+      "comment" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Perfect snack toss" : {
+      "comment" : "Discovery (achievement) name, shown once found. Short.",
+      "extractionState" : "manual"
+    },
+    "personal space, please." : {
+      "comment" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Pet" : {
+      "comment" : "Verb: button / action that pets (strokes) the gremlin. Short."
+    },
+    "Pet it to calm it down" : {
+      "comment" : "Temper gauge. VoiceOver only (spoken, not shown).",
+      "extractionState" : "manual"
+    },
+    "Pet to calm" : {
+      "comment" : "Temper gauge.",
+      "extractionState" : "manual"
+    },
+    "Pet Your Gremlin" : {
+      "comment" : "Siri / widget status. Siri / Shortcuts action title. short."
+    },
+    "Pets make it happy. Try the chin, ears, belly and tail: one is today's favourite. Drag to squish, hold for a sly grin. Too many, too fast, and it gets annoyed." : {
+      "comment" : "First-run guide.",
+      "extractionState" : "manual"
+    },
+    "Petted" : {
+      "comment" : "Points history row: why the score changed. Short.",
+      "extractionState" : "manual"
+    },
+    "Pick a look" : {
+      "comment" : "Midnight Snack collection screen."
+    },
+    "Plant: zero. Me: one." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Play" : {
+      "comment" : "Verb: button that opens the mini-games. Short.",
+      "extractionState" : "manual"
+    },
+    "Play a round after midnight." : {
+      "comment" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction.",
+      "extractionState" : "manual"
+    },
+    "Play again" : {
+      "comment" : "Result screen after a mini-game. VoiceOver only (spoken, not shown)."
+    },
+    "Play any round to get today's stamp." : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries).",
+      "extractionState" : "manual"
+    },
+    "Play for points" : {
+      "comment" : "First-run guide.",
+      "extractionState" : "manual"
+    },
+    "Play hunt the keys" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "Play on another day this week to fill it." : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries).",
+      "extractionState" : "manual"
+    },
+    "Play three different games" : {
+      "comment" : "Daily challenge: its title on the stamp card and in VoiceOver. Imperative, short.",
+      "extractionState" : "manual"
+    },
+    "Played a round" : {
+      "comment" : "Points history row: why the score changed. Short.",
+      "extractionState" : "manual"
+    },
+    "Played after midnight" : {
+      "comment" : "Discovery (achievement) name, shown once found. Short.",
+      "extractionState" : "manual"
+    },
+    "Played while worn out" : {
+      "comment" : "Points history row: why the score changed. Short.",
+      "extractionState" : "manual"
+    },
+    "please admire the feet." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "please ask the belly later." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "please update my tiny badge." : {
+      "comment" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Plum Fur" : {
+      "comment" : "Wardrobe item name: fur colour. Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "Points" : {
+      "comment" : "Noun: the score. Button / screen title. Short."
+    },
+    "points" : {
+      "comment" : "Noun, after the score number on the share card ('1,240 points'). Short."
+    },
+    "Points can go down, even below zero, and losing them makes it cross. Your level never drops." : {
+      "comment" : "Points screen."
+    },
+    "Poked too much" : {
+      "comment" : "Points history row: why the score changed. Short.",
+      "extractionState" : "manual"
+    },
+    "Pokes resented" : {
+      "comment" : "Diary sheet / rap sheet card.",
+      "extractionState" : "manual"
+    },
+    "Pool" : {
+      "comment" : "Wardrobe item name: background theme (sky colour). Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "practising my victory chew." : {
+      "comment" : "Gremlin speech bubble (context: snackMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "prepare for small chaos." : {
+      "comment" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Pretend not to see" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "Preview %@" : {
+      "comment" : "Midnight Snack collection screen. / Wardrobe (outfits) sheet. Placeholders: %@ = a Midnight Snack performance name. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Previews it on your gremlin" : {
+      "comment" : "Wardrobe (outfits) sheet. VoiceOver only (spoken, not shown).",
+      "extractionState" : "manual"
+    },
+    "Privacy" : {
+      "comment" : "Settings. button label. short."
+    },
+    "professionally small now." : {
+      "comment" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "promoted to senior menace." : {
+      "comment" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Puddle" : {
+      "comment" : "Home screen. VoiceOver only (spoken, not shown)."
+    },
+    "Pull" : {
+      "comment" : "Sock Tug game. VoiceOver only (spoken, not shown)."
+    },
+    "Pull when it gets tired" : {
+      "comment" : "Mini-game hint shown at the top while playing Sock Tug. Short.",
+      "extractionState" : "manual"
+    },
+    "Pulling hard" : {
+      "comment" : "Sock Tug game.",
+      "extractionState" : "manual"
+    },
+    "Purchases restored." : {
+      "comment" : "Settings.",
+      "extractionState" : "manual"
+    },
+    "put that in my scrapbook." : {
+      "comment" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "quiet paws. loud thoughts." : {
+      "comment" : "Gremlin speech bubble (context: night). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Rap sheet for %@: %lld mischief, %lld snacks refused, %lld pokes resented." : {
+      "comment" : "Diary sheet / rap sheet card. Placeholders: %1$@ = the gremlin's name (or 'Your gremlin'); %2$lld = a number; %3$lld = a number; %4$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "ready for mild trouble." : {
+      "comment" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "ready. set. menace." : {
+      "comment" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Recent" : {
+      "comment" : "Points screen. section heading. short."
+    },
+    "refund. returned." : {
+      "comment" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "refused %lld more" : {
+      "comment" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "rematch." : {
+      "comment" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "remember that." : {
+      "comment" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Reminders" : {
+      "comment" : "Settings toggle: daily reminder notifications on/off. Short."
+    },
+    "rested. dangerous." : {
+      "comment" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Restore Purchases" : {
+      "comment" : "Settings. button label. short."
+    },
+    "Restore purchases" : {
+      "comment" : "Midnight Snack collection screen. button label. short."
+    },
+    "rhythm is a snack." : {
+      "comment" : "Gremlin speech bubble (context: danceMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Right" : {
+      "comment" : "Dance move direction (VoiceOver). Short."
+    },
+    "right" : {
+      "comment" : "Cushion position, fills %@ in Cushion Hunt VoiceOver sentences.",
+      "extractionState" : "manual"
+    },
+    "right where we left our paws." : {
+      "comment" : "Gremlin speech bubble (context: return). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "rude." : {
+      "comment" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Rules" : {
+      "comment" : "Points screen."
+    },
+    "running on crumbs." : {
+      "comment" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "same menace. new silhouette." : {
+      "comment" : "Gremlin speech bubble (context: outfit). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Saturday" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries).",
+      "extractionState" : "manual"
+    },
+    "Save name" : {
+      "comment" : "Home screen. VoiceOver only (spoken, not shown)."
+    },
+    "saving my schemes for later." : {
+      "comment" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "saving that for later." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "saving the zoomies." : {
+      "comment" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Saw the first snow" : {
+      "comment" : "Discovery (achievement) name, shown once found. Short.",
+      "extractionState" : "manual"
+    },
+    "Say bless you" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "say sorry with pats." : {
+      "comment" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Scarf" : {
+      "comment" : "Wardrobe item name: neckwear. Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "Science happened." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Science must happen" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "secret softie" : {
+      "comment" : "Share card.",
+      "extractionState" : "manual"
+    },
+    "See all" : {
+      "comment" : "Wardrobe (outfits) sheet."
+    },
+    "See how it's doing, and pet or feed it right from here." : {
+      "comment" : "Widget. widget / Live Activity. short. widget gallery text."
+    },
+    "Send Feedback" : {
+      "comment" : "Settings. button label. short."
+    },
+    "serious game face." : {
+      "comment" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Settings" : {
+      "comment" : "Noun: menu item / screen title. Short."
+    },
+    "Seven stamps in a week" : {
+      "comment" : "Discovery (achievement) name, shown once found. Short.",
+      "extractionState" : "manual"
+    },
+    "Share" : {
+      "comment" : "Verb: share button / menu item. Short."
+    },
+    "Share card video of %@, %lld points, level %lld" : {
+      "comment" : "Share card. Placeholders: %1$@ = the gremlin's name (or 'Your gremlin'); %2$lld = a number; %3$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Share the rap sheet" : {
+      "comment" : "Diary sheet / rap sheet card. button label. short."
+    },
+    "shh. important nap." : {
+      "comment" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "shiny jangly things. hidden" : {
+      "comment" : "Diary fragment for the mischief line “Shiny jangly things. Hidden.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code).",
+      "extractionState" : "manual"
+    },
+    "Shiny jangly things. Hidden." : {
+      "comment" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”').",
+      "extractionState" : "manual"
+    },
+    "Show" : {
+      "comment" : "Points screen: label of the History / Rules switch (mostly hidden). Short."
+    },
+    "Shows how points work" : {
+      "comment" : "Score on the home screen. VoiceOver only (spoken, not shown)."
+    },
+    "Shows this look on the gremlin" : {
+      "comment" : "Midnight Snack collection screen. VoiceOver only (spoken, not shown)."
+    },
+    "Skies" : {
+      "comment" : "Wardrobe tab name: background themes. Short.",
+      "extractionState" : "manual"
+    },
+    "Skip" : {
+      "comment" : "First-run guide. button label. short."
+    },
+    "sleep is cancelled." : {
+      "comment" : "Gremlin speech bubble (reaction: spite). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "sleep is for later." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Sleep Mask" : {
+      "comment" : "Wardrobe item name: hat. Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "Sleepy" : {
+      "comment" : "Home screen.",
+      "extractionState" : "manual"
+    },
+    "sleepy" : {
+      "comment" : "Siri / widget status.",
+      "extractionState" : "manual"
+    },
+    "Sleepy %lld%%" : {
+      "comment" : "Home screen. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed. '%%' is a literal percent sign.",
+      "extractionState" : "manual"
+    },
+    "sleepy is a whole mood." : {
+      "comment" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "sleepy menace." : {
+      "comment" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "small discovery. big ears." : {
+      "comment" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Small hours. Big nonsense." : {
+      "comment" : "Midnight Snack collection screen."
+    },
+    "small paws. big result." : {
+      "comment" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "smells like crumbs." : {
+      "comment" : "Gremlin speech bubble (something it does on its own). bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Snack" : {
+      "comment" : "Short name of the Snack Toss game under its icon. Very short."
+    },
+    "snack acquired." : {
+      "comment" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "snack queue is closed." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "snack thoughts. only snacks." : {
+      "comment" : "Gremlin speech bubble (context: hungry). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Snack toss" : {
+      "comment" : "Mini-game name (translate). VoiceOver label of its button.",
+      "extractionState" : "manual"
+    },
+    "Snack toss? %@ is warming up." : {
+      "comment" : "notification: daily reminder body. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Snacks refused" : {
+      "comment" : "Diary sheet / rap sheet card.",
+      "extractionState" : "manual"
+    },
+    "So close." : {
+      "comment" : "Result screen after a mini-game.",
+      "extractionState" : "manual"
+    },
+    "Sock tug" : {
+      "comment" : "Mini-game name (translate): tug of war with a sock."
+    },
+    "Socks" : {
+      "comment" : "Wardrobe tab name: socks for the Sock Tug game. Short.",
+      "extractionState" : "manual"
+    },
+    "socks at dawn." : {
+      "comment" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "softness is a strategy." : {
+      "comment" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "someone should clean that." : {
+      "comment" : "Gremlin speech bubble (context: mess). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Something about snacks…" : {
+      "comment" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer.",
+      "extractionState" : "manual"
+    },
+    "something will fall today." : {
+      "comment" : "Gremlin speech bubble (context: menace). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Sound" : {
+      "comment" : "Settings toggle: sound effects on/off. Short."
+    },
+    "Spoilsport. Cute spoilsport." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Stamp %lld" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Stamp %lld this week" : {
+      "comment" : "Mini-game screen. VoiceOver only (spoken, not shown). / Game feedback. VoiceOver only (spoken, not shown). Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Stamp all 7 days for a discovery." : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries).",
+      "extractionState" : "manual"
+    },
+    "STAMP CARD" : {
+      "comment" : "Header of the weekly stamp card. All caps where the script has caps."
+    },
+    "Stamped" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries).",
+      "extractionState" : "manual"
+    },
+    "Stamps" : {
+      "comment" : "Noun: menu item that opens the weekly stamp card. Short."
+    },
+    "Star Clip" : {
+      "comment" : "Wardrobe item name: hat. Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "Start Over" : {
+      "comment" : "Settings. button label. short."
+    },
+    "Start Over resets %@'s level, points, stamps and discoveries. Purchases stay yours." : {
+      "comment" : "Settings. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Start over with a new gremlin?" : {
+      "comment" : "Settings. alert title."
+    },
+    "stay a bit?" : {
+      "comment" : "Gremlin speech bubble (context: sweet). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "steam is coming out." : {
+      "comment" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "still a biscuit athlete." : {
+      "comment" : "Gremlin speech bubble (context: snackMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "still doing the first thing." : {
+      "comment" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "still fits in your phone." : {
+      "comment" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "still got wiggles." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "still thinking about that sock." : {
+      "comment" : "Gremlin speech bubble (context: tugMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Stop it" : {
+      "comment" : "Mischief choice button: stop the gremlin. Very short.",
+      "extractionState" : "manual"
+    },
+    "Stop its mischief. Often." : {
+      "comment" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction.",
+      "extractionState" : "manual"
+    },
+    "Store unavailable" : {
+      "comment" : "Wardrobe (outfits) sheet. / Wardrobe (outfits) sheet. VoiceOver only (spoken, not shown).",
+      "extractionState" : "manual"
+    },
+    "Store unavailable. Try again" : {
+      "comment" : "Wardrobe (outfits) sheet. VoiceOver only (spoken, not shown).",
+      "extractionState" : "manual"
+    },
+    "Stripe Sock" : {
+      "comment" : "Wardrobe item name: sock for the Sock Tug game. Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "Sunday" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries).",
+      "extractionState" : "manual"
+    },
+    "Support" : {
+      "comment" : "Settings. button label. short."
+    },
+    "suspiciously quiet in here." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Swap for a chew toy" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "talk to the tail." : {
+      "comment" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Tangerine" : {
+      "comment" : "Wardrobe item name: background theme (sky colour). Short (shown under a 60 pt swatch).",
+      "extractionState" : "manual"
+    },
+    "tap to clean" : {
+      "comment" : "Home screen.",
+      "extractionState" : "manual"
+    },
+    "Tap to pet" : {
+      "comment" : "First-run guide.",
+      "extractionState" : "manual"
+    },
+    "Tap to toss the snack" : {
+      "comment" : "Mini-game hint shown at the top while playing Snack Toss. Short.",
+      "extractionState" : "manual"
+    },
+    "Tap, or drag the snack to its mouth. Don't feed a full belly." : {
+      "comment" : "First-run guide.",
+      "extractionState" : "manual"
+    },
+    "technically, it still works." : {
+      "comment" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "tell the cushions." : {
+      "comment" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Tell us straight. It helps make it better." : {
+      "comment" : "Home screen."
+    },
+    "Tells you how your gremlin is doing." : {
+      "comment" : "Siri / widget status. Shortcuts app: description of the action."
+    },
+    "that hit the spot." : {
+      "comment" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "that sock knows my technique." : {
+      "comment" : "Gremlin speech bubble (context: tugMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "that's enough fondling." : {
+      "comment" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "that's on you." : {
+      "comment" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "that's the spot" : {
+      "comment" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "that's the spot. today, anyway." : {
+      "comment" : "Game feedback. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "The App Store couldn't verify that purchase." : {
+      "comment" : "Store error.",
+      "extractionState" : "manual"
+    },
+    "the belly is a trap." : {
+      "comment" : "Gremlin speech bubble (something it does on its own). bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the ceiling is still there." : {
+      "comment" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the cushions know too much." : {
+      "comment" : "Gremlin speech bubble (context: huntMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the floor looks comfy." : {
+      "comment" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the floor looks sticky." : {
+      "comment" : "Gremlin speech bubble (context: mess). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the floor moved." : {
+      "comment" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the fur is getting worn." : {
+      "comment" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the furniture started it." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the moment has passed." : {
+      "comment" : "Gremlin speech bubble (reaction: spite). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the moon looks like a snack." : {
+      "comment" : "Gremlin speech bubble (context: night). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the paw prints prove nothing." : {
+      "comment" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the plant looked at me" : {
+      "comment" : "Diary fragment for the mischief line “The plant looked at me.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code).",
+      "extractionState" : "manual"
+    },
+    "The plant looked at me." : {
+      "comment" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”').",
+      "extractionState" : "manual"
+    },
+    "the remote lives here now" : {
+      "comment" : "Diary fragment for the mischief line “The remote lives here now.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code).",
+      "extractionState" : "manual"
+    },
+    "The remote lives here now." : {
+      "comment" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”').",
+      "extractionState" : "manual"
+    },
+    "the room is spinning." : {
+      "comment" : "Gremlin speech bubble (something it does on its own). bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the snack went home." : {
+      "comment" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the snow started it." : {
+      "comment" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the sock and I have history." : {
+      "comment" : "Gremlin speech bubble (context: tugMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the sock can wait." : {
+      "comment" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "The sock is ready for a rematch." : {
+      "comment" : "notification: daily reminder body.",
+      "extractionState" : "manual"
+    },
+    "The sock is yours" : {
+      "comment" : "Result screen after a mini-game.",
+      "extractionState" : "manual"
+    },
+    "the sock wins this round." : {
+      "comment" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the spoons have unionised." : {
+      "comment" : "Gremlin speech bubble (context: menace). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the stars know nothing." : {
+      "comment" : "Gremlin speech bubble (context: night). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the sun is being loud." : {
+      "comment" : "Gremlin speech bubble (context: morning). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the tail. it's back." : {
+      "comment" : "Gremlin speech bubble (something it does on its own). bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the window is cold. I checked." : {
+      "comment" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "the zoomies haven't left." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "thinking with my ears." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "This can't be undone." : {
+      "comment" : "Settings."
+    },
+    "this floor is mine." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "this is my good side. both." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "this noodle tastes electric" : {
+      "comment" : "Diary fragment for the mischief line “This noodle tastes electric.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code).",
+      "extractionState" : "manual"
+    },
+    "This noodle tastes electric." : {
+      "comment" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”').",
+      "extractionState" : "manual"
+    },
+    "This week" : {
+      "comment" : "Diary sheet / rap sheet card. section heading. short."
+    },
+    "those catches were delicious." : {
+      "comment" : "Gremlin speech bubble (context: snackMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Three little performances" : {
+      "comment" : "Midnight Snack collection screen."
+    },
+    "Threw up on purpose" : {
+      "comment" : "Diary sheet / rap sheet card.",
+      "extractionState" : "manual"
+    },
+    "threw up. not sorry" : {
+      "comment" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence.",
+      "extractionState" : "manual"
+    },
+    "Throw the confetti" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "Thursday" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries).",
+      "extractionState" : "manual"
+    },
+    "Tickle" : {
+      "comment" : "Verb: VoiceOver action, long-press the gremlin. Short."
+    },
+    "ticklish. don't tell." : {
+      "comment" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Time" : {
+      "comment" : "Settings: label of the reminder time picker. Short."
+    },
+    "tiny inspection underway." : {
+      "comment" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "tiny queue forming." : {
+      "comment" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "tiny snore. enormous dream." : {
+      "comment" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Tired. Pull now!" : {
+      "comment" : "Sock Tug game. VoiceOver only (spoken, not shown).",
+      "extractionState" : "manual"
+    },
+    "TODAY" : {
+      "comment" : "Label on the daily challenge ticket. Very short, all caps where the script has caps."
+    },
+    "Today" : {
+      "comment" : "Today (the day). Short."
+    },
+    "today" : {
+      "comment" : "Under the score: today's gains and losses ('today +12 −3'). Very short."
+    },
+    "Today: earned %lld, lost %lld" : {
+      "comment" : "Points screen. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "told you." : {
+      "comment" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "too awake for a blanket." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "too cross to play." : {
+      "comment" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "too easy." : {
+      "comment" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "too full." : {
+      "comment" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "too late. eyes open." : {
+      "comment" : "Gremlin speech bubble (reaction: spite). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "too many pokes." : {
+      "comment" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. / Game feedback. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "too tired to be dramatic." : {
+      "comment" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "too… sleepy…" : {
+      "comment" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Trade for belly rubs" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "Trade it for a snack" : {
+      "comment" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it').",
+      "extractionState" : "manual"
+    },
+    "trust me." : {
+      "comment" : "Gremlin speech bubble (context: menace). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Try a little trouble." : {
+      "comment" : "Midnight Snack collection screen.",
+      "extractionState" : "manual"
+    },
+    "Try again" : {
+      "comment" : "Share card. button label. short. / Wardrobe (outfits) sheet."
+    },
+    "Try on %@" : {
+      "comment" : "Midnight Snack collection screen. Placeholders: %@ = wardrobe item name(s). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Try store again" : {
+      "comment" : "Wardrobe (outfits) sheet. button label. short."
+    },
+    "Tuesday" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries).",
+      "extractionState" : "manual"
+    },
+    "Tug" : {
+      "comment" : "Short name of the Sock Tug game under its icon. Very short.",
+      "extractionState" : "manual"
+    },
+    "tug champion. self-appointed." : {
+      "comment" : "Gremlin speech bubble (context: tugMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Tug socks" : {
+      "comment" : "Midnight Snack collection screen.",
+      "extractionState" : "manual"
+    },
+    "Turned properly menacing" : {
+      "comment" : "Discovery (achievement) name, shown once found. Short.",
+      "extractionState" : "manual"
+    },
+    "Turned soft" : {
+      "comment" : "Discovery (achievement) name, shown once found. Short.",
+      "extractionState" : "manual"
+    },
+    "Undiscovered. %@ %@" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries). VoiceOver only (spoken, not shown). Placeholders: %1$@ = the discovery's cryptic nudge; %2$@ = how to earn the discovery. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Unlocked %@" : {
+      "comment" : "Game feedback. VoiceOver only (spoken, not shown). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Unlocks at level %lld" : {
+      "comment" : "Wardrobe (outfits) sheet. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Up" : {
+      "comment" : "Dance move direction (VoiceOver). Short."
+    },
+    "up to %lld a day from care" : {
+      "comment" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Up to something…" : {
+      "comment" : "Home screen."
+    },
+    "victory wiggle." : {
+      "comment" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Video" : {
+      "comment" : "Badge on the share card preview: the card is a video. Very short."
+    },
+    "Visit between 15 December and 6 January." : {
+      "comment" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction.",
+      "extractionState" : "manual"
+    },
+    "Visit on 5 different days." : {
+      "comment" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction.",
+      "extractionState" : "manual"
+    },
+    "Visited on five days" : {
+      "comment" : "Discovery (achievement) name, shown once found. Short.",
+      "extractionState" : "manual"
+    },
+    "Waiting for approval" : {
+      "comment" : "Wardrobe (outfits) sheet."
+    },
+    "Wake" : {
+      "comment" : "Verb: button that wakes the gremlin. Short.",
+      "extractionState" : "manual"
+    },
+    "Wakes in" : {
+      "comment" : "Nap Live Activity: followed by a countdown timer ('Wakes in 12:34'). Short."
+    },
+    "Want to give it a name? Name field." : {
+      "comment" : "Home screen. VoiceOver only (spoken, not shown).",
+      "extractionState" : "manual"
+    },
+    "Wardrobe" : {
+      "comment" : "Noun: menu item that opens the outfits screen. Short."
+    },
+    "warm-up wiggle." : {
+      "comment" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Warmer. Colder. Mine." : {
+      "comment" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "was it something crunchy?" : {
+      "comment" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "watch the feet." : {
+      "comment" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Watch which cushion" : {
+      "comment" : "Mini-game hint shown at the top while playing Cushion Hunt. Short.",
+      "extractionState" : "manual"
+    },
+    "Watch, then copy the moves" : {
+      "comment" : "Mini-game hint shown at the top while playing Copycat Dance. Short.",
+      "extractionState" : "manual"
+    },
+    "Watch…" : {
+      "comment" : "Copycat Dance game.",
+      "extractionState" : "manual"
+    },
+    "we found a thing." : {
+      "comment" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "we make a good little team." : {
+      "comment" : "Gremlin speech bubble (context: sweet). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "we meet again, cushions." : {
+      "comment" : "Gremlin speech bubble (context: huntMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "we should consult the sock." : {
+      "comment" : "Gremlin speech bubble (context: tugMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Wear this look" : {
+      "comment" : "Midnight Snack collection screen. button label. short."
+    },
+    "Wednesday" : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries).",
+      "extractionState" : "manual"
+    },
+    "Weekly bonus" : {
+      "comment" : "Game feedback. VoiceOver only (spoken, not shown).",
+      "extractionState" : "manual"
+    },
+    "Weekly gift" : {
+      "comment" : "Points history row: why the score changed. Short.",
+      "extractionState" : "manual"
+    },
+    "Weekly gift: %@" : {
+      "comment" : "Game feedback. VoiceOver only (spoken, not shown). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Weekly stamp bonus" : {
+      "comment" : "Points history row: why the score changed. Short.",
+      "extractionState" : "manual"
+    },
+    "welcome back to my nonsense." : {
+      "comment" : "Gremlin speech bubble (context: return). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "well, that's going in the book." : {
+      "comment" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "what have you got?" : {
+      "comment" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "What if you always said no?" : {
+      "comment" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer.",
+      "extractionState" : "manual"
+    },
+    "What if you just… let it?" : {
+      "comment" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer.",
+      "extractionState" : "manual"
+    },
+    "where did I put my legs?" : {
+      "comment" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Where did it go?" : {
+      "comment" : "Cushion Hunt game. VoiceOver only (spoken, not shown).",
+      "extractionState" : "manual"
+    },
+    "who scheduled this?" : {
+      "comment" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "who, me?" : {
+      "comment" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Win a sock tug" : {
+      "comment" : "Daily challenge: its title on the stamp card and in VoiceOver. Imperative, short.",
+      "extractionState" : "manual"
+    },
+    "Win a sock tug." : {
+      "comment" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction.",
+      "extractionState" : "manual"
+    },
+    "WINNER." : {
+      "comment" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "winter fluff activated." : {
+      "comment" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Winter gift: %@" : {
+      "comment" : "Game feedback. VoiceOver only (spoken, not shown). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "woke up this small." : {
+      "comment" : "Gremlin speech bubble (context: morning). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Woken too early" : {
+      "comment" : "Points history row: why the score changed. Short.",
+      "extractionState" : "manual"
+    },
+    "Won" : {
+      "comment" : "Result screen after a mini-game.",
+      "extractionState" : "manual"
+    },
+    "won %lld of %lld games" : {
+      "comment" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "Won a sock tug" : {
+      "comment" : "Discovery (achievement) name, shown once found. Short.",
+      "extractionState" : "manual"
+    },
+    "won every game (%lld)" : {
+      "comment" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "worth it." : {
+      "comment" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "worth the crumbs." : {
+      "comment" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "yawn. excuse my fang." : {
+      "comment" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Yes, nudge me" : {
+      "comment" : "Home screen."
+    },
+    "Yesterday" : {
+      "comment" : "Diary sheet / rap sheet card.",
+      "extractionState" : "manual"
+    },
+    "you arrived at a good wiggle." : {
+      "comment" : "Gremlin speech bubble (context: return). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "You can still preview everything." : {
+      "comment" : "Wardrobe (outfits) sheet."
+    },
+    "you cheated." : {
+      "comment" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "you know what you did." : {
+      "comment" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "you made this." : {
+      "comment" : "Gremlin speech bubble (reaction: spite). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "you may continue." : {
+      "comment" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "You played a round that day." : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries).",
+      "extractionState" : "manual"
+    },
+    "You played and finished the daily challenge." : {
+      "comment" : "Stamp card sheet (weekly stamps, challenge, discoveries).",
+      "extractionState" : "manual"
+    },
+    "you saw nothing." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "you woke it. you keep it." : {
+      "comment" : "Gremlin speech bubble (reaction: spite). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "You won!" : {
+      "comment" : "Result screen after a mini-game.",
+      "extractionState" : "manual"
+    },
+    "you're cleaning that." : {
+      "comment" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "you're my favourite." : {
+      "comment" : "Gremlin speech bubble (context: sweet). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "your battery’s low. feed it, not me." : {
+      "comment" : "Gremlin speech bubble (something it does on its own). bubble: keep as short as the English (36)",
+      "extractionState" : "manual"
+    },
+    "Your collection is restored." : {
+      "comment" : "Midnight Snack collection screen.",
+      "extractionState" : "manual"
+    },
+    "Your gremlin" : {
+      "comment" : "Stand-in for the gremlin's name before the player names it. 'your gremlin' is used mid-sentence, 'Your gremlin' at the start of a sentence or as a title. Fills %@ in many sentences. / Stand-in for the name before the player names it, at the start of a sentence or as a title."
+    },
+    "your gremlin" : {
+      "comment" : "Stand-in for the name before the player names it, mid-sentence ('Start Over resets your gremlin's level…'). Stand-in for the gremlin's name before the player names it. 'your gremlin' is used mid-sentence, 'Your gremlin' at the start of a sentence or as a title. Fills %@ in many sentences.",
+      "extractionState" : "manual"
+    },
+    "your hand is my favourite." : {
+      "comment" : "Gremlin speech bubble (context: sweet). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "Your points" : {
+      "comment" : "First-run guide.",
+      "extractionState" : "manual"
+    },
+    "Your turn" : {
+      "comment" : "Copycat Dance game. / Copycat Dance game. VoiceOver only (spoken, not shown).",
+      "extractionState" : "manual"
+    },
+    "Yours. For keeps." : {
+      "comment" : "Midnight Snack collection screen. button label. short."
+    },
+    "zzz" : {
+      "comment" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "zzz… sock… zzz" : {
+      "comment" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "zz… caught it…" : {
+      "comment" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "zz… no witnesses…" : {
+      "comment" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "zz…snack…zz" : {
+      "comment" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "…what." : {
+      "comment" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32",
+      "extractionState" : "manual"
+    },
+    "−%lld every hour it's over %lld%% hungry" : {
+      "comment" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed. '%%' is a literal percent sign.",
+      "extractionState" : "manual"
+    },
+    "−%lld for waking it within %lld minutes" : {
+      "comment" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "−%lld per pet after %lld in %lld seconds" : {
+      "comment" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %1$lld = a number; %2$lld = a number; %3$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    },
+    "−%lld per round played over %lld%% sleepy" : {
+      "comment" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed. '%%' is a literal percent sign.",
+      "extractionState" : "manual"
+    },
+    "−%lld per snack pushed on a full belly" : {
+      "comment" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed.",
+      "extractionState" : "manual"
+    }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,3878 @@
+[
+  {
+    "key" : "%@ and %@",
+    "context" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence. / Joins the last two items of a list: 'hungry and bored', 'ate a snack, napped and won 2 of 3 games'. Placeholders: %1$@ = part of the day's list of what happened; %2$@ = text filled in by the app. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@ and %@ swap.",
+    "context" : "Cushion Hunt game. VoiceOver only (spoken, not shown). Placeholders: %1$@ = a cushion position (left / middle / right); %2$@ = a cushion position (left / middle / right). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@ found something shiny. Probably yours.",
+    "context" : "notification: daily reminder body. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@ has calmed down.",
+    "context" : "Game feedback. VoiceOver only (spoken, not shown). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@ hid somewhere. Cushions look suspicious.",
+    "context" : "notification: daily reminder body. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@ is %@. Level %lld, %@ points.",
+    "context" : "Siri / widget status. Placeholders: %1$@ = the gremlin's name (or 'Your gremlin'); %2$@ = how it feels (e.g. 'hungry and bored'); %3$lld = a number; %4$@ = the score (a formatted number). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@ is angry.",
+    "context" : "Game feedback. VoiceOver only (spoken, not shown). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@ is asleep.",
+    "context" : "Siri / widget status. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@ is awake and suspiciously energetic.",
+    "context" : "notification: reminder body. %@ = the gremlin's name (or 'Your gremlin'). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@ is doing a tiny dance. Come see.",
+    "context" : "notification: daily reminder body. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@ is furious. Pet it to calm it down.",
+    "context" : "Game feedback. VoiceOver only (spoken, not shown). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@ is napping",
+    "context" : "Nap Live Activity. widget / Live Activity. short. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@ is up to something",
+    "context" : "Home screen. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@ is up to something. Come see.",
+    "context" : "notification: reminder body. %@ = the gremlin's name (or 'Your gremlin'). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@ kept the sock. Again.",
+    "context" : "Result screen after a mini-game. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@ out-hid me.",
+    "context" : "Result screen after a mini-game. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@ saved you a snack. Mostly.",
+    "context" : "notification: daily reminder body. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@ wearing %@",
+    "context" : "Wardrobe (outfits) sheet. Placeholders: %1$@ = the gremlin's name (or 'Your gremlin'); %2$@ = wardrobe item name(s). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@ ×%lld",
+    "context" : "Points history row: reason × how many times ('Fed ×3'). Placeholders: %1$@ = why the points changed (a Points history label); %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@'s diary",
+    "context" : "Diary sheet / rap sheet card. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@'s rap sheet",
+    "context" : "Diary sheet / rap sheet card. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@, %@",
+    "context" : "Diary: joins two items of a list (the last one is joined with '%@ and %@'). Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence. Placeholders: %1$@ = part of the day's list of what happened; %2$@ = part of the day's list of what happened. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@, %lld times",
+    "context" : "Points screen. Placeholders: %1$@ = why the points changed (a Points history label); %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@, in the Midnight Snack collection",
+    "context" : "Wardrobe (outfits) sheet. Placeholders: %@ = the item description so far. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@, minus %lld points",
+    "context" : "Points screen. Placeholders: %1$@ = the gremlin's name (or 'Your gremlin'); %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@, plus %lld points",
+    "context" : "Points screen. Placeholders: %1$@ = the gremlin's name (or 'Your gremlin'); %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@, selected",
+    "context" : "Wardrobe (outfits) sheet. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@, unlocks at level %lld",
+    "context" : "Wardrobe (outfits) sheet. Placeholders: %1$@ = the item description so far; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@, wearing",
+    "context" : "Wardrobe (outfits) sheet. Placeholders: %@ = the item description so far. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@, weekly stamp gift",
+    "context" : "Wardrobe (outfits) sheet. Placeholders: %@ = the item description so far. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@, winter gift",
+    "context" : "Wardrobe (outfits) sheet. Placeholders: %@ = the item description so far. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@.",
+    "context" : "Diary: ends the day's sentence (e.g. a full stop; use 。 where natural). Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence. Placeholders: %@ = part of the day's list of what happened. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@. %@",
+    "context" : "Joins a title and its explanation for VoiceOver. Placeholders: %1$@ = a title; %2$@ = its explanation. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@. %@.",
+    "context" : "Joins an item name and why it's locked, for VoiceOver. Placeholders: %1$@ = wardrobe item name(s); %2$@ = why it is locked. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@. %@. Minus %lld points",
+    "context" : "Result screen after a mini-game. Placeholders: %1$@ = 'Won' or 'Lost'; %2$@ = the round result (e.g. '6 of 8 caught'); %3$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@. %@. Plus %lld points",
+    "context" : "Result screen after a mini-game. Placeholders: %1$@ = 'Won' or 'Lost'; %2$@ = the round result (e.g. '6 of 8 caught'); %3$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@: %@",
+    "context" : "'Name: line' (VoiceOver / widget), e.g. 'Mo: hungry'. First %@ is the gremlin's name. Placeholders: %1$@ = the gremlin's name (or 'Your gremlin'); %2$@ = a gremlin speech line. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@: gold stamp",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%@: stamped",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%lld guesses left",
+    "context" : "Cushion Hunt game. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%lld items",
+    "context" : "Wardrobe (outfits) sheet. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%lld items · %lld reactions",
+    "context" : "Midnight Snack collection screen. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%lld items · yours to keep",
+    "context" : "Wardrobe (outfits) sheet. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%lld more points to level %lld. Levels unlock wardrobe items and never drop.",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%lld moves copied",
+    "context" : "Result screen after a mini-game. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%lld moves!",
+    "context" : "Copycat Dance game. / Copycat Dance game. VoiceOver only (spoken, not shown). Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%lld of %lld",
+    "context" : "First-run guide. / Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%lld of %lld caught",
+    "context" : "Result screen after a mini-game. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%lld of %lld · +%lld points",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %1$lld = a number; %2$lld = a number; %3$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%lld of 7 stamps this week. %lld earns a bonus, %lld earns a gift.",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %1$lld = a number; %2$lld = a number; %3$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%lld of 8 snacks into %@’s mouth. It’s furious.",
+    "context" : "Result screen after a mini-game. Placeholders: %1$lld = a number; %2$@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%lld percent",
+    "context" : "Need ring buttons. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%lld points to level %lld",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%lld points. Level %lld. %lld more points to level %lld.",
+    "context" : "Points screen. Placeholders: %1$lld = a number; %2$lld = a number; %3$lld = a number; %4$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%lld to level %lld",
+    "context" : "Result screen after a mini-game. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%lld to Level %lld",
+    "context" : "Points screen. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "%lld%% battery. feed it, not me.",
+    "context" : "Gremlin speech bubble (something it does on its own). bubble ≤32 Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed. '%%' is a literal percent sign."
+  },
+  {
+    "key" : "%lld. Today plus %lld, minus %lld.",
+    "context" : "Score on the home screen. Placeholders: %1$lld = a number; %2$lld = a number; %3$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "*hic*",
+    "context" : "Gremlin speech bubble (something it does on its own). bubble ≤32"
+  },
+  {
+    "key" : "*sneeze*",
+    "context" : "Gremlin speech bubble (something it does on its own). bubble ≤32"
+  },
+  {
+    "key" : "*yaaawn*",
+    "context" : "Gremlin speech bubble (something it does on its own). bubble ≤32"
+  },
+  {
+    "key" : "*yawn*",
+    "context" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "+%lld at %lld stamps in a week",
+    "context" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "+%lld for cleaning up after it",
+    "context" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "+%lld for dealing with mischief",
+    "context" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "+%lld for each discovery",
+    "context" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "+%lld for today's challenge",
+    "context" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "+%lld per pet, %@",
+    "context" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %1$lld = a number; %2$@ = 'up to 20 a day from care'. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "+%lld per snack, %@",
+    "context" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %1$lld = a number; %2$@ = 'up to 20 a day from care'. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "+%lld points when you reach %lld stamps this week.",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "+%lld to +%lld per round",
+    "context" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "+%lld when you already own every gift",
+    "context" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "...here. Nicely.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "...okay. You may enter.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "a blanket. for me. now.",
+    "context" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a first for these paws.",
+    "context" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "A free wardrobe item when you reach %lld stamps this week.",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "a fresh day to be suspicious.",
+    "context" : "Gremlin speech bubble (context: morning). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a little less dignified now.",
+    "context" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a little more legendary.",
+    "context" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a little rest will do it.",
+    "context" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a little stretch first.",
+    "context" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a master of almost invisible.",
+    "context" : "Gremlin speech bubble (context: huntMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a nap, then a rematch.",
+    "context" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "A new one every day. Finish it for +%lld points and a gold stamp.",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries). VoiceOver only (spoken, not shown). Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "a new reason to wiggle.",
+    "context" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a pat might help.",
+    "context" : "Gremlin speech bubble (context: cross). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a pat would fit, though.",
+    "context" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a perfectly normal creature.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a rehearsal, obviously.",
+    "context" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a rematch lives in my heart.",
+    "context" : "Gremlin speech bubble (context: tugMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a respectable bedtime crime.",
+    "context" : "Gremlin speech bubble (context: night). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a small lie-down, perhaps.",
+    "context" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a small, suspicious shuffle.",
+    "context" : "Gremlin speech bubble (context: menace). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a snack-shaped gap in my day.",
+    "context" : "Gremlin speech bubble (context: hungry). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a soft spot. for you.",
+    "context" : "Gremlin speech bubble (context: sweet). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "A stamp for every day you play. Gold when you finish the daily challenge.",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+  },
+  {
+    "key" : "a tiny misunderstanding.",
+    "context" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a trophy would suit me.",
+    "context" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a very good hand.",
+    "context" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a very important little look.",
+    "context" : "Gremlin speech bubble (context: outfit). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "a victim of curiosity.",
+    "context" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "A weekly gift: 5 stamps in a week",
+    "context" : "Wardrobe (outfits) sheet."
+  },
+  {
+    "key" : "A winter gift: visit between 15 December and 6 January",
+    "context" : "Wardrobe (outfits) sheet."
+  },
+  {
+    "key" : "a worthy opponent.",
+    "context" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Admire the portrait",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "after-hours nonsense.",
+    "context" : "Gremlin speech bubble (context: night). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Again",
+    "context" : "Button: play the same game again. Short."
+  },
+  {
+    "key" : "again again!",
+    "context" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "again.",
+    "context" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "All %lld items",
+    "context" : "Midnight Snack collection screen. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "all systems fluffy.",
+    "context" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "allowed %lld pets",
+    "context" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "allowed one pet",
+    "context" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence."
+  },
+  {
+    "key" : "an artistic decision.",
+    "context" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "an educational disaster.",
+    "context" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "an outfit with intentions.",
+    "context" : "Gremlin speech bubble (context: outfit). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Angry",
+    "context" : "Mood label (temper gauge, VoiceOver). One word."
+  },
+  {
+    "key" : "angry",
+    "context" : "Siri / widget status."
+  },
+  {
+    "key" : "Annoyed",
+    "context" : "Mood label (temper gauge, VoiceOver). One word."
+  },
+  {
+    "key" : "annoyed",
+    "context" : "Siri / widget status."
+  },
+  {
+    "key" : "another day. still tiny.",
+    "context" : "Gremlin speech bubble (context: return). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "anything crunchy nearby?",
+    "context" : "Gremlin speech bubble (context: hungry). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Argyle Sock",
+    "context" : "Wardrobe item name: sock for the Sock Tug game. Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "ask me after some mischief.",
+    "context" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Ask nicely for them",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "Ask to be invited",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "Asleep",
+    "context" : "Home screen."
+  },
+  {
+    "key" : "asleep",
+    "context" : "Siri / widget status."
+  },
+  {
+    "key" : "At most one gentle nudge a day, and they stop if you're away for a few days.",
+    "context" : "Settings."
+  },
+  {
+    "key" : "ate %lld snacks",
+    "context" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "ate a snack",
+    "context" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence."
+  },
+  {
+    "key" : "Aurora",
+    "context" : "Wardrobe item name: background theme (sky colour). Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "Aurora Raid",
+    "context" : "Name of a ready-made outfit in the Midnight Snack collection. Short, playful."
+  },
+  {
+    "key" : "Awake",
+    "context" : "Home screen."
+  },
+  {
+    "key" : "awake. forever. thanks.",
+    "context" : "Gremlin speech bubble (reaction: spite). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "awooo. menacingly.",
+    "context" : "Midnight Snack performance. bubble ≤32"
+  },
+  {
+    "key" : "being small is a full-time job.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Bell",
+    "context" : "Wardrobe item name: neckwear. Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "belly has a suggestion.",
+    "context" : "Gremlin speech bubble (context: hungry). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "belly says thank you.",
+    "context" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Best %lld moves",
+    "context" : "Copycat Dance game. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Best day. Worst sock.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "best of approximately ten?",
+    "context" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "big stretch.",
+    "context" : "Gremlin speech bubble (something it does on its own). bubble ≤32"
+  },
+  {
+    "key" : "bigger. badder.",
+    "context" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Blanket Cape",
+    "context" : "Name of a Midnight Snack performance (the gremlin wears a blanket as a cape). Short."
+  },
+  {
+    "key" : "blanket fort. no adults",
+    "context" : "Diary fragment for the mischief line “Blanket fort. No adults.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code)."
+  },
+  {
+    "key" : "Blanket fort. No adults.",
+    "context" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”')."
+  },
+  {
+    "key" : "Bless ME. Correct.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "bleurgh.",
+    "context" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. / Game feedback. bubble ≤32"
+  },
+  {
+    "key" : "blinking takes ages now.",
+    "context" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Boat. I am captain.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "Bobble Hat",
+    "context" : "Wardrobe item name: hat. Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "Bonus at %lld stamps",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "boop incoming?",
+    "context" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "boop limit reached.",
+    "context" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Bored",
+    "context" : "Home screen."
+  },
+  {
+    "key" : "bored",
+    "context" : "Siri / widget status."
+  },
+  {
+    "key" : "Bored %lld%%",
+    "context" : "Home screen. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed. '%%' is a literal percent sign."
+  },
+  {
+    "key" : "bored. entertain me.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Bow",
+    "context" : "Wardrobe item name: hat. Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "Brag about it",
+    "context" : "Result screen after a mini-game. button label. short."
+  },
+  {
+    "key" : "brain says play. feet say nap.",
+    "context" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Bubblegum",
+    "context" : "Wardrobe item name: background theme (sky colour). Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "Buy %@",
+    "context" : "Wardrobe (outfits) sheet. Placeholders: %@ = the price, already formatted by the App Store (e.g. $3.99). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Buy %@ for %@",
+    "context" : "Wardrobe (outfits) sheet. Placeholders: %1$@ = the collection or look name; %2$@ = the price, already formatted by the App Store (e.g. $3.99). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Buy for %@",
+    "context" : "Wardrobe (outfits) sheet. Placeholders: %@ = the price, already formatted by the App Store (e.g. $3.99). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Bzzt. Delicious.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "Calm",
+    "context" : "Mood label (temper gauge, VoiceOver). One word."
+  },
+  {
+    "key" : "can we play instead?",
+    "context" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "can't. eyelids.",
+    "context" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Cancel",
+    "context" : "Settings. button label. short."
+  },
+  {
+    "key" : "Care earns points. Neglect costs them. Tap here for the rules.",
+    "context" : "First-run guide."
+  },
+  {
+    "key" : "Catch all 8 snacks in a toss.",
+    "context" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction."
+  },
+  {
+    "key" : "catch first. questions later.",
+    "context" : "Gremlin speech bubble (context: snackMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Catch six snacks in one toss",
+    "context" : "Daily challenge: its title on the stamp card and in VoiceOver. Imperative, short."
+  },
+  {
+    "key" : "catching snacks is a career.",
+    "context" : "Gremlin speech bubble (context: snackMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Caught %lld of %lld",
+    "context" : "Snack Toss game. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Caught. %lld of %lld.",
+    "context" : "Snack Toss game. VoiceOver only (spoken, not shown). Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "certified menace",
+    "context" : "Share card."
+  },
+  {
+    "key" : "Channel: Menace TV.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "chaos is a snack.",
+    "context" : "Gremlin speech bubble (context: menace). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "chaotic little gremlin",
+    "context" : "Share card."
+  },
+  {
+    "key" : "chasing a very slow biscuit.",
+    "context" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Check On It",
+    "context" : "AppShortcuts. Siri / Shortcuts action title. short."
+  },
+  {
+    "key" : "Check On Your Gremlin",
+    "context" : "Siri / widget status. Siri / Shortcuts action title. short."
+  },
+  {
+    "key" : "checking the biscuit forecast.",
+    "context" : "Gremlin speech bubble (context: hungry). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Cheerful",
+    "context" : "Home screen."
+  },
+  {
+    "key" : "chef's tiny kiss.",
+    "context" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Chewy. Acceptable.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "chin scratches. finally.",
+    "context" : "Gremlin speech bubble (something it does on its own). bubble ≤32"
+  },
+  {
+    "key" : "Classic fur",
+    "context" : "Wardrobe (outfits) sheet."
+  },
+  {
+    "key" : "Cleaned up",
+    "context" : "Points history row: why the score changed. Short."
+  },
+  {
+    "key" : "Close",
+    "context" : "Mini-game screen. VoiceOver only (spoken, not shown). / Stamp card sheet (weekly stamps, challenge, discoveries). VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Close games",
+    "context" : "Home screen."
+  },
+  {
+    "key" : "closer. suspiciously closer.",
+    "context" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Cocoa Fur",
+    "context" : "Wardrobe item name: fur colour. Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "Collection",
+    "context" : "Wardrobe (outfits) sheet."
+  },
+  {
+    "key" : "Come back and play to stamp it.",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+  },
+  {
+    "key" : "Come back when it snows.",
+    "context" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer."
+  },
+  {
+    "key" : "compliments to the cupboard.",
+    "context" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "consider it redecorated.",
+    "context" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "content",
+    "context" : "Siri / widget status."
+  },
+  {
+    "key" : "Cookie Bib",
+    "context" : "Wardrobe item name: neckwear. Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "Copied %@’s dance %lld moves deep.",
+    "context" : "Result screen after a mini-game. Placeholders: %1$@ = the gremlin's name (or 'Your gremlin'); %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Copycat dance",
+    "context" : "Mini-game name (translate): repeat the gremlin's dance moves."
+  },
+  {
+    "key" : "could investigate a cookie.",
+    "context" : "Gremlin speech bubble (context: hungry). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Couldn’t make the video.",
+    "context" : "Share card."
+  },
+  {
+    "key" : "crumbs are a food group.",
+    "context" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Crumbs on the counter. Mine!",
+    "context" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”')."
+  },
+  {
+    "key" : "crumbs on the counter. mine!",
+    "context" : "Diary fragment for the mischief line “Crumbs on the counter. Mine!”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code)."
+  },
+  {
+    "key" : "CRUNCH.",
+    "context" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Cup. Edge. Gravity?",
+    "context" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”')."
+  },
+  {
+    "key" : "cup. edge. gravity?",
+    "context" : "Diary fragment for the mischief line “Cup. Edge. Gravity?”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code)."
+  },
+  {
+    "key" : "currently shaped like lunch.",
+    "context" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "currently very involved.",
+    "context" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Cushion hunt",
+    "context" : "Mini-game name (translate): find the gremlin under one of three cushions."
+  },
+  {
+    "key" : "cushion three looks nervous.",
+    "context" : "Gremlin speech bubble (context: huntMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Cushion, %@",
+    "context" : "Cushion Hunt game. Placeholders: %@ = a cushion position (left / middle / right). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Daily challenge",
+    "context" : "Points history row: why the score changed. Short."
+  },
+  {
+    "key" : "Daily challenge done: %@",
+    "context" : "Game feedback. VoiceOver only (spoken, not shown). Placeholders: %@ = the daily challenge. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Dance",
+    "context" : "Short name of the Copycat Dance game under its icon. Very short."
+  },
+  {
+    "key" : "dance-off later?",
+    "context" : "Gremlin speech bubble (context: danceMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Deal. Rub.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "Deep Sea Fur",
+    "context" : "Wardrobe item name: fur colour. Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "delicious crime.",
+    "context" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Diary",
+    "context" : "Noun: menu item that opens the gremlin's diary. Short."
+  },
+  {
+    "key" : "did you hear that?",
+    "context" : "Gremlin speech bubble (something it does on its own). bubble ≤32"
+  },
+  {
+    "key" : "did you see the technique?",
+    "context" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Ding along",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "DING DUET.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "ding. ding. ding. ding",
+    "context" : "Diary fragment for the mischief line “Ding. Ding. Ding. Ding.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code)."
+  },
+  {
+    "key" : "Ding. Ding. Ding. Ding.",
+    "context" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”')."
+  },
+  {
+    "key" : "Ding... zz... ding.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "Discoveries",
+    "context" : "Noun: heading of the achievements list. Short."
+  },
+  {
+    "key" : "Discovery",
+    "context" : "Noun: points history row for finding a discovery (achievement). Short. Points history row: why the score changed. Short."
+  },
+  {
+    "key" : "Discovery: %@",
+    "context" : "Game feedback. VoiceOver only (spoken, not shown). Placeholders: %@ = the discovery name. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "do my ears look expensive?",
+    "context" : "Gremlin speech bubble (context: outfit). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "do not disturb the fluff.",
+    "context" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "do not.",
+    "context" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "do the other ear.",
+    "context" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "don't check the pockets.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "don't wrinkle my confidence.",
+    "context" : "Gremlin speech bubble (context: outfit). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Done",
+    "context" : "Button that closes a sheet. Short."
+  },
+  {
+    "key" : "Done! Gold stamp earned.",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+  },
+  {
+    "key" : "Double tap to clean it up",
+    "context" : "Home screen. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Double tap to pet.",
+    "context" : "Home screen. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Double tap to throw it at the gremlin.",
+    "context" : "Snack Toss game. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Down",
+    "context" : "Dance move direction (VoiceOver). Short."
+  },
+  {
+    "key" : "dream snack wasn't real. rude.",
+    "context" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "dreaming in crumbs.",
+    "context" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "dressed for minor trouble.",
+    "context" : "Gremlin speech bubble (context: outfit). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "early bird gets my crumbs.",
+    "context" : "Gremlin speech bubble (context: morning). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "ears are listening.",
+    "context" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "ears are not buttons.",
+    "context" : "Gremlin speech bubble (something it does on its own). bubble ≤32"
+  },
+  {
+    "key" : "ears first, please.",
+    "context" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "ears off. dreams on.",
+    "context" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Eight for eight.",
+    "context" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer."
+  },
+  {
+    "key" : "Empty",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+  },
+  {
+    "key" : "entirely planned.",
+    "context" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "even I have limits.",
+    "context" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Every day. All week.",
+    "context" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer."
+  },
+  {
+    "key" : "everything is spinning.",
+    "context" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "excellent ceiling.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "experience looks good on me.",
+    "context" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "eyes heavy…",
+    "context" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "eyes on the prize.",
+    "context" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "eyes say yes. belly says no.",
+    "context" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Fancy crumbs.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "fashion has paws now.",
+    "context" : "Gremlin speech bubble (context: outfit). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Fed",
+    "context" : "Points history row: you fed it. Short. Points history row: why the score changed. Short."
+  },
+  {
+    "key" : "Feed",
+    "context" : "Verb: button / action that feeds the gremlin a snack. Short."
+  },
+  {
+    "key" : "Feed it",
+    "context" : "First-run guide."
+  },
+  {
+    "key" : "Feed it a snack.",
+    "context" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction."
+  },
+  {
+    "key" : "Feed Your Gremlin",
+    "context" : "Siri / widget status. Siri / Shortcuts action title. short."
+  },
+  {
+    "key" : "Feeling menacing",
+    "context" : "Home screen."
+  },
+  {
+    "key" : "Feeling sweet",
+    "context" : "Home screen."
+  },
+  {
+    "key" : "Find it on your first guess.",
+    "context" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction."
+  },
+  {
+    "key" : "Find the gremlin on the first try",
+    "context" : "Daily challenge: its title on the stamp card and in VoiceOver. Imperative, short."
+  },
+  {
+    "key" : "fine. but slowly.",
+    "context" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Fine. Crunchy ransom.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "fine. FINE.",
+    "context" : "Gremlin speech bubble (context: cross). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "fine. one more.",
+    "context" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "finger. interesting.",
+    "context" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "First nap",
+    "context" : "Discovery (achievement) name, shown once found. Short."
+  },
+  {
+    "key" : "first scheme of the day.",
+    "context" : "Gremlin speech bubble (context: morning). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "First snack",
+    "context" : "Discovery (achievement) name, shown once found. Short."
+  },
+  {
+    "key" : "five imaginary snacks.",
+    "context" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "five more minutes.",
+    "context" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Fold it a paper boat",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "for quality control.",
+    "context" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Force-fed",
+    "context" : "Points history row: why the score changed. Short."
+  },
+  {
+    "key" : "Found %@ under a cushion. It was not pleased.",
+    "context" : "Result screen after a mini-game. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Found it",
+    "context" : "Result screen after a mini-game."
+  },
+  {
+    "key" : "Found it first try",
+    "context" : "Result screen after a mini-game."
+  },
+  {
+    "key" : "Found it on the first try",
+    "context" : "Discovery (achievement) name, shown once found. Short."
+  },
+  {
+    "key" : "Found it!",
+    "context" : "Cushion Hunt game. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Found it, first try!",
+    "context" : "Cushion Hunt game. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Found!",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries). VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Four tiny games. Better rounds earn more points.",
+    "context" : "First-run guide."
+  },
+  {
+    "key" : "Friday",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+  },
+  {
+    "key" : "Fridge Raid",
+    "context" : "Name of a Midnight Snack performance (the gremlin raids the fridge). Short."
+  },
+  {
+    "key" : "frosty paws. warm heart.",
+    "context" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Full",
+    "context" : "VoiceOver state: its belly is full."
+  },
+  {
+    "key" : "Full card",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+  },
+  {
+    "key" : "Fur",
+    "context" : "Wardrobe tab name: fur colours. Short."
+  },
+  {
+    "key" : "Fur colours, night skies, 3 looks",
+    "context" : "Wardrobe (outfits) sheet."
+  },
+  {
+    "key" : "Furious",
+    "context" : "Mood label (temper gauge, VoiceOver). One word."
+  },
+  {
+    "key" : "furious",
+    "context" : "Siri / widget status."
+  },
+  {
+    "key" : "Galaxy",
+    "context" : "Wardrobe item name: background theme (sky colour). Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "Galaxy Brain",
+    "context" : "Name of a ready-made outfit in the Midnight Snack collection. Short, playful."
+  },
+  {
+    "key" : "Gallery opening soon.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "game time!",
+    "context" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "games are cancelled.",
+    "context" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Games: snack toss, sock tug, cushion hunt, copycat dance.",
+    "context" : "Home screen. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "gentle. or not at all.",
+    "context" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Get a stamp all 7 days of a week.",
+    "context" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction."
+  },
+  {
+    "key" : "Gift at %lld stamps",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Give eight pets",
+    "context" : "Daily challenge: its title on the stamp card and in VoiceOver. Imperative, short."
+  },
+  {
+    "key" : "Gives your gremlin a pet without opening the app.",
+    "context" : "Siri / widget status. Shortcuts app: description of the action."
+  },
+  {
+    "key" : "Gives your gremlin a snack without opening the app.",
+    "context" : "Siri / widget status. Shortcuts app: description of the action."
+  },
+  {
+    "key" : "glaring, quietly.",
+    "context" : "Gremlin speech bubble (context: cross). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Glow Sock",
+    "context" : "Wardrobe item name: sock for the Sock Tug game. Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "Glow Stick",
+    "context" : "Wardrobe item name: neckwear. Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "Gold stamp",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries). VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "gone. mysterious.",
+    "context" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "good morning to my feet.",
+    "context" : "Gremlin speech bubble (context: morning). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "got poked too much",
+    "context" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence."
+  },
+  {
+    "key" : "Grape",
+    "context" : "Wardrobe item name: background theme (sky colour). Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "great nap.",
+    "context" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "grr. hi.",
+    "context" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Guard the door",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "Handled mischief",
+    "context" : "Points history row: why the score changed. Short."
+  },
+  {
+    "key" : "hands off. briefly.",
+    "context" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "hang on.",
+    "context" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Haptics",
+    "context" : "Settings toggle: vibration feedback on/off. Short."
+  },
+  {
+    "key" : "Hats",
+    "context" : "Wardrobe tab name. Short."
+  },
+  {
+    "key" : "heh.",
+    "context" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "hehe. a thought.",
+    "context" : "Gremlin speech bubble (something it does on its own). bubble ≤32"
+  },
+  {
+    "key" : "hehehe",
+    "context" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Hello, leafy friend.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "hey. that's attached.",
+    "context" : "Gremlin speech bubble (something it does on its own). bubble ≤32"
+  },
+  {
+    "key" : "hi. again.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "History",
+    "context" : "Points screen."
+  },
+  {
+    "key" : "hm.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "hmph.",
+    "context" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "hmph. still cross.",
+    "context" : "Gremlin speech bubble (context: cross). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "hold it right there.",
+    "context" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "hold that thought.",
+    "context" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Home Screen",
+    "context" : "Widget preview gallery."
+  },
+  {
+    "key" : "Honk. Thank you.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "hot cocoa is a food group.",
+    "context" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "How to earn",
+    "context" : "Points screen. section heading. short."
+  },
+  {
+    "key" : "How to lose",
+    "context" : "Points screen."
+  },
+  {
+    "key" : "How to Play",
+    "context" : "Settings. button label. short."
+  },
+  {
+    "key" : "How's %@ treating you?",
+    "context" : "Home screen. alert title. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "hug? no? hug.",
+    "context" : "Gremlin speech bubble (context: sweet). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Hum a lullaby",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "Hungry",
+    "context" : "Home screen."
+  },
+  {
+    "key" : "hungry",
+    "context" : "Siri / widget status."
+  },
+  {
+    "key" : "Hungry %lld%%",
+    "context" : "Home screen. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed. '%%' is a literal percent sign."
+  },
+  {
+    "key" : "Hunt",
+    "context" : "Short name of the Cushion Hunt game under its icon. Very short."
+  },
+  {
+    "key" : "I accept this tribute.",
+    "context" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I almost caught the biscuit.",
+    "context" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I am a storm.",
+    "context" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I am the night.",
+    "context" : "Midnight Snack performance. bubble ≤32"
+  },
+  {
+    "key" : "I ate the evidence.",
+    "context" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I bite. a bit.",
+    "context" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I can hear the cupboard.",
+    "context" : "Gremlin speech bubble (context: hungry). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I chose to look this good.",
+    "context" : "Gremlin speech bubble (context: outfit). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I could eat a button.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I demand a softer opponent.",
+    "context" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I did warn you.",
+    "context" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I didn't know I could do that.",
+    "context" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I dream in little snack arcs.",
+    "context" : "Gremlin speech bubble (context: snackMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "i drew on the wall. it's you",
+    "context" : "Diary fragment for the mischief line “I drew on the wall. It's you.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code)."
+  },
+  {
+    "key" : "I drew on the wall. It's you.",
+    "context" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”')."
+  },
+  {
+    "key" : "i found a sock. it's mine now",
+    "context" : "Diary fragment for the mischief line “I found a sock. It's mine now.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code)."
+  },
+  {
+    "key" : "I found a sock. It's mine now.",
+    "context" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”')."
+  },
+  {
+    "key" : "I grew?!",
+    "context" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I had my reasons.",
+    "context" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I have a cupboard to inspect.",
+    "context" : "Gremlin speech bubble (context: menace). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I have a tiny agenda.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I have acquired no wisdom.",
+    "context" : "Gremlin speech bubble (context: return). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I have important standing.",
+    "context" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I have indoor zoomies.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I have plans.",
+    "context" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I heard a wrapper.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I improved it.",
+    "context" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I invented that dance.",
+    "context" : "Gremlin speech bubble (context: danceMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I just charged these feet.",
+    "context" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I kept the floor company.",
+    "context" : "Gremlin speech bubble (context: return). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I kept this corner warm.",
+    "context" : "Gremlin speech bubble (context: sweet). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I learned absolutely enough.",
+    "context" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I let you win.",
+    "context" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I licked a snowflake. it left.",
+    "context" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I licked it. it's mine.",
+    "context" : "Gremlin speech bubble (context: menace). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I live here now.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I meant to do most of that.",
+    "context" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I need a digestion break.",
+    "context" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I need a minute.",
+    "context" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I remember everything.",
+    "context" : "Gremlin speech bubble (context: cross). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I saved you a crumb.",
+    "context" : "Gremlin speech bubble (context: sweet). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I see that.",
+    "context" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I shall act surprised again.",
+    "context" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I slept on my scheme.",
+    "context" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "i sneezed on purpose",
+    "context" : "Diary fragment for the mischief line “I sneezed on purpose.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code)."
+  },
+  {
+    "key" : "I sneezed on purpose.",
+    "context" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”')."
+  },
+  {
+    "key" : "I trained for eleven seconds.",
+    "context" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I want to bite the snow.",
+    "context" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I was dreaming!",
+    "context" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I was on a dream break.",
+    "context" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I was perfectly camouflaged.",
+    "context" : "Gremlin speech bubble (context: huntMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I wasn't asleep.",
+    "context" : "Gremlin speech bubble (something it does on its own). bubble ≤32"
+  },
+  {
+    "key" : "I wasn't purring.",
+    "context" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I won the sock off %@. It will not forget this.",
+    "context" : "Result screen after a mini-game. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "I would like a tiny podium.",
+    "context" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I'll nap when I choose.",
+    "context" : "Gremlin speech bubble (reaction: spite). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I'm a snowball now.",
+    "context" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I'm awake in instalments.",
+    "context" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I'm back.",
+    "context" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I'm counting to ten. slowly.",
+    "context" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I'm fuming.",
+    "context" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I'm gonna win.",
+    "context" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I'm keeping you.",
+    "context" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I'm not a button.",
+    "context" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I'm not stepping in that.",
+    "context" : "Gremlin speech bubble (context: mess). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I'm plotting nothing.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I'm still a bit cross.",
+    "context" : "Gremlin speech bubble (context: cross). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I'm the best.",
+    "context" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I'm up. happy?",
+    "context" : "Gremlin speech bubble (reaction: spite). Its own voice: small, smug, playful; mostly lowercase. / Game feedback. bubble ≤32"
+  },
+  {
+    "key" : "I've been studying the sock.",
+    "context" : "Gremlin speech bubble (context: tugMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I've developed snack reflexes.",
+    "context" : "Gremlin speech bubble (context: snackMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "I've rearranged the air.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "important paper. now confetti",
+    "context" : "Diary fragment for the mischief line “Important paper. Now confetti.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code)."
+  },
+  {
+    "key" : "Important paper. Now confetti.",
+    "context" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”')."
+  },
+  {
+    "key" : "interesting. suspiciously so.",
+    "context" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Introduce them politely",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "is breakfast a hobby?",
+    "context" : "Gremlin speech bubble (context: morning). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "is snow a snack?",
+    "context" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "is that for me?",
+    "context" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "it came back.",
+    "context" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "It hid too well",
+    "context" : "Result screen after a mini-game."
+  },
+  {
+    "key" : "It kept the sock",
+    "context" : "Result screen after a mini-game."
+  },
+  {
+    "key" : "it smells like regret.",
+    "context" : "Gremlin speech bubble (context: mess). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "it was like that already.",
+    "context" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "It won’t let go of something.",
+    "context" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer."
+  },
+  {
+    "key" : "It's hiding under the %@ cushion. Listen for the swaps.",
+    "context" : "Cushion Hunt game. VoiceOver only (spoken, not shown). Placeholders: %@ = a cushion position (left / middle / right). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "It's OK 😐",
+    "context" : "Home screen. button label. short."
+  },
+  {
+    "key" : "it's snowing. on purpose?",
+    "context" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. / Game feedback. bubble ≤32"
+  },
+  {
+    "key" : "itchy ear. one sec.",
+    "context" : "Gremlin speech bubble (something it does on its own). bubble ≤32"
+  },
+  {
+    "key" : "It’s tired of you. Let it be.",
+    "context" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer."
+  },
+  {
+    "key" : "just a little moment.",
+    "context" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "just checking on the dark.",
+    "context" : "Gremlin speech bubble (context: night). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Keep coming back.",
+    "context" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer."
+  },
+  {
+    "key" : "Known for: “%@”",
+    "context" : "Diary sheet / rap sheet card. Placeholders: %@ = a mischief line. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "later. belly's busy.",
+    "context" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Leaf",
+    "context" : "Wardrobe item name: hat. Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "Left",
+    "context" : "Dance move direction (VoiceOver). Short."
+  },
+  {
+    "key" : "left",
+    "context" : "Cushion position, fills %@ in Cushion Hunt VoiceOver sentences ('under the left cushion')."
+  },
+  {
+    "key" : "Left hungry",
+    "context" : "Points history row: why the score changed. Short."
+  },
+  {
+    "key" : "left, left, up, sorry.",
+    "context" : "Gremlin speech bubble (context: danceMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Let it",
+    "context" : "Mischief choice button: let the gremlin carry on. Very short."
+  },
+  {
+    "key" : "Let it have a proper nap",
+    "context" : "Daily challenge: its title on the stamp card and in VoiceOver. Imperative, short."
+  },
+  {
+    "key" : "Let it keep the sock",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "Let it nap",
+    "context" : "First-run guide."
+  },
+  {
+    "key" : "Let it nap for 5 minutes.",
+    "context" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction."
+  },
+  {
+    "key" : "Let it pick the show",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "Let it vacuum them",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "Let it win the stare-off",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "Let its mischief happen. Often.",
+    "context" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction."
+  },
+  {
+    "key" : "let me finish this bit.",
+    "context" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "let me recharge my nonsense.",
+    "context" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Let's go",
+    "context" : "First-run guide."
+  },
+  {
+    "key" : "Level %lld",
+    "context" : "Level number (game progress). Short. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Level %lld. %lld points to level %lld.",
+    "context" : "Result screen after a mini-game. Placeholders: %1$lld = a number; %2$lld = a number; %3$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "level up!",
+    "context" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Little Menace",
+    "context" : "App name (brand). Keep in English."
+  },
+  {
+    "key" : "LITTLE MENACE PD",
+    "context" : "Joke 'police department' header on the mugshot card. Keep the brand in English; 'PD' may be adapted (e.g. the local word for police). All caps."
+  },
+  {
+    "key" : "Loading price…",
+    "context" : "Wardrobe (outfits) sheet."
+  },
+  {
+    "key" : "Lock Screen",
+    "context" : "Widget preview gallery."
+  },
+  {
+    "key" : "Look under this one",
+    "context" : "Cushion Hunt game. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "losing builds fluff.",
+    "context" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Lost",
+    "context" : "Result screen after a mini-game."
+  },
+  {
+    "key" : "Love it 😀",
+    "context" : "Home screen. button label. short."
+  },
+  {
+    "key" : "lovely day for an alibi.",
+    "context" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Made a mess",
+    "context" : "Home screen."
+  },
+  {
+    "key" : "Making the video…",
+    "context" : "Share card."
+  },
+  {
+    "key" : "Masterpiece. Obviously.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "maximum biscuit reached.",
+    "context" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "middle",
+    "context" : "Cushion position, fills %@ in Cushion Hunt VoiceOver sentences."
+  },
+  {
+    "key" : "Midnight",
+    "context" : "Wardrobe item name: background theme (sky colour). Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "Midnight Snack",
+    "context" : "Name of the paid collection. Brand name: keep in English. / Name of the paid collection (brand). Keep in English."
+  },
+  {
+    "key" : "midnight snack run.",
+    "context" : "Midnight Snack performance. bubble ≤32"
+  },
+  {
+    "key" : "mine?",
+    "context" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Minus %lld points. %@.",
+    "context" : "Game feedback. VoiceOver only (spoken, not shown). Placeholders: %1$lld = a number; %2$@ = why the points changed (a Points history label). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Mischief",
+    "context" : "Diary sheet / rap sheet card."
+  },
+  {
+    "key" : "Missed.",
+    "context" : "Snack Toss game. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "mmf!",
+    "context" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "mm… blanket…",
+    "context" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "mm… mine…",
+    "context" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Monday",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+  },
+  {
+    "key" : "Mood: %@",
+    "context" : "Temper gauge. Placeholders: %@ = the mood (Annoyed / Angry / Furious). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Moon Charm",
+    "context" : "Wardrobe item name: neckwear. Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "Moon Howl",
+    "context" : "Name of a Midnight Snack performance (the gremlin howls at the moon). Short."
+  },
+  {
+    "key" : "Moon Sock",
+    "context" : "Wardrobe item name: sock for the Sock Tug game. Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "moonlight suits my ears.",
+    "context" : "Gremlin speech bubble (context: night). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "mop. please.",
+    "context" : "Gremlin speech bubble (context: mess). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "More",
+    "context" : "Home screen. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "more. now.",
+    "context" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "morning hair. all of it.",
+    "context" : "Gremlin speech bubble (context: morning). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "morning, human.",
+    "context" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Moss Fur",
+    "context" : "Wardrobe item name: fur colour. Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "Move the cup",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "much better.",
+    "context" : "Game feedback. bubble ≤32"
+  },
+  {
+    "key" : "my alibi is adorable.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. / Game feedback. bubble ≤32"
+  },
+  {
+    "key" : "my belly filed a complaint.",
+    "context" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "my ears are cold. fix it.",
+    "context" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "my ears are on low power.",
+    "context" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "my ears are sulking.",
+    "context" : "Gremlin speech bubble (context: cross). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "my ears feel qualified.",
+    "context" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "my eyelids disagree.",
+    "context" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "my eyes aren't dressed yet.",
+    "context" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "my feet still remember.",
+    "context" : "Gremlin speech bubble (context: danceMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "my grip is mostly confidence.",
+    "context" : "Gremlin speech bubble (context: tugMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "my hiding spot is classified.",
+    "context" : "Gremlin speech bubble (context: huntMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "my lunch has gone missing.",
+    "context" : "Gremlin speech bubble (context: hungry). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "my mouth has excellent aim.",
+    "context" : "Gremlin speech bubble (context: snackMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "my moves are copyrighted.",
+    "context" : "Gremlin speech bubble (context: danceMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "my one weakness. head pats.",
+    "context" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "my paws have clocked out.",
+    "context" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "my plans have little legs.",
+    "context" : "Gremlin speech bubble (context: menace). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "my snack shelf is full.",
+    "context" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "my strategy was decorative.",
+    "context" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "my tail gave nothing away.",
+    "context" : "Gremlin speech bubble (context: huntMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Name",
+    "context" : "Text field label: the gremlin's name."
+  },
+  {
+    "key" : "Name me?",
+    "context" : "Placeholder in the name field, in the gremlin's voice. Short."
+  },
+  {
+    "key" : "Nap",
+    "context" : "Verb: button that puts the gremlin down for a nap. Short."
+  },
+  {
+    "key" : "nap first.",
+    "context" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "nap soon?",
+    "context" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "nap tank: full.",
+    "context" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "napped",
+    "context" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence."
+  },
+  {
+    "key" : "napped %lld times",
+    "context" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Naps restore energy. Waking it early costs points.",
+    "context" : "First-run guide."
+  },
+  {
+    "key" : "nearly. probably.",
+    "context" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Neck",
+    "context" : "Wardrobe tab name: neckwear (bells, scarves). Short."
+  },
+  {
+    "key" : "Neckwear",
+    "context" : "Midnight Snack collection screen."
+  },
+  {
+    "key" : "Neon Night",
+    "context" : "Wardrobe item name: background theme (sky colour). Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "never again. probably.",
+    "context" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "NEW",
+    "context" : "Badge on the newest mini-game. Very short, all caps where the script has caps."
+  },
+  {
+    "key" : "new level. same feet.",
+    "context" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "new nap. same menace.",
+    "context" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Next",
+    "context" : "First-run guide."
+  },
+  {
+    "key" : "next time, hide the ears.",
+    "context" : "Gremlin speech bubble (context: huntMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "next time. tiny promise.",
+    "context" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Night Owl",
+    "context" : "Name of a ready-made outfit in the Midnight Snack collection. Short, playful."
+  },
+  {
+    "key" : "night shift. tiny staff.",
+    "context" : "Gremlin speech bubble (context: night). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Nightcap",
+    "context" : "Wardrobe item name: hat. Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "No collection purchases to restore.",
+    "context" : "Midnight Snack collection screen."
+  },
+  {
+    "key" : "no regrets.",
+    "context" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "no room at the inn.",
+    "context" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "no rules about being cute.",
+    "context" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "No stamp that day.",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+  },
+  {
+    "key" : "No thanks",
+    "context" : "Home screen."
+  },
+  {
+    "key" : "no thoughts. one scheme.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "NO.",
+    "context" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "No. %@",
+    "context" : "Mugshot card: case number ('No. 12345'). Placeholders: %@ = a 5-digit case number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "no. I'm awake now.",
+    "context" : "Gremlin speech bubble (reaction: spite). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "nom.",
+    "context" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Nom. Evidence gone.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "nope. stuffed.",
+    "context" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "not a crumb more.",
+    "context" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Not found yet",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries). VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Not great 😠",
+    "context" : "Home screen. button label. short."
+  },
+  {
+    "key" : "Not hungry",
+    "context" : "Home screen."
+  },
+  {
+    "key" : "not my puddle.",
+    "context" : "Gremlin speech bubble (context: mess). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Not now",
+    "context" : "Button: dismiss (the review question / the name prompt). Short."
+  },
+  {
+    "key" : "not sleeping. out of spite.",
+    "context" : "Gremlin speech bubble (reaction: spite). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "not talking. mostly.",
+    "context" : "Gremlin speech bubble (context: cross). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Not there. It was under the %@ cushion.",
+    "context" : "Cushion Hunt game. VoiceOver only (spoken, not shown). Placeholders: %@ = a cushion position (left / middle / right). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Not there. One guess left.",
+    "context" : "Cushion Hunt game. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "not tired!",
+    "context" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "not. now.",
+    "context" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. / Game feedback. bubble ≤32"
+  },
+  {
+    "key" : "noted.",
+    "context" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "nothing",
+    "context" : "Wardrobe (outfits) sheet."
+  },
+  {
+    "key" : "Nothing",
+    "context" : "Wardrobe (outfits) sheet."
+  },
+  {
+    "key" : "nothing happened. suspicious.",
+    "context" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence."
+  },
+  {
+    "key" : "Nothing to restore on this Apple Account.",
+    "context" : "Settings."
+  },
+  {
+    "key" : "nothing written yet. give it a day.",
+    "context" : "Diary sheet / rap sheet card."
+  },
+  {
+    "key" : "Nothing yet. Go say hi.",
+    "context" : "Points screen."
+  },
+  {
+    "key" : "Notifications are off in iOS Settings",
+    "context" : "Settings. button label. short."
+  },
+  {
+    "key" : "Now!",
+    "context" : "Sock Tug game. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Nudge me later?",
+    "context" : "Home screen."
+  },
+  {
+    "key" : "off-duty menace.",
+    "context" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Offer a proper plate",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "Offer a tissue",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "Offer real paper",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "oh, it's you. excellent.",
+    "context" : "Gremlin speech bubble (context: return). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "oh, you're on.",
+    "context" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "oh. that's nice.",
+    "context" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "oh? OH?",
+    "context" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "okay. OKAY.",
+    "context" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "one ear is still asleep.",
+    "context" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "one eyelid at a time.",
+    "context" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "one for me. none for gravity.",
+    "context" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "One guess. That’s all.",
+    "context" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer."
+  },
+  {
+    "key" : "one more and I file a report.",
+    "context" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "one more and I pop.",
+    "context" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "One more stamp and %@'s weekly gift is yours. Last day!",
+    "context" : "notification: reminder body. %@ = the gremlin's name (or 'Your gremlin'). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "One more stamp gets this week's bonus. Last day!",
+    "context" : "notification: reminder body. %@ = the gremlin's name (or 'Your gremlin')."
+  },
+  {
+    "key" : "one more tiny secret.",
+    "context" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "One of this week's stamps.",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+  },
+  {
+    "key" : "One purchase. Yours to keep.",
+    "context" : "Wardrobe (outfits) sheet."
+  },
+  {
+    "key" : "one scheme at a time.",
+    "context" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "one thing at a time.",
+    "context" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "only two paws, you know.",
+    "context" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "ooh, new!",
+    "context" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "ooh. warm cable.",
+    "context" : "Gremlin speech bubble (something it does on its own). bubble ≤32"
+  },
+  {
+    "key" : "oops is a complete sentence.",
+    "context" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Oops!",
+    "context" : "Copycat Dance game."
+  },
+  {
+    "key" : "Oops. %lld moves.",
+    "context" : "Copycat Dance game. VoiceOver only (spoken, not shown). Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "oops. on the floor.",
+    "context" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "our little routine. I like it.",
+    "context" : "Gremlin speech bubble (context: return). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Paper Crown",
+    "context" : "Wardrobe item name: hat. Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "Party! Unplanned!",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "Password: snacks.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "Past its bedtime. And yours.",
+    "context" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer."
+  },
+  {
+    "key" : "paws are occupied.",
+    "context" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Perfect snack toss",
+    "context" : "Discovery (achievement) name, shown once found. Short."
+  },
+  {
+    "key" : "personal space, please.",
+    "context" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Pet",
+    "context" : "Verb: button / action that pets (strokes) the gremlin. Short."
+  },
+  {
+    "key" : "Pet it to calm it down",
+    "context" : "Temper gauge. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Pet to calm",
+    "context" : "Temper gauge."
+  },
+  {
+    "key" : "Pet Your Gremlin",
+    "context" : "Siri / widget status. Siri / Shortcuts action title. short."
+  },
+  {
+    "key" : "Pets make it happy. Try the chin, ears, belly and tail: one is today's favourite. Drag to squish, hold for a sly grin. Too many, too fast, and it gets annoyed.",
+    "context" : "First-run guide."
+  },
+  {
+    "key" : "Petted",
+    "context" : "Points history row: why the score changed. Short."
+  },
+  {
+    "key" : "Pick a look",
+    "context" : "Midnight Snack collection screen."
+  },
+  {
+    "key" : "Plant: zero. Me: one.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "Play",
+    "context" : "Verb: button that opens the mini-games. Short."
+  },
+  {
+    "key" : "Play a round after midnight.",
+    "context" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction."
+  },
+  {
+    "key" : "Play again",
+    "context" : "Result screen after a mini-game. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Play any round to get today's stamp.",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+  },
+  {
+    "key" : "Play for points",
+    "context" : "First-run guide."
+  },
+  {
+    "key" : "Play hunt the keys",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "Play on another day this week to fill it.",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+  },
+  {
+    "key" : "Play three different games",
+    "context" : "Daily challenge: its title on the stamp card and in VoiceOver. Imperative, short."
+  },
+  {
+    "key" : "Played a round",
+    "context" : "Points history row: why the score changed. Short."
+  },
+  {
+    "key" : "Played after midnight",
+    "context" : "Discovery (achievement) name, shown once found. Short."
+  },
+  {
+    "key" : "Played while worn out",
+    "context" : "Points history row: why the score changed. Short."
+  },
+  {
+    "key" : "please admire the feet.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "please ask the belly later.",
+    "context" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "please update my tiny badge.",
+    "context" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Plum Fur",
+    "context" : "Wardrobe item name: fur colour. Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "Points",
+    "context" : "Noun: the score. Button / screen title. Short."
+  },
+  {
+    "key" : "points",
+    "context" : "Noun, after the score number on the share card ('1,240 points'). Short."
+  },
+  {
+    "key" : "Points can go down, even below zero, and losing them makes it cross. Your level never drops.",
+    "context" : "Points screen."
+  },
+  {
+    "key" : "Poked too much",
+    "context" : "Points history row: why the score changed. Short."
+  },
+  {
+    "key" : "Pokes resented",
+    "context" : "Diary sheet / rap sheet card."
+  },
+  {
+    "key" : "Pool",
+    "context" : "Wardrobe item name: background theme (sky colour). Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "practising my victory chew.",
+    "context" : "Gremlin speech bubble (context: snackMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "prepare for small chaos.",
+    "context" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Pretend not to see",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "Preview %@",
+    "context" : "Midnight Snack collection screen. / Wardrobe (outfits) sheet. Placeholders: %@ = a Midnight Snack performance name. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Previews it on your gremlin",
+    "context" : "Wardrobe (outfits) sheet. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Privacy",
+    "context" : "Settings. button label. short."
+  },
+  {
+    "key" : "professionally small now.",
+    "context" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "promoted to senior menace.",
+    "context" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Puddle",
+    "context" : "Home screen. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Pull",
+    "context" : "Sock Tug game. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Pull when it gets tired",
+    "context" : "Mini-game hint shown at the top while playing Sock Tug. Short."
+  },
+  {
+    "key" : "Pulling hard",
+    "context" : "Sock Tug game."
+  },
+  {
+    "key" : "Purchases restored.",
+    "context" : "Settings."
+  },
+  {
+    "key" : "put that in my scrapbook.",
+    "context" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "quiet paws. loud thoughts.",
+    "context" : "Gremlin speech bubble (context: night). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Rap sheet for %@: %lld mischief, %lld snacks refused, %lld pokes resented.",
+    "context" : "Diary sheet / rap sheet card. Placeholders: %1$@ = the gremlin's name (or 'Your gremlin'); %2$lld = a number; %3$lld = a number; %4$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "ready for mild trouble.",
+    "context" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "ready. set. menace.",
+    "context" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Recent",
+    "context" : "Points screen. section heading. short."
+  },
+  {
+    "key" : "refund. returned.",
+    "context" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "refused %lld more",
+    "context" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "rematch.",
+    "context" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "remember that.",
+    "context" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Reminders",
+    "context" : "Settings toggle: daily reminder notifications on/off. Short."
+  },
+  {
+    "key" : "rested. dangerous.",
+    "context" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Restore purchases",
+    "context" : "Midnight Snack collection screen. button label. short."
+  },
+  {
+    "key" : "Restore Purchases",
+    "context" : "Settings. button label. short."
+  },
+  {
+    "key" : "rhythm is a snack.",
+    "context" : "Gremlin speech bubble (context: danceMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Right",
+    "context" : "Dance move direction (VoiceOver). Short."
+  },
+  {
+    "key" : "right",
+    "context" : "Cushion position, fills %@ in Cushion Hunt VoiceOver sentences."
+  },
+  {
+    "key" : "right where we left our paws.",
+    "context" : "Gremlin speech bubble (context: return). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "rude.",
+    "context" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Rules",
+    "context" : "Points screen."
+  },
+  {
+    "key" : "running on crumbs.",
+    "context" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "same menace. new silhouette.",
+    "context" : "Gremlin speech bubble (context: outfit). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Saturday",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+  },
+  {
+    "key" : "Save name",
+    "context" : "Home screen. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "saving my schemes for later.",
+    "context" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "saving that for later.",
+    "context" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "saving the zoomies.",
+    "context" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Saw the first snow",
+    "context" : "Discovery (achievement) name, shown once found. Short."
+  },
+  {
+    "key" : "Say bless you",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "say sorry with pats.",
+    "context" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Scarf",
+    "context" : "Wardrobe item name: neckwear. Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "Science happened.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "Science must happen",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "secret softie",
+    "context" : "Share card."
+  },
+  {
+    "key" : "See all",
+    "context" : "Wardrobe (outfits) sheet."
+  },
+  {
+    "key" : "See how it's doing, and pet or feed it right from here.",
+    "context" : "Widget. widget / Live Activity. short. widget gallery text."
+  },
+  {
+    "key" : "Send Feedback",
+    "context" : "Settings. button label. short."
+  },
+  {
+    "key" : "serious game face.",
+    "context" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Settings",
+    "context" : "Noun: menu item / screen title. Short."
+  },
+  {
+    "key" : "Seven stamps in a week",
+    "context" : "Discovery (achievement) name, shown once found. Short."
+  },
+  {
+    "key" : "Share",
+    "context" : "Verb: share button / menu item. Short."
+  },
+  {
+    "key" : "Share card video of %@, %lld points, level %lld",
+    "context" : "Share card. Placeholders: %1$@ = the gremlin's name (or 'Your gremlin'); %2$lld = a number; %3$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Share the rap sheet",
+    "context" : "Diary sheet / rap sheet card. button label. short."
+  },
+  {
+    "key" : "shh. important nap.",
+    "context" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "shiny jangly things. hidden",
+    "context" : "Diary fragment for the mischief line “Shiny jangly things. Hidden.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code)."
+  },
+  {
+    "key" : "Shiny jangly things. Hidden.",
+    "context" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”')."
+  },
+  {
+    "key" : "Show",
+    "context" : "Points screen: label of the History / Rules switch (mostly hidden). Short."
+  },
+  {
+    "key" : "Shows how points work",
+    "context" : "Score on the home screen. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Shows this look on the gremlin",
+    "context" : "Midnight Snack collection screen. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Skies",
+    "context" : "Wardrobe tab name: background themes. Short."
+  },
+  {
+    "key" : "Skip",
+    "context" : "First-run guide. button label. short."
+  },
+  {
+    "key" : "sleep is cancelled.",
+    "context" : "Gremlin speech bubble (reaction: spite). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "sleep is for later.",
+    "context" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Sleep Mask",
+    "context" : "Wardrobe item name: hat. Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "Sleepy",
+    "context" : "Home screen."
+  },
+  {
+    "key" : "sleepy",
+    "context" : "Siri / widget status."
+  },
+  {
+    "key" : "Sleepy %lld%%",
+    "context" : "Home screen. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed. '%%' is a literal percent sign."
+  },
+  {
+    "key" : "sleepy is a whole mood.",
+    "context" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "sleepy menace.",
+    "context" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "small discovery. big ears.",
+    "context" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Small hours. Big nonsense.",
+    "context" : "Midnight Snack collection screen."
+  },
+  {
+    "key" : "small paws. big result.",
+    "context" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "smells like crumbs.",
+    "context" : "Gremlin speech bubble (something it does on its own). bubble ≤32"
+  },
+  {
+    "key" : "Snack",
+    "context" : "Short name of the Snack Toss game under its icon. Very short."
+  },
+  {
+    "key" : "snack acquired.",
+    "context" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "snack queue is closed.",
+    "context" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "snack thoughts. only snacks.",
+    "context" : "Gremlin speech bubble (context: hungry). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Snack toss",
+    "context" : "Mini-game name (translate). VoiceOver label of its button."
+  },
+  {
+    "key" : "Snack toss? %@ is warming up.",
+    "context" : "notification: daily reminder body. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Snacks refused",
+    "context" : "Diary sheet / rap sheet card."
+  },
+  {
+    "key" : "So close.",
+    "context" : "Result screen after a mini-game."
+  },
+  {
+    "key" : "Sock tug",
+    "context" : "Mini-game name (translate): tug of war with a sock."
+  },
+  {
+    "key" : "Socks",
+    "context" : "Wardrobe tab name: socks for the Sock Tug game. Short."
+  },
+  {
+    "key" : "socks at dawn.",
+    "context" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "softness is a strategy.",
+    "context" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "someone should clean that.",
+    "context" : "Gremlin speech bubble (context: mess). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Something about snacks…",
+    "context" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer."
+  },
+  {
+    "key" : "something will fall today.",
+    "context" : "Gremlin speech bubble (context: menace). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Sound",
+    "context" : "Settings toggle: sound effects on/off. Short."
+  },
+  {
+    "key" : "Spoilsport. Cute spoilsport.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "Stamp %lld",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries). Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Stamp %lld this week",
+    "context" : "Mini-game screen. VoiceOver only (spoken, not shown). / Game feedback. VoiceOver only (spoken, not shown). Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Stamp all 7 days for a discovery.",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+  },
+  {
+    "key" : "STAMP CARD",
+    "context" : "Header of the weekly stamp card. All caps where the script has caps."
+  },
+  {
+    "key" : "Stamped",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+  },
+  {
+    "key" : "Stamps",
+    "context" : "Noun: menu item that opens the weekly stamp card. Short."
+  },
+  {
+    "key" : "Star Clip",
+    "context" : "Wardrobe item name: hat. Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "Start Over",
+    "context" : "Settings. button label. short."
+  },
+  {
+    "key" : "Start Over resets %@'s level, points, stamps and discoveries. Purchases stay yours.",
+    "context" : "Settings. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Start over with a new gremlin?",
+    "context" : "Settings. alert title."
+  },
+  {
+    "key" : "stay a bit?",
+    "context" : "Gremlin speech bubble (context: sweet). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "steam is coming out.",
+    "context" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "still a biscuit athlete.",
+    "context" : "Gremlin speech bubble (context: snackMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "still doing the first thing.",
+    "context" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "still fits in your phone.",
+    "context" : "Gremlin speech bubble (reaction: levelUp). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "still got wiggles.",
+    "context" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "still thinking about that sock.",
+    "context" : "Gremlin speech bubble (context: tugMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Stop it",
+    "context" : "Mischief choice button: stop the gremlin. Very short."
+  },
+  {
+    "key" : "Stop its mischief. Often.",
+    "context" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction."
+  },
+  {
+    "key" : "Store unavailable",
+    "context" : "Wardrobe (outfits) sheet. / Wardrobe (outfits) sheet. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Store unavailable. Try again",
+    "context" : "Wardrobe (outfits) sheet. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Stripe Sock",
+    "context" : "Wardrobe item name: sock for the Sock Tug game. Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "Sunday",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+  },
+  {
+    "key" : "Support",
+    "context" : "Settings. button label. short."
+  },
+  {
+    "key" : "suspiciously quiet in here.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Swap for a chew toy",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "talk to the tail.",
+    "context" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Tangerine",
+    "context" : "Wardrobe item name: background theme (sky colour). Short (shown under a 60 pt swatch)."
+  },
+  {
+    "key" : "tap to clean",
+    "context" : "Home screen."
+  },
+  {
+    "key" : "Tap to pet",
+    "context" : "First-run guide."
+  },
+  {
+    "key" : "Tap to toss the snack",
+    "context" : "Mini-game hint shown at the top while playing Snack Toss. Short."
+  },
+  {
+    "key" : "Tap, or drag the snack to its mouth. Don't feed a full belly.",
+    "context" : "First-run guide."
+  },
+  {
+    "key" : "technically, it still works.",
+    "context" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "tell the cushions.",
+    "context" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Tell us straight. It helps make it better.",
+    "context" : "Home screen."
+  },
+  {
+    "key" : "Tells you how your gremlin is doing.",
+    "context" : "Siri / widget status. Shortcuts app: description of the action."
+  },
+  {
+    "key" : "that hit the spot.",
+    "context" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "that sock knows my technique.",
+    "context" : "Gremlin speech bubble (context: tugMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "that's enough fondling.",
+    "context" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "that's on you.",
+    "context" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "that's the spot",
+    "context" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "that's the spot. today, anyway.",
+    "context" : "Game feedback. bubble ≤32"
+  },
+  {
+    "key" : "The App Store couldn't verify that purchase.",
+    "context" : "Store error."
+  },
+  {
+    "key" : "the belly is a trap.",
+    "context" : "Gremlin speech bubble (something it does on its own). bubble ≤32"
+  },
+  {
+    "key" : "the ceiling is still there.",
+    "context" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "the cushions know too much.",
+    "context" : "Gremlin speech bubble (context: huntMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "the floor looks comfy.",
+    "context" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "the floor looks sticky.",
+    "context" : "Gremlin speech bubble (context: mess). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "the floor moved.",
+    "context" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "the fur is getting worn.",
+    "context" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "the furniture started it.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "the moment has passed.",
+    "context" : "Gremlin speech bubble (reaction: spite). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "the moon looks like a snack.",
+    "context" : "Gremlin speech bubble (context: night). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "the paw prints prove nothing.",
+    "context" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "the plant looked at me",
+    "context" : "Diary fragment for the mischief line “The plant looked at me.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code)."
+  },
+  {
+    "key" : "The plant looked at me.",
+    "context" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”')."
+  },
+  {
+    "key" : "the remote lives here now",
+    "context" : "Diary fragment for the mischief line “The remote lives here now.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code)."
+  },
+  {
+    "key" : "The remote lives here now.",
+    "context" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”')."
+  },
+  {
+    "key" : "the room is spinning.",
+    "context" : "Gremlin speech bubble (something it does on its own). bubble ≤32"
+  },
+  {
+    "key" : "the snack went home.",
+    "context" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "the snow started it.",
+    "context" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "the sock and I have history.",
+    "context" : "Gremlin speech bubble (context: tugMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "the sock can wait.",
+    "context" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "The sock is ready for a rematch.",
+    "context" : "notification: daily reminder body."
+  },
+  {
+    "key" : "The sock is yours",
+    "context" : "Result screen after a mini-game."
+  },
+  {
+    "key" : "the sock wins this round.",
+    "context" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "the spoons have unionised.",
+    "context" : "Gremlin speech bubble (context: menace). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "the stars know nothing.",
+    "context" : "Gremlin speech bubble (context: night). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "the sun is being loud.",
+    "context" : "Gremlin speech bubble (context: morning). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "the tail. it's back.",
+    "context" : "Gremlin speech bubble (something it does on its own). bubble ≤32"
+  },
+  {
+    "key" : "the window is cold. I checked.",
+    "context" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "the zoomies haven't left.",
+    "context" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "thinking with my ears.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "This can't be undone.",
+    "context" : "Settings."
+  },
+  {
+    "key" : "this floor is mine.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "this is my good side. both.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "this noodle tastes electric",
+    "context" : "Diary fragment for the mischief line “This noodle tastes electric.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code)."
+  },
+  {
+    "key" : "This noodle tastes electric.",
+    "context" : "Mischief: the gremlin announces what it is up to (big text on the mischief card; also the rap sheet 'Known for: “…”')."
+  },
+  {
+    "key" : "This week",
+    "context" : "Diary sheet / rap sheet card. section heading. short."
+  },
+  {
+    "key" : "those catches were delicious.",
+    "context" : "Gremlin speech bubble (context: snackMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Three little performances",
+    "context" : "Midnight Snack collection screen."
+  },
+  {
+    "key" : "Threw up on purpose",
+    "context" : "Diary sheet / rap sheet card."
+  },
+  {
+    "key" : "threw up. not sorry",
+    "context" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence."
+  },
+  {
+    "key" : "Throw the confetti",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "Thursday",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+  },
+  {
+    "key" : "Tickle",
+    "context" : "Verb: VoiceOver action, long-press the gremlin. Short."
+  },
+  {
+    "key" : "ticklish. don't tell.",
+    "context" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Time",
+    "context" : "Settings: label of the reminder time picker. Short."
+  },
+  {
+    "key" : "tiny inspection underway.",
+    "context" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "tiny queue forming.",
+    "context" : "Gremlin speech bubble (reaction: busy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "tiny snore. enormous dream.",
+    "context" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Tired. Pull now!",
+    "context" : "Sock Tug game. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "today",
+    "context" : "Under the score: today's gains and losses ('today +12 −3'). Very short."
+  },
+  {
+    "key" : "Today",
+    "context" : "Today (the day). Short."
+  },
+  {
+    "key" : "TODAY",
+    "context" : "Label on the daily challenge ticket. Very short, all caps where the script has caps."
+  },
+  {
+    "key" : "Today: earned %lld, lost %lld",
+    "context" : "Points screen. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "told you.",
+    "context" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "too awake for a blanket.",
+    "context" : "Gremlin speech bubble (reaction: refuseNap). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "too cross to play.",
+    "context" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "too easy.",
+    "context" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "too full.",
+    "context" : "Gremlin speech bubble (reaction: refuseFood). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "too late. eyes open.",
+    "context" : "Gremlin speech bubble (reaction: spite). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "too many pokes.",
+    "context" : "Gremlin speech bubble (reaction: annoyed). Its own voice: small, smug, playful; mostly lowercase. / Game feedback. bubble ≤32"
+  },
+  {
+    "key" : "too tired to be dramatic.",
+    "context" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "too… sleepy…",
+    "context" : "Gremlin speech bubble (reaction: tooSleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Trade for belly rubs",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "Trade it for a snack",
+    "context" : "Mischief choice, VoiceOver label of the button (the button itself shows 'Let it' / 'Stop it')."
+  },
+  {
+    "key" : "trust me.",
+    "context" : "Gremlin speech bubble (context: menace). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Try a little trouble.",
+    "context" : "Midnight Snack collection screen."
+  },
+  {
+    "key" : "Try again",
+    "context" : "Share card. button label. short. / Wardrobe (outfits) sheet."
+  },
+  {
+    "key" : "Try on %@",
+    "context" : "Midnight Snack collection screen. Placeholders: %@ = wardrobe item name(s). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Try store again",
+    "context" : "Wardrobe (outfits) sheet. button label. short."
+  },
+  {
+    "key" : "Tuesday",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+  },
+  {
+    "key" : "Tug",
+    "context" : "Short name of the Sock Tug game under its icon. Very short."
+  },
+  {
+    "key" : "tug champion. self-appointed.",
+    "context" : "Gremlin speech bubble (context: tugMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Tug socks",
+    "context" : "Midnight Snack collection screen."
+  },
+  {
+    "key" : "Turned properly menacing",
+    "context" : "Discovery (achievement) name, shown once found. Short."
+  },
+  {
+    "key" : "Turned soft",
+    "context" : "Discovery (achievement) name, shown once found. Short."
+  },
+  {
+    "key" : "Undiscovered. %@ %@",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries). VoiceOver only (spoken, not shown). Placeholders: %1$@ = the discovery's cryptic nudge; %2$@ = how to earn the discovery. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Unlocked %@",
+    "context" : "Game feedback. VoiceOver only (spoken, not shown). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Unlocks at level %lld",
+    "context" : "Wardrobe (outfits) sheet. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Up",
+    "context" : "Dance move direction (VoiceOver). Short."
+  },
+  {
+    "key" : "up to %lld a day from care",
+    "context" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Up to something…",
+    "context" : "Home screen."
+  },
+  {
+    "key" : "victory wiggle.",
+    "context" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Video",
+    "context" : "Badge on the share card preview: the card is a video. Very short."
+  },
+  {
+    "key" : "Visit between 15 December and 6 January.",
+    "context" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction."
+  },
+  {
+    "key" : "Visit on 5 different days.",
+    "context" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction."
+  },
+  {
+    "key" : "Visited on five days",
+    "context" : "Discovery (achievement) name, shown once found. Short."
+  },
+  {
+    "key" : "Waiting for approval",
+    "context" : "Wardrobe (outfits) sheet."
+  },
+  {
+    "key" : "Wake",
+    "context" : "Verb: button that wakes the gremlin. Short."
+  },
+  {
+    "key" : "Wakes in",
+    "context" : "Nap Live Activity: followed by a countdown timer ('Wakes in 12:34'). Short."
+  },
+  {
+    "key" : "Want to give it a name? Name field.",
+    "context" : "Home screen. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Wardrobe",
+    "context" : "Noun: menu item that opens the outfits screen. Short."
+  },
+  {
+    "key" : "warm-up wiggle.",
+    "context" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Warmer. Colder. Mine.",
+    "context" : "Gremlin speech bubble: its reply after the player picks a mischief choice. bubble ≤32"
+  },
+  {
+    "key" : "was it something crunchy?",
+    "context" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "watch the feet.",
+    "context" : "Gremlin speech bubble (reaction: play). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Watch which cushion",
+    "context" : "Mini-game hint shown at the top while playing Cushion Hunt. Short."
+  },
+  {
+    "key" : "Watch, then copy the moves",
+    "context" : "Mini-game hint shown at the top while playing Copycat Dance. Short."
+  },
+  {
+    "key" : "Watch…",
+    "context" : "Copycat Dance game."
+  },
+  {
+    "key" : "we found a thing.",
+    "context" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "we make a good little team.",
+    "context" : "Gremlin speech bubble (context: sweet). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "we meet again, cushions.",
+    "context" : "Gremlin speech bubble (context: huntMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "we should consult the sock.",
+    "context" : "Gremlin speech bubble (context: tugMemory). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Wear this look",
+    "context" : "Midnight Snack collection screen. button label. short."
+  },
+  {
+    "key" : "Wednesday",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+  },
+  {
+    "key" : "Weekly bonus",
+    "context" : "Game feedback. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Weekly gift",
+    "context" : "Points history row: why the score changed. Short."
+  },
+  {
+    "key" : "Weekly gift: %@",
+    "context" : "Game feedback. VoiceOver only (spoken, not shown). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Weekly stamp bonus",
+    "context" : "Points history row: why the score changed. Short."
+  },
+  {
+    "key" : "welcome back to my nonsense.",
+    "context" : "Gremlin speech bubble (context: return). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "well, that's going in the book.",
+    "context" : "Gremlin speech bubble (reaction: discovery). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "what have you got?",
+    "context" : "Gremlin speech bubble (reaction: attention). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "What if you always said no?",
+    "context" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer."
+  },
+  {
+    "key" : "What if you just… let it?",
+    "context" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer."
+  },
+  {
+    "key" : "where did I put my legs?",
+    "context" : "Gremlin speech bubble (reaction: wake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Where did it go?",
+    "context" : "Cushion Hunt game. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "who scheduled this?",
+    "context" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "who, me?",
+    "context" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Win a sock tug",
+    "context" : "Daily challenge: its title on the stamp card and in VoiceOver. Imperative, short."
+  },
+  {
+    "key" : "Win a sock tug.",
+    "context" : "Discovery: how to earn it, shown when a locked one is tapped. Short instruction."
+  },
+  {
+    "key" : "WINNER.",
+    "context" : "Gremlin speech bubble (reaction: win). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "winter fluff activated.",
+    "context" : "Gremlin speech bubble (context: winter). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Winter gift: %@",
+    "context" : "Game feedback. VoiceOver only (spoken, not shown). Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "woke up this small.",
+    "context" : "Gremlin speech bubble (context: morning). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Woken too early",
+    "context" : "Points history row: why the score changed. Short."
+  },
+  {
+    "key" : "Won",
+    "context" : "Result screen after a mini-game."
+  },
+  {
+    "key" : "won %lld of %lld games",
+    "context" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Won a sock tug",
+    "context" : "Discovery (achievement) name, shown once found. Short."
+  },
+  {
+    "key" : "won every game (%lld)",
+    "context" : "Diary: one line per day, built from fragments. Fragments are lowercase and mid-sentence; '%@, %@' joins list items, '%@ and %@' joins the last one, '%@.' ends the sentence. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "worth it.",
+    "context" : "Gremlin speech bubble (reaction: mischief). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "worth the crumbs.",
+    "context" : "Gremlin speech bubble (reaction: feed). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "yawn. excuse my fang.",
+    "context" : "Gremlin speech bubble (reaction: sleepy). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Yes, nudge me",
+    "context" : "Home screen."
+  },
+  {
+    "key" : "Yesterday",
+    "context" : "Diary sheet / rap sheet card."
+  },
+  {
+    "key" : "you arrived at a good wiggle.",
+    "context" : "Gremlin speech bubble (context: return). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "You can still preview everything.",
+    "context" : "Wardrobe (outfits) sheet."
+  },
+  {
+    "key" : "you cheated.",
+    "context" : "Gremlin speech bubble (reaction: lose). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "you know what you did.",
+    "context" : "Gremlin speech bubble (reaction: furious). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "you made this.",
+    "context" : "Gremlin speech bubble (reaction: spite). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "you may continue.",
+    "context" : "Gremlin speech bubble (reaction: touch). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "You played a round that day.",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+  },
+  {
+    "key" : "You played and finished the daily challenge.",
+    "context" : "Stamp card sheet (weekly stamps, challenge, discoveries)."
+  },
+  {
+    "key" : "you saw nothing.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "you woke it. you keep it.",
+    "context" : "Gremlin speech bubble (reaction: spite). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "You won!",
+    "context" : "Result screen after a mini-game."
+  },
+  {
+    "key" : "you're cleaning that.",
+    "context" : "Gremlin speech bubble (reaction: puke). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "you're my favourite.",
+    "context" : "Gremlin speech bubble (context: sweet). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "your battery’s low. feed it, not me.",
+    "context" : "Gremlin speech bubble (something it does on its own). bubble: keep as short as the English (36)"
+  },
+  {
+    "key" : "Your collection is restored.",
+    "context" : "Midnight Snack collection screen."
+  },
+  {
+    "key" : "your gremlin",
+    "context" : "Stand-in for the name before the player names it, mid-sentence ('Start Over resets your gremlin's level…'). Stand-in for the gremlin's name before the player names it. 'your gremlin' is used mid-sentence, 'Your gremlin' at the start of a sentence or as a title. Fills %@ in many sentences."
+  },
+  {
+    "key" : "Your gremlin",
+    "context" : "Stand-in for the gremlin's name before the player names it. 'your gremlin' is used mid-sentence, 'Your gremlin' at the start of a sentence or as a title. Fills %@ in many sentences. / Stand-in for the name before the player names it, at the start of a sentence or as a title."
+  },
+  {
+    "key" : "your hand is my favourite.",
+    "context" : "Gremlin speech bubble (context: sweet). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "Your points",
+    "context" : "First-run guide."
+  },
+  {
+    "key" : "Your turn",
+    "context" : "Copycat Dance game. / Copycat Dance game. VoiceOver only (spoken, not shown)."
+  },
+  {
+    "key" : "Yours. For keeps.",
+    "context" : "Midnight Snack collection screen. button label. short."
+  },
+  {
+    "key" : "zzz",
+    "context" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "zzz… sock… zzz",
+    "context" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "zz… caught it…",
+    "context" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "zz… no witnesses…",
+    "context" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "zz…snack…zz",
+    "context" : "Gremlin speech bubble (reaction: asleep). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "…what.",
+    "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "−%lld every hour it's over %lld%% hungry",
+    "context" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed. '%%' is a literal percent sign."
+  },
+  {
+    "key" : "−%lld for waking it within %lld minutes",
+    "context" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "−%lld per pet after %lld in %lld seconds",
+    "context" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %1$lld = a number; %2$lld = a number; %3$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "−%lld per round played over %lld%% sleepy",
+    "context" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %1$lld = a number; %2$lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed. '%%' is a literal percent sign."
+  },
+  {
+    "key" : "−%lld per snack pushed on a full belly",
+    "context" : "Points rules list: how many points and when. + / − (U+2212) sign at the start stays. Placeholders: %lld = a number. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
+    "key" : "Save your gremlin's videos and cards to Photos.",
+    "context" : "iOS permission prompt when saving a share video or card to Photos. (InfoPlist NSPhotoLibraryAddUsageDescription)"
+  },
+  {
+    "key" : "Feed my gremlin in ${applicationName}",
+    "context" : "Siri / Shortcuts phrase. Keep ${applicationName} exactly as is."
+  },
+  {
+    "key" : "Feed ${applicationName}",
+    "context" : "Siri / Shortcuts phrase. Keep ${applicationName} exactly as is."
+  },
+  {
+    "key" : "Give ${applicationName} a snack",
+    "context" : "Siri / Shortcuts phrase. Keep ${applicationName} exactly as is."
+  },
+  {
+    "key" : "Pet my gremlin in ${applicationName}",
+    "context" : "Siri / Shortcuts phrase. Keep ${applicationName} exactly as is."
+  },
+  {
+    "key" : "Pet ${applicationName}",
+    "context" : "Siri / Shortcuts phrase. Keep ${applicationName} exactly as is."
+  },
+  {
+    "key" : "How is my gremlin in ${applicationName}",
+    "context" : "Siri / Shortcuts phrase. Keep ${applicationName} exactly as is."
+  },
+  {
+    "key" : "Check on ${applicationName}",
+    "context" : "Siri / Shortcuts phrase. Keep ${applicationName} exactly as is."
+  }
+]

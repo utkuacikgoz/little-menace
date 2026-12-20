@@ -32,7 +32,7 @@ struct CollectionView: View {
                 VStack(spacing: 4) {
                     Text("Small hours. Big nonsense.")
                         .font(.system(.title3, design: .rounded).weight(.bold))
-                    Text("\(collection.itemIDs.count) items · \(collection.reactionIDs.count) reactions")
+                    Text(LF("%lld items · %lld reactions", collection.itemIDs.count, collection.reactionIDs.count))
                         .font(.subheadline.weight(.semibold))
                         .foregroundStyle(Ink.body.opacity(0.7))
                 }
@@ -47,7 +47,7 @@ struct CollectionView: View {
                     }
                 }
                 VStack(alignment: .leading, spacing: 10) {
-                    Text("All \(collection.itemIDs.count) items").font(.system(.headline, design: .rounded).weight(.heavy))
+                    Text(LF("All %lld items", collection.itemIDs.count)).font(.system(.headline, design: .rounded).weight(.heavy))
                         .id("items")
                     // Grouped the way the Wardrobe tabs are.
                     ForEach([Slot.fur, .theme, .hat, .neck, .sock], id: \.self) { slot in
@@ -67,7 +67,7 @@ struct CollectionView: View {
                                     .padding(.horizontal, 16)
                                     .background(Ink.body.opacity(0.06), in: RoundedRectangle(cornerRadius: 16))
                             }
-                            .accessibilityLabel("Preview \(special.name)")
+                            .accessibilityLabel(LF("Preview %@", special.name))
                         }
                     }
                 }
@@ -91,7 +91,7 @@ struct CollectionView: View {
                 Button("Restore purchases") { Task { await model.purchases.restore() } }
                     .disabled(model.purchases.state == .purchasing)
                 if model.purchases.state == .restored {
-                    Text(owned ? "Your collection is restored." : "No collection purchases to restore.")
+                    Text(owned ? L("Your collection is restored.") : L("No collection purchases to restore."))
                         .font(.footnote)
                 }
             }
@@ -129,11 +129,11 @@ struct CollectionView: View {
 
     private static func groupName(_ slot: Slot) -> String {
         switch slot {
-        case .fur: return "Fur"
-        case .theme: return "Skies"
-        case .hat: return "Hats"
-        case .neck: return "Neckwear"
-        case .sock: return "Tug socks"
+        case .fur: return L("Fur")
+        case .theme: return L("Skies")
+        case .hat: return L("Hats")
+        case .neck: return L("Neckwear")
+        case .sock: return L("Tug socks")
         }
     }
 
@@ -167,7 +167,7 @@ struct CollectionView: View {
             .overlay(RoundedRectangle(cornerRadius: 20, style: .continuous).stroke(Ink.body, lineWidth: selected ? 3 : 0))
         }
         .buttonStyle(SquishButtonStyle())
-        .accessibilityLabel("\(l.name): \(names.joined(separator: ", "))")
+        .accessibilityLabel(LF("%@: %@", l.name, names.joined(separator: ", ")))
         .accessibilityHint("Shows this look on the gremlin")
         .accessibilityAddTraits(selected ? .isSelected : [])
     }
@@ -189,7 +189,7 @@ struct CollectionView: View {
             }
         }
         .buttonStyle(SquishButtonStyle())
-        .accessibilityLabel("Try on \(item.name)")
+        .accessibilityLabel(LF("Try on %@", item.name))
         .accessibilityAddTraits(on ? .isSelected : [])
     }
 }
@@ -214,7 +214,7 @@ struct CollectionStage: View {
                     .offset(x: 95, y: 55)
             }
             .frame(height: 185)
-            Text(model.specialLine ?? "Try a little trouble.")
+            Text(model.specialLine ?? L("Try a little trouble."))
                 .font(.system(.subheadline, design: .rounded).weight(.semibold))
                 .multilineTextAlignment(.center)
                 .foregroundStyle(Ink.eye)

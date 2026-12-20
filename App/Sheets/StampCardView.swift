@@ -47,7 +47,7 @@ struct StampCardView: View {
         model.haptics.play(.tap, intensity: 0.5)
         if detail != nil {
             let i = info(d)
-            Announcer.say("\(i.title). \(i.text)")
+            Announcer.say(LF("%@. %@", i.title, i.text))
         }
     }
 
@@ -55,29 +55,29 @@ struct StampCardView: View {
         let s = model.state
         switch d {
         case .day(let i):
-            let name = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"][i]
+            let name = [L("Monday"), L("Tuesday"), L("Wednesday"), L("Thursday"), L("Friday"), L("Saturday"), L("Sunday")][i]
             let today = model.game.days.weekdayIndex(model.now)
             let key = dayKey(offset: i - today)
-            if s.stamps.goldDays.contains(key) { return ("star.fill", "\(name): gold stamp", "You played and finished the daily challenge.") }
-            if s.stamps.days.contains(key) { return ("pawprint.fill", "\(name): stamped", "You played a round that day.") }
-            if i == today { return ("pawprint", "Today", "Play any round to get today's stamp.") }
-            if i < today { return ("circle.dashed", "\(name)", "No stamp that day.") }
-            return ("calendar", name, "Come back and play to stamp it.")
+            if s.stamps.goldDays.contains(key) { return ("star.fill", LF("%@: gold stamp", name), L("You played and finished the daily challenge.")) }
+            if s.stamps.days.contains(key) { return ("pawprint.fill", LF("%@: stamped", name), L("You played a round that day.")) }
+            if i == today { return ("pawprint", L("Today"), L("Play any round to get today's stamp.")) }
+            if i < today { return ("circle.dashed", name, L("No stamp that day.")) }
+            return ("calendar", name, L("Come back and play to stamp it."))
         case .slot(let n):
             switch n {
-            case Tuning.stampsForBonus: return ("sparkles", "Bonus at \(n) stamps", "+\(Tuning.stampMilestoneXP) points when you reach \(n) stamps this week.")
-            case Tuning.stampsForGift: return ("gift.fill", "Gift at \(n) stamps", "A free wardrobe item when you reach \(n) stamps this week.")
-            case 7: return ("seal.fill", "Full card", "Stamp all 7 days for a discovery.")
+            case Tuning.stampsForBonus: return ("sparkles", LF("Bonus at %lld stamps", n), LF("+%lld points when you reach %lld stamps this week.", Tuning.stampMilestoneXP, n))
+            case Tuning.stampsForGift: return ("gift.fill", LF("Gift at %lld stamps", n), LF("A free wardrobe item when you reach %lld stamps this week.", n))
+            case 7: return ("seal.fill", L("Full card"), L("Stamp all 7 days for a discovery."))
             default:
-                return n <= stampCount ? ("pawprint.fill", "Stamp \(n)", "One of this week's stamps.") : ("pawprint", "Stamp \(n)", "Play on another day this week to fill it.")
+                return n <= stampCount ? ("pawprint.fill", LF("Stamp %lld", n), L("One of this week's stamps.")) : ("pawprint", LF("Stamp %lld", n), L("Play on another day this week to fill it."))
             }
         case .challenge:
             let c = model.game.todaysChallenge
-            return (c.symbol, c.spoken, "A new one every day. Finish it for +\(Tuning.challengeXP) points and a gold stamp.")
+            return (c.symbol, c.spoken, LF("A new one every day. Finish it for +%lld points and a gold stamp.", Tuning.challengeXP))
         case .level:
-            return ("arrow.up.circle.fill", "Level \(s.level)", "\(s.pointsToNextLevel) more points to level \(s.level + 1). Levels unlock wardrobe items and never drop.")
+            return ("arrow.up.circle.fill", LF("Level %lld", s.level), LF("%lld more points to level %lld. Levels unlock wardrobe items and never drop.", s.pointsToNextLevel, s.level + 1))
         case .discovery(let d):
-            return s.discoveries.contains(d.rawValue) ? (d.symbol, d.spoken, "Found!") : ("questionmark", "Not found yet", d.hint)
+            return s.discoveries.contains(d.rawValue) ? (d.symbol, d.spoken, L("Found!")) : ("questionmark", L("Not found yet"), d.hint)
         }
     }
 
@@ -120,7 +120,7 @@ struct StampCardView: View {
                         Text("\(stampCount)/7").font(.system(.headline, design: .rounded).weight(.black))
                     }
                     .accessibilityElement(children: .ignore)
-                    .accessibilityLabel("\(stampCount) of 7 stamps this week. \(Tuning.stampsForBonus) earns a bonus, \(Tuning.stampsForGift) earns a gift.")
+                    .accessibilityLabel(LF("%lld of 7 stamps this week. %lld earns a bonus, %lld earns a gift.", stampCount, Tuning.stampsForBonus, Tuning.stampsForGift))
                     HStack(spacing: 0) {
                         ForEach(1...7, id: \.self) { n in
                             Button { tap(.slot(n)) } label: {
@@ -143,7 +143,7 @@ struct StampCardView: View {
                                 .contentShape(Rectangle())
                             }
                             .accessibilityLabel(info(.slot(n)).title)
-                            .accessibilityValue(n <= stampCount ? (n <= gold ? "Gold stamp" : "Stamped") : "Empty")
+                            .accessibilityValue(n <= stampCount ? (n <= gold ? L("Gold stamp") : L("Stamped")) : L("Empty"))
                         }
                     }
                     Text("A stamp for every day you play. Gold when you finish the daily challenge.")
@@ -165,7 +165,7 @@ struct StampCardView: View {
                         .foregroundStyle(Ink.eye)
                         VStack(alignment: .leading, spacing: 4) {
                             Text(c.spoken).font(.system(.headline, design: .rounded).weight(.heavy)).multilineTextAlignment(.leading)
-                            Text(s.challenge.completed ? "Done! Gold stamp earned." : "\(challengeProgress) of \(c.target) · +\(Tuning.challengeXP) points")
+                            Text(s.challenge.completed ? L("Done! Gold stamp earned.") : LF("%lld of %lld · +%lld points", challengeProgress, c.target, Tuning.challengeXP))
                                 .font(.subheadline).opacity(0.75)
                         }
                         .padding(14)
@@ -179,9 +179,9 @@ struct StampCardView: View {
                 Button { tap(.level) } label: {
                     VStack(spacing: 8) {
                         HStack(alignment: .firstTextBaseline) {
-                            Text("Level \(s.level)").font(.system(.title3, design: .rounded).weight(.heavy))
+                            Text(LF("Level %lld", s.level)).font(.system(.title3, design: .rounded).weight(.heavy))
                             Spacer()
-                            Text("\(s.pointsToNextLevel) points to level \(s.level + 1)").font(.subheadline.weight(.semibold)).opacity(0.7)
+                            Text(LF("%lld points to level %lld", s.pointsToNextLevel, s.level + 1)).font(.subheadline.weight(.semibold)).opacity(0.7)
                         }
                         ProgressView(value: levelProgress(s)).tint(Ink.body)
                     }
@@ -190,7 +190,7 @@ struct StampCardView: View {
                 HStack {
                     Text("Discoveries").font(.system(.title3, design: .rounded).weight(.heavy))
                     Spacer()
-                    Text("\(foundCount) of \(Discovery.allCases.count)").font(.subheadline.weight(.bold)).opacity(0.65)
+                    Text(LF("%lld of %lld", foundCount, Discovery.allCases.count)).font(.subheadline.weight(.bold)).opacity(0.65)
                 }
                 LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible())], spacing: 10) {
                     ForEach(Discovery.allCases, id: \.self) { d in
@@ -219,7 +219,7 @@ struct StampCardView: View {
                             }
                             .opacity(found ? 1 : 0.85)
                         }
-                        .accessibilityLabel(found ? d.spoken : "Undiscovered. \(d.teaser) \(d.hint)")
+                        .accessibilityLabel(found ? d.spoken : LF("Undiscovered. %@ %@", d.teaser, d.hint))
                     }
                 }
             }

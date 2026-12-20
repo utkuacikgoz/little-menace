@@ -33,23 +33,23 @@ enum OffscreenCare {
 
     /// How it's doing, in a sentence: for "How's my gremlin?" and the widgets.
     static func summary(_ s: PetState) -> String {
-        if s.isAsleep { return "\(s.titleName) is asleep." }
-        return "\(s.titleName) is \(feeling(s)). Level \(s.level), \(s.points.total.formatted()) points."
+        if s.isAsleep { return LF("%@ is asleep.", s.titleName) }
+        return LF("%@ is %@. Level %lld, %@ points.", s.titleName, feeling(s), s.level, s.points.total.formatted())
     }
 
     /// Just how it feels, for the small Lock Screen widgets: "hungry and bored", "asleep".
     static func feeling(_ s: PetState) -> String {
-        if s.isAsleep { return "asleep" }
+        if s.isAsleep { return L("asleep") }
         var wants: [String] = []
-        if s.needs.fullness < 35 { wants.append("hungry") }
-        if s.needs.joy < 40 { wants.append("bored") }
-        if s.needs.energy < 30 { wants.append("sleepy") }
+        if s.needs.fullness < 35 { wants.append(L("hungry")) }
+        if s.needs.joy < 40 { wants.append(L("bored")) }
+        if s.needs.energy < 30 { wants.append(L("sleepy")) }
         let word: String
         switch s.mood {
-        case .furious: word = "furious"
-        case .angry: word = "angry"
-        case .annoyed: word = "annoyed"
-        case .calm: word = wants.isEmpty ? "content" : wants.joined(separator: " and ")
+        case .furious: word = L("furious")
+        case .angry: word = L("angry")
+        case .annoyed: word = L("annoyed")
+        case .calm: word = wants.isEmpty ? L("content") : wants.dropFirst().reduce(wants[0]) { LF("%@ and %@", $0, $1) }
         }
         return word
     }
@@ -60,6 +60,7 @@ struct PetGremlinIntent: AppIntent {
     static let description = IntentDescription("Gives your gremlin a pet without opening the app.")
 
     func perform() async throws -> some IntentResult & ProvidesDialog {
+        L10n.install()
         let r = OffscreenCare.run { game, now in game.pet(now: now) }
         return .result(dialog: IntentDialog(stringLiteral: r.line ?? OffscreenCare.summary(r.state)))
     }
@@ -70,6 +71,7 @@ struct FeedGremlinIntent: AppIntent {
     static let description = IntentDescription("Gives your gremlin a snack without opening the app.")
 
     func perform() async throws -> some IntentResult & ProvidesDialog {
+        L10n.install()
         let r = OffscreenCare.run { game, now in game.feed(now: now) }
         return .result(dialog: IntentDialog(stringLiteral: r.line ?? OffscreenCare.summary(r.state)))
     }
@@ -80,6 +82,7 @@ struct GremlinStatusIntent: AppIntent {
     static let description = IntentDescription("Tells you how your gremlin is doing.")
 
     func perform() async throws -> some IntentResult & ProvidesDialog {
+        L10n.install()
         let store = SharedStore.make()
         var game = Game(state: store.load(now: Date()).0)
         _ = game.tick(now: Date())

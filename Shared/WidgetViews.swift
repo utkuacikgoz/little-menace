@@ -14,7 +14,7 @@ struct GremlinWidgetView: View {
         switch family {
         case .accessoryCircular: circular
         case .accessoryRectangular: rectangular
-        case .accessoryInline: Text("\(state.titleName): \(OffscreenCare.feeling(state))")
+        case .accessoryInline: Text(LF("%@: %@", state.titleName, OffscreenCare.feeling(state)))
         case .systemMedium: medium
         default: small
         }
@@ -116,7 +116,7 @@ struct GremlinWidgetView: View {
             VStack(alignment: .leading, spacing: 1) {
                 Text(state.titleName).font(.headline).lineLimit(1)
                 Text(OffscreenCare.feeling(state).capitalizedFirst).font(.caption).lineLimit(2)
-                Text("Level \(state.level)").font(.caption2).opacity(0.8)
+                Text(LF("Level %lld", state.level)).font(.caption2).opacity(0.8)
             }
         }
     }

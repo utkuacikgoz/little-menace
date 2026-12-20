@@ -36,21 +36,33 @@ public enum Diary {
     public static let daysKept = 7
 
     /// One line per day, in its own voice. Days with nothing in them say so.
+    /// Each fragment is its own translation key; joining and the full stop are keys too ("%@, %@", "%@ and %@", "%@.").
     public static func line(_ d: DiaryDay, name: String) -> String {
         var bits: [String] = []
-        if d.feeds > 0 { bits.append(d.feeds == 1 ? "ate a snack" : "ate \(d.feeds) snacks") }
-        if d.refusals > 0 { bits.append("refused \(d.refusals) more") }
-        if d.pukes > 0 { bits.append("threw up. not sorry") }
-        if d.rounds > 0 { bits.append(d.wins == d.rounds ? "won every game (\(d.wins))" : "won \(d.wins) of \(d.rounds) games") }
-        if d.pets > 0 { bits.append(d.pets == 1 ? "allowed one pet" : "allowed \(d.pets) pets") }
-        if d.pokes > 0 { bits.append("got poked too much") }
-        if d.naps > 0 { bits.append(d.naps == 1 ? "napped" : "napped \(d.naps) times") }
+        if d.feeds > 0 { bits.append(d.feeds == 1 ? Loc.t("ate a snack") : Loc.f("ate %lld snacks", d.feeds)) }
+        if d.refusals > 0 { bits.append(Loc.f("refused %lld more", d.refusals)) }
+        if d.pukes > 0 { bits.append(Loc.t("threw up. not sorry")) }
+        if d.rounds > 0 { bits.append(d.wins == d.rounds ? Loc.f("won every game (%lld)", d.wins) : Loc.f("won %lld of %lld games", d.wins, d.rounds)) }
+        if d.pets > 0 { bits.append(d.pets == 1 ? Loc.t("allowed one pet") : Loc.f("allowed %lld pets", d.pets)) }
+        if d.pokes > 0 { bits.append(Loc.t("got poked too much")) }
+        if d.naps > 0 { bits.append(d.naps == 1 ? Loc.t("napped") : Loc.f("napped %lld times", d.naps)) }
         for id in d.mischief.prefix(2) {
-            if let e = MischiefBook.event(id) { bits.append(e.line.lowercased().trimmingCharacters(in: CharacterSet(charactersIn: "."))) }
+            // The English fragment (lowercased, no full stops) is the key, so translations keep their own casing.
+            if let e = MischiefBook.event(id) { bits.append(Loc.t(diaryFragment(e))) }
         }
-        guard !bits.isEmpty else { return "nothing happened. suspicious." }
-        let joined = bits.count == 1 ? bits[0] : bits.dropLast().joined(separator: ", ") + " and " + bits[bits.count - 1]
-        return joined.prefix(1).uppercased() + joined.dropFirst() + "."
+        guard !bits.isEmpty else { return Loc.t("nothing happened. suspicious.") }
+        var joined = bits[0]
+        if bits.count > 1 {
+            for bit in bits[1..<(bits.count - 1)] { joined = Loc.f("%@, %@", joined, bit) }
+            joined = Loc.f("%@ and %@", joined, bits[bits.count - 1])
+        }
+        let capitalized: String = joined.prefix(1).uppercased() + joined.dropFirst()
+        return Loc.f("%@.", capitalized)
+    }
+
+    /// A mischief event's line as it appears mid-sentence in the diary (also its translation key).
+    static func diaryFragment(_ e: MischiefEvent) -> String {
+        e.lineKey.lowercased().trimmingCharacters(in: CharacterSet(charactersIn: "."))
     }
 }
 

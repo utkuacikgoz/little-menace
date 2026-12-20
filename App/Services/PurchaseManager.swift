@@ -68,7 +68,7 @@ final class PurchaseManager {
                 await refreshEntitlements()
                 state = .idle
             case .success(.unverified):
-                state = .failed("The App Store couldn't verify that purchase.")
+                state = .failed(L("The App Store couldn't verify that purchase."))
             case .pending:
                 state = .pending // Ask to Buy or SCA; Transaction.updates delivers it later.
             case .userCancelled:

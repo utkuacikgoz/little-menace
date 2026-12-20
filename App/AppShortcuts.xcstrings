@@ -1,0 +1,34 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Feed my gremlin in ${applicationName}" : {
+      "comment" : "Siri / Shortcuts phrase. Keep ${applicationName} (the app name) in every phrase.",
+      "extractionState" : "manual"
+    },
+    "Feed ${applicationName}" : {
+      "comment" : "Siri / Shortcuts phrase. Keep ${applicationName} (the app name) in every phrase.",
+      "extractionState" : "manual"
+    },
+    "Give ${applicationName} a snack" : {
+      "comment" : "Siri / Shortcuts phrase. Keep ${applicationName} (the app name) in every phrase.",
+      "extractionState" : "manual"
+    },
+    "Pet my gremlin in ${applicationName}" : {
+      "comment" : "Siri / Shortcuts phrase. Keep ${applicationName} (the app name) in every phrase.",
+      "extractionState" : "manual"
+    },
+    "Pet ${applicationName}" : {
+      "comment" : "Siri / Shortcuts phrase. Keep ${applicationName} (the app name) in every phrase.",
+      "extractionState" : "manual"
+    },
+    "How is my gremlin in ${applicationName}" : {
+      "comment" : "Siri / Shortcuts phrase. Keep ${applicationName} (the app name) in every phrase.",
+      "extractionState" : "manual"
+    },
+    "Check on ${applicationName}" : {
+      "comment" : "Siri / Shortcuts phrase. Keep ${applicationName} (the app name) in every phrase.",
+      "extractionState" : "manual"
+    }
+  },
+  "version" : "1.0"
+}

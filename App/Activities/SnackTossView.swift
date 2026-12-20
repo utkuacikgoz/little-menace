@@ -89,7 +89,7 @@ struct SnackTossView: View {
             }
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Caught \(caught) of \(Self.snacks)")
+        .accessibilityLabel(LF("Caught %lld of %lld", caught, Self.snacks))
     }
 
     // MARK: Physics
@@ -167,11 +167,11 @@ struct SnackTossView: View {
                 react(.feed)
                 model.sounds.play(.chomp)
                 model.haptics.play(.thud, intensity: 0.7)
-                Announcer.say("Caught. \(caught) of \(Self.snacks).")
+                Announcer.say(LF("Caught. %lld of %lld.", caught, Self.snacks))
             } else {
                 react(.lose)
                 model.sounds.play(.miss)
-                Announcer.say("Missed.")
+                Announcer.say(L("Missed."))
             }
             if resolved == Self.snacks { end() }
         }

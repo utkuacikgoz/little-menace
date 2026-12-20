@@ -56,9 +56,9 @@ struct ShareCardView: View {
     }
 
     static func title(for personality: Double) -> String {
-        if personality > 0.3 { return "certified menace" }
-        if personality < -0.3 { return "secret softie" }
-        return "chaotic little gremlin"
+        if personality > 0.3 { return L("certified menace") }
+        if personality < -0.3 { return L("secret softie") }
+        return L("chaotic little gremlin")
     }
 }
 
@@ -106,7 +106,7 @@ struct ShareCardSheet: View {
                     }
             }
             .accessibilityElement(children: .ignore)
-            .accessibilityLabel("Share card video of \(model.state.titleName), \(model.state.points.total) points, level \(model.state.level)")
+            .accessibilityLabel(LF("Share card video of %@, %lld points, level %lld", model.state.titleName, model.state.points.total, model.state.level))
             if let video {
                 ShareLink(item: video) {
                     Label("Share", systemImage: "square.and.arrow.up")
@@ -140,7 +140,8 @@ struct ShareCardSheet: View {
     }
 
     private var line: String {
-        model.state.recentLines.last ?? "my alibi is adorable."
+        // The history keeps English keys (see `Lines.next`): translate for the card.
+        L(model.state.recentLines.last ?? "my alibi is adorable.")
     }
 
     private var cardPose: GremlinPose {

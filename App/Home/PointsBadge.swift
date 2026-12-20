@@ -87,7 +87,7 @@ struct PointsBadge: View {
         // One plain button for VoiceOver, so the scoreboard's words don't show up on their own.
         .accessibilityRepresentation {
             Button("Points", action: open)
-                .accessibilityValue("\(s.points.total). Today plus \(gained), minus \(lost).")
+                .accessibilityValue(LF("%lld. Today plus %lld, minus %lld.", s.points.total, gained, lost))
                 .accessibilityHint("Shows how points work")
         }
         .accessibilityIdentifier("points")

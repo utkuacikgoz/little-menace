@@ -148,7 +148,7 @@ struct HomeView: View {
             }
         }
         // "How's your gremlin?" on the first launch of an update: happy goes to Apple's rating prompt, the rest to an email.
-        .alert("How's \(model.state.displayName) treating you?",
+        .alert(LF("How's %@ treating you?", model.state.displayName),
                isPresented: Binding(get: { model.askingMood }, set: { model.askingMood = $0 })) {
             Button("Love it 😀") { requestReview() }
             Button("It's OK 😐") { if let url = FeedbackMail.url(mood: "😐") { openURL(url) } }
@@ -248,22 +248,22 @@ struct HomeView: View {
             .accessibilityAddTraits(.isButton)
             .accessibilityAction { model.pet() }
             .accessibilityAction(named: "Feed") { _ = model.feed() }
-            .accessibilityAction(named: model.state.isAsleep ? "Wake" : "Nap") { model.toggleSleep() }
+            .accessibilityAction(named: model.state.isAsleep ? L("Wake") : L("Nap")) { model.toggleSleep() }
             .accessibilityAction(named: "Tickle") { model.longPress() }
     }
 
     private var spokenState: String {
         let s = model.state
-        if s.isAsleep { return "Asleep" }
+        if s.isAsleep { return L("Asleep") }
         var parts: [String] = []
-        parts.append(s.needs.fullness < 35 ? "Hungry" : s.needs.fullness > 85 ? "Full" : "Not hungry")
-        parts.append(s.needs.energy < 30 ? "Sleepy" : "Awake")
-        parts.append(s.needs.joy < 40 ? "Bored" : "Cheerful")
-        if s.personality > 0.4 { parts.append("Feeling menacing") }
-        if s.personality < -0.4 { parts.append("Feeling sweet") }
+        parts.append(s.needs.fullness < 35 ? L("Hungry") : s.needs.fullness > 85 ? L("Full") : L("Not hungry"))
+        parts.append(s.needs.energy < 30 ? L("Sleepy") : L("Awake"))
+        parts.append(s.needs.joy < 40 ? L("Bored") : L("Cheerful"))
+        if s.personality > 0.4 { parts.append(L("Feeling menacing")) }
+        if s.personality < -0.4 { parts.append(L("Feeling sweet")) }
         if s.mood > .calm { parts.append(s.mood.label) }
-        if s.mess { parts.append("Made a mess") }
-        parts.append("Level \(s.level)")
+        if s.mess { parts.append(L("Made a mess")) }
+        parts.append(LF("Level %lld", s.level))
         return parts.joined(separator: ", ")
     }
 
@@ -324,7 +324,7 @@ struct HomeView: View {
                 .position(spot)
                 .accessibilityLabel("Puddle")
                 .accessibilityHint("Double tap to clean it up")
-            CleanChip(text: "tap to clean")
+            CleanChip(text: L("tap to clean"))
                 .allowsHitTesting(false)
                 .accessibilityHidden(true) // the puddle button already says it
                 .position(x: spot.x, y: spot.y + 46)
@@ -362,17 +362,17 @@ struct HomeView: View {
             }
             HStack(spacing: 28) {
                 feedButton(fullness: needs.fullness / 100, mouth: mouth)
-                RingButton(ring: needs.joy / 100, label: showPlay ? "Close games" : "Play", caption: needCaption(.joy, needs.joy), action: {
+                RingButton(ring: needs.joy / 100, label: showPlay ? L("Close games") : L("Play"), caption: needCaption(.joy, needs.joy), action: {
                     withAnimation(.spring(response: 0.35, dampingFraction: 0.7)) { showPlay.toggle() }
                     model.haptics.play(.tap)
-                    if showPlay { Announcer.say("Games: snack toss, sock tug, cushion hunt, copycat dance.") }
+                    if showPlay { Announcer.say(L("Games: snack toss, sock tug, cushion hunt, copycat dance.")) }
                 }) {
                     Image(systemName: showPlay ? "xmark" : "tennisball.fill")
                         .font(.system(size: 28, weight: .bold))
                         .foregroundStyle(.white)
                 }
                 .coachTarget(.play)
-                RingButton(ring: needs.energy / 100, label: model.state.isAsleep ? "Wake" : "Nap",
+                RingButton(ring: needs.energy / 100, label: model.state.isAsleep ? L("Wake") : L("Nap"),
                            caption: needCaption(.energy, needs.energy), action: {
                     showPlay = false
                     model.toggleSleep()
@@ -390,11 +390,11 @@ struct HomeView: View {
 
     /// Needs read as what the gremlin lacks: Hungry / Bored / Sleepy, counting up.
     private func needCaption(_ need: Need, _ value: Double) -> String {
-        let lack = "\(Int(max(0, min(100, 100 - value)).rounded()))%"
+        let lack = Int(max(0, min(100, 100 - value)).rounded())
         switch need {
-        case .fullness: return "Hungry \(lack)"
-        case .joy: return "Bored \(lack)"
-        case .energy: return "Sleepy \(lack)"
+        case .fullness: return LF("Hungry %lld%%", lack)
+        case .joy: return LF("Bored %lld%%", lack)
+        case .energy: return LF("Sleepy %lld%%", lack)
         }
     }
 
@@ -409,7 +409,7 @@ struct HomeView: View {
                 let close = hypot(v.location.x - mouth.x, v.location.y - mouth.y) < 80
                 deliverSnack(from: v.location, to: mouth, dropped: !close)
             }
-        return RingButton(ring: fullness, label: "Feed", caption: needCaption(.fullness, fullness * 100), action: {
+        return RingButton(ring: fullness, label: L("Feed"), caption: needCaption(.fullness, fullness * 100), action: {
             showPlay = false
             model.feed()
         }) {
@@ -459,7 +459,7 @@ struct HomeView: View {
         .phaseAnimator(reduceMotion ? [0.0] : [0.0, -8.0]) { view, y in
             view.offset(y: y)
         } animation: { _ in .easeInOut(duration: 0.8) }
-        .accessibilityLabel("\(model.state.titleName) is up to something")
+        .accessibilityLabel(LF("%@ is up to something", model.state.titleName))
     }
 }
 
@@ -475,19 +475,19 @@ private struct PlayPicker: View {
             .background(.white.opacity(0.22), in: Capsule())
     }
 
-    private var snack: some View { option(.snackToss, "Snack toss", short: "Snack") { CookieView(size: 30) } }
+    private var snack: some View { option(.snackToss, L("Snack toss"), short: L("Snack")) { CookieView(size: 30) } }
     private var tug: some View {
-        option(.sockTug, "Sock tug", short: "Tug") {
+        option(.sockTug, L("Sock tug"), short: L("Tug")) {
             SockView(style: "stripe").scaleEffect(0.3).frame(width: 34, height: 40)
         }
     }
     private var hunt: some View {
-        option(.cushionHunt, "Cushion hunt", short: "Hunt") {
+        option(.cushionHunt, L("Cushion hunt"), short: L("Hunt")) {
             CushionView().scaleEffect(0.38).frame(width: 40, height: 30)
         }
     }
     private var dance: some View {
-        option(.copycat, "Copycat dance", short: "Dance") {
+        option(.copycat, L("Copycat dance"), short: L("Dance")) {
             Image(systemName: "figure.dance").font(.system(size: 28, weight: .bold)).foregroundStyle(.white)
         }
         .overlay(alignment: .topTrailing) {
@@ -552,7 +552,7 @@ private struct NamePrompt: View {
             }
             .accessibilityLabel("Not now")
         }
-        .onAppear { Announcer.say("Want to give it a name? Name field.") }
+        .onAppear { Announcer.say(L("Want to give it a name? Name field.")) }
         .padding(12)
         .background(Ink.eye, in: RoundedRectangle(cornerRadius: 24, style: .continuous))
         .padding(.bottom, 12)

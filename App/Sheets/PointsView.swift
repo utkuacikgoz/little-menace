@@ -63,9 +63,9 @@ struct PointsView: View {
             .font(.system(size: headerSize, weight: .heavy, design: .rounded))
             VStack(spacing: 6) {
                 HStack {
-                    Text("Level \(model.state.level)")
+                    Text(LF("Level %lld", model.state.level))
                     Spacer()
-                    Text("\(model.state.pointsToNextLevel) to Level \(model.state.level + 1)").opacity(0.6)
+                    Text(LF("%lld to Level %lld", model.state.pointsToNextLevel, model.state.level + 1)).opacity(0.6)
                 }
                 .font(.system(.subheadline, design: .rounded).weight(.bold))
                 ProgressView(value: levelProgress).tint(Ink.iris)
@@ -74,7 +74,7 @@ struct PointsView: View {
         .frame(maxWidth: .infinity)
         .padding(.vertical, 8)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("\(book.total) points. Level \(model.state.level). \(model.state.pointsToNextLevel) more points to level \(model.state.level + 1).")
+        .accessibilityLabel(LF("%lld points. Level %lld. %lld more points to level %lld.", book.total, model.state.level, model.state.pointsToNextLevel, model.state.level + 1))
     }
 
     private var todayRow: some View {
@@ -94,7 +94,7 @@ struct PointsView: View {
         .font(.system(.title3, design: .rounded).weight(.heavy))
         .monospacedDigit()
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Today: earned \(gained), lost \(lost)")
+        .accessibilityLabel(LF("Today: earned %lld, lost %lld", gained, lost))
     }
 
     @ViewBuilder private func historyRows(limit: Int) -> some View {
@@ -110,7 +110,7 @@ struct PointsView: View {
                 .frame(width: 28)
                 .foregroundStyle(e.amount < 0 ? PointColor.loss : Color.primary)
             VStack(alignment: .leading, spacing: 2) {
-                Text(e.count > 1 ? "\(e.reason.label) ×\(e.count)" : e.reason.label)
+                Text(e.count > 1 ? LF("%@ ×%lld", e.reason.label, e.count) : e.reason.label)
                     .font(.system(.body, design: .rounded).weight(.semibold))
                 Text(e.at.formatted(.relative(presentation: .named)))
                     .font(.caption)
@@ -123,7 +123,13 @@ struct PointsView: View {
                 .foregroundStyle(e.amount < 0 ? PointColor.loss : PointColor.gain)
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("\(e.reason.label)\(e.count > 1 ? ", \(e.count) times" : ""), \(e.amount > 0 ? "plus" : "minus") \(abs(e.amount)) points")
+        .accessibilityLabel(spoken(e))
+    }
+
+    /// "Fed, 3 times, plus 6 points".
+    private func spoken(_ e: PointsEntry) -> String {
+        let name = e.count > 1 ? LF("%@, %lld times", e.reason.label, e.count) : e.reason.label
+        return e.amount > 0 ? LF("%@, plus %lld points", name, abs(e.amount)) : LF("%@, minus %lld points", name, abs(e.amount))
     }
 
     @ViewBuilder private func ruleRows(_ reasons: [PointReason]) -> some View {

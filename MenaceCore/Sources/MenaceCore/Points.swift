@@ -35,42 +35,42 @@ public enum PointReason: String, Codable, CaseIterable, Sendable {
 
     /// How it works, for the rules list.
     public var rule: String {
-        let careCap = "up to \(Tuning.careXPPerDayCap) a day from care"
+        let careCap = Loc.f("up to %lld a day from care", Tuning.careXPPerDayCap)
         switch self {
-        case .fed: return "+\(Tuning.feedXP) per snack, \(careCap)"
-        case .petted: return "+\(Tuning.petXP) per pet, \(careCap)"
-        case .played: return "+\(Tuning.activityBaseXP) to +\(Tuning.activityBaseXP + Tuning.activityBonusXP) per round"
-        case .challenge: return "+\(Tuning.challengeXP) for today's challenge"
-        case .discovery: return "+\(Tuning.discoveryXP) for each discovery"
-        case .stampBonus: return "+\(Tuning.stampMilestoneXP) at \(Tuning.stampsForBonus) stamps in a week"
-        case .weeklyGift: return "+\(Tuning.giftFallbackXP) when you already own every gift"
-        case .mischief: return "+\(Tuning.mischiefXP) for dealing with mischief"
-        case .cleaned: return "+\(Tuning.cleanXP) for cleaning up after it"
-        case .hungry: return "−\(Tuning.hungryPenaltyPerHour) every hour it's over \(100 - Int(Tuning.hungryBelow))% hungry"
-        case .wokeEarly: return "−\(Tuning.wokeEarlyPenalty) for waking it within \(Int(Tuning.restfulNap / 60)) minutes"
-        case .wornOut: return "−\(Tuning.wornOutPenalty) per round played over \(100 - Int(Tuning.wornOutBelow))% sleepy"
-        case .forceFed: return "−\(Tuning.forceFedPenalty) per snack pushed on a full belly"
-        case .poked: return "−\(Tuning.pokePenalty) per pet after \(Tuning.pokesAllowed) in \(Int(Tuning.pokeWindow)) seconds"
+        case .fed: return Loc.f("+%lld per snack, %@", Tuning.feedXP, careCap)
+        case .petted: return Loc.f("+%lld per pet, %@", Tuning.petXP, careCap)
+        case .played: return Loc.f("+%lld to +%lld per round", Tuning.activityBaseXP, Tuning.activityBaseXP + Tuning.activityBonusXP)
+        case .challenge: return Loc.f("+%lld for today's challenge", Tuning.challengeXP)
+        case .discovery: return Loc.f("+%lld for each discovery", Tuning.discoveryXP)
+        case .stampBonus: return Loc.f("+%lld at %lld stamps in a week", Tuning.stampMilestoneXP, Tuning.stampsForBonus)
+        case .weeklyGift: return Loc.f("+%lld when you already own every gift", Tuning.giftFallbackXP)
+        case .mischief: return Loc.f("+%lld for dealing with mischief", Tuning.mischiefXP)
+        case .cleaned: return Loc.f("+%lld for cleaning up after it", Tuning.cleanXP)
+        case .hungry: return Loc.f("−%lld every hour it's over %lld%% hungry", Tuning.hungryPenaltyPerHour, 100 - Int(Tuning.hungryBelow))
+        case .wokeEarly: return Loc.f("−%lld for waking it within %lld minutes", Tuning.wokeEarlyPenalty, Int(Tuning.restfulNap / 60))
+        case .wornOut: return Loc.f("−%lld per round played over %lld%% sleepy", Tuning.wornOutPenalty, 100 - Int(Tuning.wornOutBelow))
+        case .forceFed: return Loc.f("−%lld per snack pushed on a full belly", Tuning.forceFedPenalty)
+        case .poked: return Loc.f("−%lld per pet after %lld in %lld seconds", Tuning.pokePenalty, Tuning.pokesAllowed, Int(Tuning.pokeWindow))
         }
     }
 
     /// Short label for the history list.
     public var label: String {
         switch self {
-        case .fed: return "Fed"
-        case .petted: return "Petted"
-        case .played: return "Played a round"
-        case .challenge: return "Daily challenge"
-        case .discovery: return "Discovery"
-        case .stampBonus: return "Weekly stamp bonus"
-        case .weeklyGift: return "Weekly gift"
-        case .mischief: return "Handled mischief"
-        case .cleaned: return "Cleaned up"
-        case .hungry: return "Left hungry"
-        case .wokeEarly: return "Woken too early"
-        case .wornOut: return "Played while worn out"
-        case .forceFed: return "Force-fed"
-        case .poked: return "Poked too much"
+        case .fed: return Loc.t("Fed")
+        case .petted: return Loc.t("Petted")
+        case .played: return Loc.t("Played a round")
+        case .challenge: return Loc.t("Daily challenge")
+        case .discovery: return Loc.t("Discovery")
+        case .stampBonus: return Loc.t("Weekly stamp bonus")
+        case .weeklyGift: return Loc.t("Weekly gift")
+        case .mischief: return Loc.t("Handled mischief")
+        case .cleaned: return Loc.t("Cleaned up")
+        case .hungry: return Loc.t("Left hungry")
+        case .wokeEarly: return Loc.t("Woken too early")
+        case .wornOut: return Loc.t("Played while worn out")
+        case .forceFed: return Loc.t("Force-fed")
+        case .poked: return Loc.t("Poked too much")
         }
     }
 }

@@ -17,7 +17,7 @@ struct MoodMeter: View {
                     .frame(width: 90 * min(1, temper / Tuning.temperMax))
             }
             .frame(width: 90, height: 10)
-            Text(mood == .furious ? "Pet to calm" : mood.label)
+            Text(mood == .furious ? L("Pet to calm") : mood.label)
                 .font(.system(.subheadline, design: .rounded).weight(.heavy))
                 .foregroundStyle(Ink.eye)
         }
@@ -25,8 +25,8 @@ struct MoodMeter: View {
         .padding(.horizontal, 12).padding(.vertical, 6)
         .background(Ink.body.opacity(0.85), in: Capsule())
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Mood: \(mood.label)")
-        .accessibilityHint(mood == .furious ? "Pet it to calm it down" : "")
+        .accessibilityLabel(LF("Mood: %@", mood.label))
+        .accessibilityHint(mood == .furious ? L("Pet it to calm it down") : "")
     }
 }
 

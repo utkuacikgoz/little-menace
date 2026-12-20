@@ -88,7 +88,7 @@ struct RingButton<Icon: View>: View {
         .buttonStyle(SquishButtonStyle())
         .accessibilityLabel(label)
         // Speak what the screen shows ("Hungry 50%"), not a bare percentage.
-        .accessibilityValue(caption ?? ring.map { "\(Int($0 * 100)) percent" } ?? "")
+        .accessibilityValue(caption ?? ring.map { LF("%lld percent", Int($0 * 100)) } ?? "")
     }
 }
 
