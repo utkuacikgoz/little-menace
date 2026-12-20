@@ -1,0 +1,26 @@
+name: Store listing
+
+# Updates the App Store listing (text, Spanish (Mexico) listing, in-app event) through the
+# App Store Connect API. "plan" only reads. Nothing is ever submitted for review.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: plan (read only) or apply
+        default: plan
+        type: choice
+        options: [plan, apply]
+
+jobs:
+  listing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Update listing
+        env:
+          MODE: ${{ inputs.mode }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: node scripts/asc-metadata.mjs

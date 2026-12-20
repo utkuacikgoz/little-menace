@@ -1,0 +1,169 @@
+// Updates the App Store listing through the App Store Connect API.
+// MODE=plan only reads and prints what it would change. MODE=apply writes.
+// It never submits anything for review: that stays a button press in App Store Connect.
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+
+const { ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, BUNDLE_ID = 'com.belevate.littlemenace', MODE = 'plan' } = process.env;
+const APPLY = MODE === 'apply';
+const HOST = 'https://api.appstoreconnect.apple.com';
+
+const EN = {
+  subtitle: 'Virtual Pet & Cozy Mini Games',
+  keywords: 'gremlin,cute,kawaii,monster,creature,dress up,care,feed,widget,offline,cat,kitty,animal,digital',
+  promotionalText: "Winter is here: it snows in your gremlin's room until 6 January, and your first visit brings a free Bobble Hat.",
+  description: fs.readFileSync(new URL('../docs/store-description.txt', import.meta.url), 'utf8').trim(),
+};
+const MX = { ...EN, keywords: 'chibi,fluffy,friend,buddy,critter,cuddle,adopt,squishy,blob,tiny,funny,silly,toy,retro,90s,y2k' };
+const URLS = { supportUrl: 'https://littlemenace.fun/support', marketingUrl: 'https://littlemenace.fun' };
+
+const EVENT = {
+  referenceName: 'Winter 2026',
+  name: 'Snow Day at Little Menace',
+  shortDescription: 'Snow falls. A free hat awaits.',
+  longDescription: 'Visit by 6 January for snow, cold opinions and a free Bobble Hat to keep.',
+  end: '2027-01-06T23:59:00Z',
+  card: 'docs/app-store-assets/winter-event/card-1920x1080.jpg',
+  details: 'docs/app-store-assets/winter-event/details-1080x1920.jpg',
+};
+
+const b64 = (x) => Buffer.from(x).toString('base64url');
+function token() {
+  const now = Math.floor(Date.now() / 1000);
+  const head = b64(JSON.stringify({ alg: 'ES256', kid: ASC_KEY_ID, typ: 'JWT' }));
+  const body = b64(JSON.stringify({ iss: ASC_ISSUER_ID, iat: now, exp: now + 1100, aud: 'appstoreconnect-v1' }));
+  const sig = crypto.sign('sha256', Buffer.from(`${head}.${body}`), { key: ASC_KEY_P8, dsaEncoding: 'ieee-p1363' });
+  return `${head}.${body}.${b64(sig)}`;
+}
+
+async function api(method, path, data) {
+  const r = await fetch(HOST + path, {
+    method,
+    headers: { Authorization: `Bearer ${token()}`, 'Content-Type': 'application/json' },
+    body: data ? JSON.stringify({ data }) : undefined,
+  });
+  const t = await r.text();
+  if (!r.ok) throw new Error(`${method} ${path} → ${r.status}\n${t.slice(0, 1500)}`);
+  return t ? JSON.parse(t) : {};
+}
+// Writes go through here so plan mode only prints them.
+async function write(what, method, path, data) {
+  if (!APPLY) { console.log(`  would ${what}`); return null; }
+  const r = await api(method, path, data);
+  console.log(`  done: ${what}`);
+  return r;
+}
+
+let failures = 0;
+async function step(name, fn) {
+  console.log(`\n== ${name}`);
+  try { await fn(); } catch (e) { failures++; console.log(`  FAILED: ${e.message}`); }
+}
+
+// Sets fields on the localization for `locale`, creating it when missing.
+async function upsertLoc(listPath, type, parentRel, parentType, parentId, locale, attrs) {
+  const locs = (await api('GET', listPath)).data;
+  const loc = locs.find((l) => l.attributes.locale === locale);
+  if (loc) {
+    const changed = Object.keys(attrs).filter((k) => loc.attributes[k] !== attrs[k]);
+    if (!changed.length) return console.log(`  ${locale}: already up to date`);
+    return write(`update ${locale} ${changed.join(', ')}`, 'PATCH', `/v1/${type}/${loc.id}`,
+      { type, id: loc.id, attributes: Object.fromEntries(changed.map((k) => [k, attrs[k]])) });
+  }
+  return write(`create ${locale} (${Object.keys(attrs).join(', ')})`, 'POST', `/v1/${type}`,
+    { type, attributes: { locale, ...attrs }, relationships: { [parentRel]: { data: { type: parentType, id: parentId } } } });
+}
+
+async function upload(locId, assetType, file) {
+  const bytes = fs.readFileSync(file);
+  const made = await write(`upload ${assetType} ${file}`, 'POST', '/v1/appEventScreenshots', {
+    type: 'appEventScreenshots',
+    attributes: { fileName: file.split('/').pop(), fileSize: bytes.length, appEventAssetType: assetType },
+    relationships: { appEventLocalization: { data: { type: 'appEventLocalizations', id: locId } } },
+  });
+  if (!made) return;
+  for (const op of made.data.attributes.uploadOperations) {
+    const headers = Object.fromEntries(op.requestHeaders.map((h) => [h.name, h.value]));
+    const r = await fetch(op.url, { method: op.method, headers, body: bytes.subarray(op.offset, op.offset + op.length) });
+    if (!r.ok) throw new Error(`upload part → ${r.status}`);
+  }
+  await api('PATCH', `/v1/appEventScreenshots/${made.data.id}`, {
+    type: 'appEventScreenshots', id: made.data.id,
+    attributes: { uploaded: true, sourceFileChecksum: crypto.createHash('md5').update(bytes).digest('hex') },
+  });
+}
+
+const EDITABLE = ['PREPARE_FOR_SUBMISSION', 'DEVELOPER_REJECTED', 'REJECTED', 'METADATA_REJECTED', 'INVALID_BINARY'];
+console.log(`Mode: ${APPLY ? 'APPLY (writes)' : 'plan (read only)'}`);
+
+const app = (await api('GET', `/v1/apps?filter[bundleId]=${BUNDLE_ID}`)).data[0];
+if (!app) throw new Error(`No app with bundle id ${BUNDLE_ID}`);
+const versions = (await api('GET', `/v1/apps/${app.id}/appStoreVersions?filter[platform]=IOS&limit=10`)).data;
+console.log('Versions:');
+for (const v of versions) console.log(`  ${v.attributes.versionString}: ${v.attributes.appStoreState}`);
+const editable = versions.find((v) => EDITABLE.includes(v.attributes.appStoreState));
+const recent = versions.slice(0, 3).filter((v) => v.attributes.appStoreState !== 'REPLACED_WITH_NEW_VERSION');
+
+await step('Promotional text (can change on any version)', async () => {
+  for (const v of recent) {
+    if (v === editable) continue; // done with the rest below
+    console.log(` ${v.attributes.versionString}`);
+    try {
+      await upsertLoc(`/v1/appStoreVersions/${v.id}/appStoreVersionLocalizations`, 'appStoreVersionLocalizations',
+        'appStoreVersion', 'appStoreVersions', v.id, 'en-US', { promotionalText: EN.promotionalText });
+    } catch (e) { console.log(`  skipped: ${e.message.split('\n')[0]}`); }
+  }
+});
+
+if (editable) {
+  await step(`Version ${editable.attributes.versionString}: description, keywords, promo (en-US, es-MX)`, async () => {
+    const list = `/v1/appStoreVersions/${editable.id}/appStoreVersionLocalizations`;
+    const { subtitle: _a, ...en } = EN; const { subtitle: _b, ...mx } = MX;
+    await upsertLoc(list, 'appStoreVersionLocalizations', 'appStoreVersion', 'appStoreVersions', editable.id, 'en-US', en);
+    await upsertLoc(list, 'appStoreVersionLocalizations', 'appStoreVersion', 'appStoreVersions', editable.id, 'es-MX', { ...mx, ...URLS });
+  });
+  await step('App info: subtitle (en-US), Spanish (Mexico) listing', async () => {
+    const infos = (await api('GET', `/v1/apps/${app.id}/appInfos`)).data;
+    const info = infos.find((i) => EDITABLE.includes(i.attributes.appStoreState ?? i.attributes.state)) ?? infos[0];
+    const list = `/v1/appInfos/${info.id}/appInfoLocalizations`;
+    const enLoc = (await api('GET', list)).data.find((l) => l.attributes.locale === 'en-US');
+    await upsertLoc(list, 'appInfoLocalizations', 'appInfo', 'appInfos', info.id, 'en-US', { subtitle: EN.subtitle });
+    await upsertLoc(list, 'appInfoLocalizations', 'appInfo', 'appInfos', info.id, 'es-MX', {
+      name: enLoc.attributes.name, subtitle: MX.subtitle, privacyPolicyUrl: enLoc.attributes.privacyPolicyUrl,
+    });
+  });
+} else {
+  console.log('\nNo version is open for editing, so the subtitle, keywords, description and Spanish (Mexico) listing wait for the next version.');
+}
+
+await step('In-app event: Snow Day', async () => {
+  const existing = (await api('GET', `/v1/apps/${app.id}/appEvents?limit=50`)).data
+    .find((e) => e.attributes.referenceName === EVENT.referenceName);
+  let id = existing?.id;
+  if (existing) console.log(`  exists (${existing.attributes.eventState})`);
+  else {
+    const territories = (await api('GET', '/v1/territories?limit=200')).data.map((t) => t.id);
+    const start = new Date(Date.now() + 2 * 3600e3); start.setUTCMinutes(0, 0, 0);
+    const made = await write(`create event for ${territories.length} territories, ${start.toISOString()} → ${EVENT.end}`, 'POST', '/v1/appEvents', {
+      type: 'appEvents',
+      attributes: {
+        referenceName: EVENT.referenceName, badge: 'SPECIAL_EVENT', primaryLocale: 'en-US', priority: 'HIGH',
+        purpose: 'APPROPRIATE_FOR_ALL_USERS', purchaseRequirement: 'NO_COST_ASSOCIATED',
+        territorySchedules: [{ territories, publishStart: start.toISOString(), eventStart: start.toISOString(), eventEnd: EVENT.end }],
+      },
+      relationships: { app: { data: { type: 'apps', id: app.id } } },
+    });
+    id = made?.data.id;
+  }
+  if (!id) return console.log('  would add the en-US name, descriptions, card and details images');
+  const loc = await upsertLoc(`/v1/appEvents/${id}/localizations`, 'appEventLocalizations', 'appEvent', 'appEvents', id, 'en-US',
+    { name: EVENT.name, shortDescription: EVENT.shortDescription, longDescription: EVENT.longDescription });
+  const locId = loc?.data?.id ?? (await api('GET', `/v1/appEvents/${id}/localizations`)).data.find((l) => l.attributes.locale === 'en-US')?.id;
+  if (!locId) return console.log('  would upload the card and details images');
+  const shots = (await api('GET', `/v1/appEventLocalizations/${locId}/appEventScreenshots`)).data.map((s) => s.attributes.appEventAssetType);
+  if (!shots.includes('EVENT_CARD')) await upload(locId, 'EVENT_CARD', EVENT.card);
+  if (!shots.includes('EVENT_DETAILS_PAGE')) await upload(locId, 'EVENT_DETAILS_PAGE', EVENT.details);
+});
+
+console.log(failures ? `\n${failures} step(s) failed.` : '\nAll steps finished. Nothing was submitted for review.');
+process.exit(failures ? 1 : 0);
