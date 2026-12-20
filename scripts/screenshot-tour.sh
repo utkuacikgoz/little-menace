@@ -56,8 +56,12 @@ elif [ "$PART" = new ]; then
     local S=$1 N=$2; shift 2
     for V in A B C D; do shot "$PM" "v-$N-$V" -LMVariant "$S$V" "$@"; done
   }
-  # Final check of the owner's picks: S35A snowfall and S36A bobble hat for the winter event.
-  shot "$PM" f-S35-winter -LMScreen winter -LMSeason winter -LMHat bobble
+  # Translation check: the busiest screens in German (longest text) and Japanese (widest glyphs).
+  for L in de ja; do
+    for S in home dialogue namePrompt playPicker wardrobe stamps points settings mischiefSheet share; do
+      shot "$PM" "l10n-$L-$S" -LMScreen "$S" -AppleLanguages "($L)" -AppleLocale "$L"
+    done
+  done
 elif [ "$PART" = a ]; then
   shot "$PM" 01-home -LMScreen home
   shot "$PM" 02-name-prompt -LMScreen namePrompt
