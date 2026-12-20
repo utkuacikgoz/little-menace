@@ -16,6 +16,11 @@ const EN = {
   description: fs.readFileSync(new URL('../docs/store-description.txt', import.meta.url), 'utf8').trim(),
 };
 const MX = { ...EN, keywords: 'chibi,fluffy,friend,buddy,critter,cuddle,adopt,squishy,blob,tiny,funny,silly,toy,retro,90s,y2k' };
+// Translated listings; en-GB/en-AU/en-CA reuse English, fr-CA reuses French.
+const LOCALES = JSON.parse(fs.readFileSync(new URL('../docs/store-locales.json', import.meta.url), 'utf8'));
+const ENEVENT = { name: 'Snow Day at Little Menace', shortDescription: 'Snow falls. A free hat awaits.', longDescription: 'Visit by 6 January for snow, cold opinions and a free Bobble Hat to keep.' };
+for (const l of ['en-GB', 'en-AU', 'en-CA']) LOCALES[l] = { ...EN, event: ENEVENT };
+LOCALES['fr-CA'] = LOCALES['fr-FR'];
 const URLS = { supportUrl: 'https://littlemenace.fun/support', marketingUrl: 'https://littlemenace.fun' };
 
 const EVENT = {
@@ -131,6 +136,10 @@ if (editable) {
     const { subtitle: _a, ...en } = EN; const { subtitle: _b, ...mx } = MX;
     await upsertLoc(list, 'appStoreVersionLocalizations', 'appStoreVersion', 'appStoreVersions', editable.id, 'en-US', en);
     await upsertLoc(list, 'appStoreVersionLocalizations', 'appStoreVersion', 'appStoreVersions', editable.id, 'es-MX', { ...mx, ...URLS });
+    for (const [locale, t] of Object.entries(LOCALES)) {
+      const { subtitle: _s, event: _e, ...fields } = t;
+      await upsertLoc(list, 'appStoreVersionLocalizations', 'appStoreVersion', 'appStoreVersions', editable.id, locale, { ...fields, ...URLS });
+    }
   });
   await step('App info: subtitle (en-US), Spanish (Mexico) listing', async () => {
     const infos = (await api('GET', `/v1/apps/${app.id}/appInfos`)).data;
@@ -141,6 +150,11 @@ if (editable) {
     await upsertLoc(list, 'appInfoLocalizations', 'appInfo', 'appInfos', info.id, 'es-MX', {
       name: enLoc.attributes.name, subtitle: MX.subtitle, privacyPolicyUrl: enLoc.attributes.privacyPolicyUrl,
     });
+    for (const [locale, t] of Object.entries(LOCALES)) {
+      await upsertLoc(list, 'appInfoLocalizations', 'appInfo', 'appInfos', info.id, locale, {
+        name: enLoc.attributes.name, subtitle: t.subtitle, privacyPolicyUrl: enLoc.attributes.privacyPolicyUrl,
+      });
+    }
   });
 } else {
   console.log('\nNo version is open for editing, so the subtitle, keywords, description and Spanish (Mexico) listing wait for the next version.');
@@ -165,19 +179,21 @@ await step('In-app event: Snow Day', async () => {
     });
     id = made?.data.id;
   }
-  if (!id) return console.log('  would add the en-US name, descriptions, card and details images');
-  const loc = await upsertLoc(`/v1/appEvents/${id}/localizations`, 'appEventLocalizations', 'appEvent', 'appEvents', id, 'en-US',
-    { name: EVENT.name, shortDescription: EVENT.shortDescription, longDescription: EVENT.longDescription });
-  const locId = loc?.data?.id ?? (await api('GET', `/v1/appEvents/${id}/localizations`)).data.find((l) => l.attributes.locale === 'en-US')?.id;
-  if (!locId) return console.log('  would upload the card and details images');
-  const shots = [];
-  for (const s of (await api('GET', `/v1/appEventLocalizations/${locId}/appEventScreenshots`)).data) {
-    const state = s.attributes.assetDeliveryState?.state;
-    if (state === 'COMPLETE' || state === 'UPLOAD_COMPLETE') shots.push(s.attributes.appEventAssetType);
-    else await write(`remove unfinished ${s.attributes.appEventAssetType} upload (${state})`, 'DELETE', `/v1/appEventScreenshots/${s.id}`);
+  if (!id) return console.log('  would add the localized names, descriptions and images');
+  const all = { 'en-US': ENEVENT, ...Object.fromEntries(Object.entries(LOCALES).map(([l, t]) => [l, t.event])) };
+  for (const [locale, ev] of Object.entries(all)) {
+    const loc = await upsertLoc(`/v1/appEvents/${id}/localizations`, 'appEventLocalizations', 'appEvent', 'appEvents', id, locale, ev);
+    const locId = loc?.data?.id ?? (await api('GET', `/v1/appEvents/${id}/localizations`)).data.find((l) => l.attributes.locale === locale)?.id;
+    if (!locId) { console.log(`  would upload ${locale} images`); continue; }
+    const shots = [];
+    for (const s of (await api('GET', `/v1/appEventLocalizations/${locId}/appEventScreenshots`)).data) {
+      const state = s.attributes.assetDeliveryState?.state;
+      if (state === 'COMPLETE' || state === 'UPLOAD_COMPLETE') shots.push(s.attributes.appEventAssetType);
+      else await write(`remove unfinished ${locale} ${s.attributes.appEventAssetType} upload (${state})`, 'DELETE', `/v1/appEventScreenshots/${s.id}`);
+    }
+    if (!shots.includes('EVENT_CARD')) await upload(locId, 'EVENT_CARD', EVENT.card);
+    if (!shots.includes('EVENT_DETAILS_PAGE')) await upload(locId, 'EVENT_DETAILS_PAGE', EVENT.details);
   }
-  if (!shots.includes('EVENT_CARD')) await upload(locId, 'EVENT_CARD', EVENT.card);
-  if (!shots.includes('EVENT_DETAILS_PAGE')) await upload(locId, 'EVENT_DETAILS_PAGE', EVENT.details);
 });
 
 console.log(failures ? `\n${failures} step(s) failed.` : '\nAll steps finished. Nothing was submitted for review.');
