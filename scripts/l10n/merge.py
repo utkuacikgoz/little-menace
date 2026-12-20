@@ -156,6 +156,13 @@ def main():
             print("  " + e, file=sys.stderr)
         sys.exit(1)
 
+    if "--dry-run" in sys.argv:
+        for lang in langs:
+            print(f"{lang}: OK, {len(where) - len(missing.get(lang, []))}/{len(where)} translated (dry run, nothing written)")
+            for k in missing.get(lang, [])[:20]:
+                print(f"   missing: {k!r}")
+        sys.exit(1 if strict and any(missing.get(l) for l in langs) else 0)
+
     for lang, key, value in staged:
         path, ckey = where[key]
         entry = catalogs[path]["strings"][ckey]
