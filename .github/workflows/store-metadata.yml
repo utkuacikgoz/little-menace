@@ -10,6 +10,9 @@ on:
         default: plan
         type: choice
         options: [plan, apply]
+      new_version:
+        description: Version to create when none is open for editing (e.g. 1.0.5); empty creates none
+        default: ''
 
 jobs:
   listing:
@@ -20,6 +23,7 @@ jobs:
       - name: Update listing
         env:
           MODE: ${{ inputs.mode }}
+          NEW_VERSION: ${{ inputs.new_version }}
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
           ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}

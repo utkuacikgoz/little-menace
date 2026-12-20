@@ -4,7 +4,7 @@
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 
-const { ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, BUNDLE_ID = 'com.belevate.littlemenace', MODE = 'plan' } = process.env;
+const { ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, BUNDLE_ID = 'com.belevate.littlemenace', MODE = 'plan', NEW_VERSION = '' } = process.env;
 const APPLY = MODE === 'apply';
 const HOST = 'https://api.appstoreconnect.apple.com';
 
@@ -12,6 +12,7 @@ const EN = {
   subtitle: 'Virtual Pet & Cozy Mini Games',
   keywords: 'gremlin,cute,kawaii,monster,creature,dress up,care,feed,widget,offline,cat,kitty,animal,digital',
   promotionalText: "Winter is here: it snows in your gremlin's room until 6 January, and your first visit brings a free Bobble Hat.",
+  whatsNew: 'A fresh look on the App Store and small improvements. Winter is still on until 6 January.',
   description: fs.readFileSync(new URL('../docs/store-description.txt', import.meta.url), 'utf8').trim(),
 };
 const MX = { ...EN, keywords: 'chibi,fluffy,friend,buddy,critter,cuddle,adopt,squishy,blob,tiny,funny,silly,toy,retro,90s,y2k' };
@@ -101,12 +102,21 @@ if (!app) throw new Error(`No app with bundle id ${BUNDLE_ID}`);
 const versions = (await api('GET', `/v1/apps/${app.id}/appStoreVersions?filter[platform]=IOS&limit=10`)).data;
 console.log('Versions:');
 for (const v of versions) console.log(`  ${v.attributes.versionString}: ${v.attributes.appStoreState}`);
-const editable = versions.find((v) => EDITABLE.includes(v.attributes.appStoreState));
-const recent = versions.slice(0, 3).filter((v) => v.attributes.appStoreState !== 'REPLACED_WITH_NEW_VERSION');
+let editable = versions.find((v) => EDITABLE.includes(v.attributes.appStoreState));
+const live = versions.find((v) => v.attributes.appStoreState === 'READY_FOR_SALE');
+const recent = [live].filter(Boolean);
+if (!editable && NEW_VERSION) {
+  await step(`Create version ${NEW_VERSION}`, async () => {
+    const made = await write(`create version ${NEW_VERSION}`, 'POST', '/v1/appStoreVersions', {
+      type: 'appStoreVersions', attributes: { platform: 'IOS', versionString: NEW_VERSION, releaseType: 'AFTER_APPROVAL' },
+      relationships: { app: { data: { type: 'apps', id: app.id } } },
+    });
+    editable = made?.data;
+  });
+}
 
 await step('Promotional text (can change on any version)', async () => {
   for (const v of recent) {
-    if (v === editable) continue; // done with the rest below
     console.log(` ${v.attributes.versionString}`);
     try {
       await upsertLoc(`/v1/appStoreVersions/${v.id}/appStoreVersionLocalizations`, 'appStoreVersionLocalizations',
