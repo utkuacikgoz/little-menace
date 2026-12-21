@@ -29,6 +29,7 @@ const EVENT = {
   shortDescription: 'Snow falls. A free hat awaits.',
   longDescription: 'Visit by 6 January for snow, cold opinions and a free Bobble Hat to keep.',
   end: '2027-01-06T23:59:00Z',
+  deepLink: 'https://littlemenace.fun/',
   card: 'docs/app-store-assets/winter-event/card-1920x1080.jpg',
   details: 'docs/app-store-assets/winter-event/details-1080x1920.jpg',
 };
@@ -165,13 +166,27 @@ await step('In-app event: Snow Day', async () => {
     .find((e) => e.attributes.referenceName === EVENT.referenceName);
   let id = existing?.id;
   if (existing) console.log(`  exists (${existing.attributes.eventState})`);
+  if (existing?.attributes.eventState === 'DRAFT') {
+    // Review needs a deep link and a start in the future; a draft keeps whatever it was created with.
+    const sched = existing.attributes.territorySchedules ?? [];
+    const stale = sched.some((t) => new Date(t.eventStart) < new Date(Date.now() + 30 * 60e3));
+    if (stale || existing.attributes.deepLink !== EVENT.deepLink) {
+      const start = new Date(Date.now() + 2 * 3600e3); start.setUTCMinutes(0, 0, 0);
+      await write(`set deep link and move start to ${start.toISOString()}`, 'PATCH', `/v1/appEvents/${existing.id}`, {
+        type: 'appEvents', id: existing.id, attributes: {
+          deepLink: EVENT.deepLink,
+          territorySchedules: sched.map((t) => ({ territories: t.territories, publishStart: start.toISOString(), eventStart: start.toISOString(), eventEnd: EVENT.end })),
+        },
+      });
+    }
+  }
   else {
     const territories = (await api('GET', '/v1/territories?limit=200')).data.map((t) => t.id);
     const start = new Date(Date.now() + 2 * 3600e3); start.setUTCMinutes(0, 0, 0);
     const made = await write(`create event for ${territories.length} territories, ${start.toISOString()} → ${EVENT.end}`, 'POST', '/v1/appEvents', {
       type: 'appEvents',
       attributes: {
-        referenceName: EVENT.referenceName, badge: 'SPECIAL_EVENT', primaryLocale: 'en-US', priority: 'HIGH',
+        referenceName: EVENT.referenceName, deepLink: EVENT.deepLink, badge: 'SPECIAL_EVENT', primaryLocale: 'en-US', priority: 'HIGH',
         purpose: 'APPROPRIATE_FOR_ALL_USERS', purchaseRequirement: 'NO_COST_ASSOCIATED',
         territorySchedules: [{ territories, publishStart: start.toISOString(), eventStart: start.toISOString(), eventEnd: EVENT.end }],
       },
@@ -233,9 +248,10 @@ if (SUBMIT_EVENT) {
   await step('Submit the Snow Day event on its own', async () => {
     const ev = (await api('GET', `/v1/apps/${app.id}/appEvents?limit=50`)).data.find((e) => e.attributes.referenceName === EVENT.referenceName);
     if (!ev || ev.attributes.eventState !== 'DRAFT') return console.log(`  event state: ${ev?.attributes.eventState}, nothing to do`);
-    const sub = (await write('open a review submission', 'POST', '/v1/reviewSubmissions', {
-      type: 'reviewSubmissions', attributes: { platform: 'IOS' }, relationships: { app: { data: { type: 'apps', id: app.id } } },
-    }))?.data;
+    const sub = (await api('GET', `/v1/reviewSubmissions?filter[app]=${app.id}&filter[platform]=IOS&filter[state]=READY_FOR_REVIEW`)).data[0]
+      ?? (await write('open a review submission', 'POST', '/v1/reviewSubmissions', {
+        type: 'reviewSubmissions', attributes: { platform: 'IOS' }, relationships: { app: { data: { type: 'apps', id: app.id } } },
+      }))?.data;
     if (!sub) return;
     await write('add the Snow Day event', 'POST', '/v1/reviewSubmissionItems', { type: 'reviewSubmissionItems', relationships: {
       reviewSubmission: { data: { type: 'reviewSubmissions', id: sub.id } }, appEvent: { data: { type: 'appEvents', id: ev.id } } } });
