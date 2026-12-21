@@ -2348,7 +2348,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "レベル%lldまであと%lldポイント。レベルでおきがえが増えるよ。下がることはなし。"
+            "value" : "レベル%2$lldまであと%1$lldポイント。レベルでおきがえが増えるよ。下がることはなし。"
           }
         },
         "ko" : {
@@ -2834,7 +2834,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "レベル%lldまであと%lldポイント"
+            "value" : "レベル%2$lldまであと%1$lldポイント"
           }
         },
         "ko" : {
@@ -2888,7 +2888,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lldポイント。レベル%lld。レベル%lldまであと%lldポイント。"
+            "value" : "%1$lldポイント。レベル%2$lld。レベル%4$lldまであと%3$lldポイント。"
           }
         },
         "ko" : {
@@ -3776,7 +3776,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "本週集滿 %lld 個印章可獲得 +%lld 積分。"
+            "value" : "本週集滿 %2$lld 個印章可獲得 +%1$lld 積分。"
           }
         }
       }
@@ -51678,7 +51678,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "−%lld 每次摸摸，%lld 秒內超過 %lld 次後"
+            "value" : "−%1$lld 每次摸摸，%3$lld 秒內超過 %2$lld 次後"
           }
         }
       }

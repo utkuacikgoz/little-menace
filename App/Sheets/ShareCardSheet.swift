@@ -96,7 +96,8 @@ struct ShareCardSheet: View {
                               time: ctx.date.timeIntervalSinceReferenceDate.truncatingRemainder(dividingBy: 4))
                     .clipShape(RoundedRectangle(cornerRadius: 24, style: .continuous))
                     .shadow(color: .black.opacity(0.15), radius: 10, y: 4)
-                    .overlay(alignment: .topTrailing) {
+                    // Bottom corner, clear of the speech bubble, which can be wide in other languages.
+                    .overlay(alignment: .bottomTrailing) {
                         Label("Video", systemImage: "play.fill")
                             .font(.system(.caption, design: .rounded).weight(.heavy))
                             .padding(.horizontal, 10).padding(.vertical, 5)
