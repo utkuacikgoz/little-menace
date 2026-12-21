@@ -38,7 +38,7 @@ struct RoundResult: View {
                         .background(Ink.body.opacity(0.85), in: Capsule())
                     if let line {
                         SpeechBubble(text: line)
-                            .accessibilityLabel("\(model.state.titleName): \(line)")
+                            .accessibilityLabel(LF("%@: %@", model.state.titleName, line))
                     }
                     // Smaller on short screens (iPhone SE), so the buttons and the brag link always fit.
                     GremlinView(pose: .pose(for: result.won ? .win : .lose), hat: wardrobe.hat, neck: wardrobe.neck, fur: wardrobe.fur,
@@ -72,25 +72,32 @@ struct RoundResult: View {
 
     private var wardrobe: Wardrobe { model.state.wardrobe }
 
-    private var headline: String { result.won ? "You won!" : "So close." }
+    private var headline: String { result.won ? L("You won!") : L("So close.") }
 
     private var detail: String {
         switch result.kind {
-        case .snackToss: return "\(result.score) of \(SnackTossView.snacks) caught"
-        case .sockTug: return result.won ? "The sock is yours" : "It kept the sock"
-        case .cushionHunt: return result.won ? (result.score == 1 ? "Found it first try" : "Found it") : "It hid too well"
-        case .copycat: return "\(result.score) moves copied"
+        case .snackToss: return LF("%lld of %lld caught", result.score, SnackTossView.snacks)
+        case .sockTug: return result.won ? L("The sock is yours") : L("It kept the sock")
+        case .cushionHunt: return result.won ? (result.score == 1 ? L("Found it first try") : L("Found it")) : L("It hid too well")
+        case .copycat: return LF("%lld moves copied", result.score)
         }
     }
 
     private var bragText: String {
         let name = model.state.titleName
         switch result.kind {
-        case .snackToss: return "\(result.score) of 8 snacks into \(name)’s mouth. It’s furious."
-        case .sockTug: return result.won ? "I won the sock off \(name). It will not forget this." : "\(name) kept the sock. Again."
-        case .cushionHunt: return result.won ? "Found \(name) under a cushion. It was not pleased." : "\(name) out-hid me."
-        case .copycat: return "Copied \(name)’s dance \(result.score) moves deep."
+        case .snackToss: return LF("%lld of 8 snacks into %@’s mouth. It’s furious.", result.score, name)
+        case .sockTug: return result.won ? LF("I won the sock off %@. It will not forget this.", name) : LF("%@ kept the sock. Again.", name)
+        case .cushionHunt: return result.won ? LF("Found %@ under a cushion. It was not pleased.", name) : LF("%@ out-hid me.", name)
+        case .copycat: return LF("Copied %@’s dance %lld moves deep.", name, result.score)
         }
+    }
+
+    /// "Won. 6 of 8 caught. Plus 18 points".
+    private var pointsSpoken: String {
+        let outcome = result.won ? L("Won") : L("Lost")
+        return points >= 0 ? LF("%@. %@. Plus %lld points", outcome, detail, abs(points))
+            : LF("%@. %@. Minus %lld points", outcome, detail, abs(points))
     }
 
     private var pointsPill: some View {
@@ -103,7 +110,7 @@ struct RoundResult: View {
         .padding(.horizontal, 18).padding(.vertical, 8)
         .background(Ink.body, in: Capsule())
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("\(result.won ? "Won" : "Lost"). \(detail). \(points >= 0 ? "Plus" : "Minus") \(abs(points)) points")
+        .accessibilityLabel(pointsSpoken)
         .accessibilityFocused(focus)
     }
 
@@ -111,9 +118,9 @@ struct RoundResult: View {
         let s = model.state
         return VStack(alignment: .leading, spacing: 6) {
             HStack {
-                Text("Level \(s.level)").font(.system(.subheadline, design: .rounded).weight(.heavy))
+                Text(LF("Level %lld", s.level)).font(.system(.subheadline, design: .rounded).weight(.heavy))
                 Spacer()
-                Text("\(s.pointsToNextLevel) to level \(s.level + 1)").font(.system(.footnote, design: .rounded).weight(.bold)).opacity(0.6)
+                Text(LF("%lld to level %lld", s.pointsToNextLevel, s.level + 1)).font(.system(.footnote, design: .rounded).weight(.bold)).opacity(0.6)
             }
             GeometryReader { g in
                 ZStack(alignment: .leading) {
@@ -125,7 +132,7 @@ struct RoundResult: View {
         }
         .frame(maxWidth: 300)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Level \(s.level). \(s.pointsToNextLevel) points to level \(s.level + 1).")
+        .accessibilityLabel(LF("Level %lld. %lld points to level %lld.", s.level, s.pointsToNextLevel, s.level + 1))
     }
 
     @ViewBuilder private var rewardChips: some View {

@@ -81,6 +81,7 @@ final class GameModel {
 
 
     init() {
+        L10n.install()
         #if DEBUG
         // UI tests: `-LMReset YES` starts from a fresh the gremlin.
         if UserDefaults.standard.bool(forKey: "LMReset") { store.wipe() }
@@ -257,7 +258,7 @@ final class GameModel {
             guard !Task.isCancelled else { return }
             self?.bubble = nil
         }
-        Announcer.say("\(state.titleName): \(line)")
+        Announcer.say(LF("%@: %@", state.titleName, line))
     }
 
     func cancelSpecial() {
@@ -334,7 +335,7 @@ final class GameModel {
         }
         let favourite = zone == PetSpots.favourite(dayKey: game.days.dayKey(Date()))
         if let act = IdleAct.petSpot(zone.rawValue) {
-            performIdle(favourite ? IdleAct(id: act.id, line: "that's the spot. today, anyway.", peak: act.peak, beats: act.beats) : act,
+            performIdle(favourite ? IdleAct(id: act.id, line: L("that's the spot. today, anyway."), peak: act.peak, beats: act.beats) : act,
                         holdPeak: hold)
         }
         haptics.play(favourite ? .success : .squish)
@@ -410,7 +411,7 @@ final class GameModel {
         guard out.reaction != .idle else { return }
         cancelSpecial()
         react(.touch, for: 1.2)
-        showLine("much better.")
+        showLine(L("much better."))
         sounds.play(.pop)
         haptics.play(.success)
         handle(out.events)
@@ -545,28 +546,28 @@ final class GameModel {
             case .points(let amount, let reason):
                 showDelta(amount)
                 if amount < 0 {
-                    Announcer.say("Minus \(-amount) points. \(reason.label).")
+                    Announcer.say(LF("Minus %lld points. %@.", -amount, reason.label))
                 }
             case .levelUp(let level):
-                enqueue(Toast(symbol: "arrow.up.circle.fill", text: "\(level)", spoken: "Level \(level)", sound: .levelup))
+                enqueue(Toast(symbol: "arrow.up.circle.fill", text: "\(level)", spoken: LF("Level %lld", level), sound: .levelup))
                 react(.levelUp, for: 2)
             case .unlocked(let id):
                 let name = Catalog.item(id)?.name ?? id
-                enqueue(Toast(symbol: "gift.fill", text: name, spoken: "Unlocked \(name)"))
+                enqueue(Toast(symbol: "gift.fill", text: name, spoken: LF("Unlocked %@", name)))
             case .discovery(let d):
-                enqueue(Toast(symbol: d.symbol, text: nil, spoken: "Discovery: \(d.spoken)"))
+                enqueue(Toast(symbol: d.symbol, text: nil, spoken: LF("Discovery: %@", d.spoken)))
             case .challengeComplete(let kind):
-                enqueue(Toast(symbol: "checkmark.seal.fill", text: nil, spoken: "Daily challenge done: \(kind.spoken)"))
+                enqueue(Toast(symbol: "checkmark.seal.fill", text: nil, spoken: LF("Daily challenge done: %@", kind.spoken)))
             case .stamp(let gold):
-                enqueue(Toast(symbol: gold ? "seal.fill" : "seal", text: "\(state.stamps.days.count)", spoken: "Stamp \(state.stamps.days.count) this week"))
+                enqueue(Toast(symbol: gold ? "seal.fill" : "seal", text: "\(state.stamps.days.count)", spoken: LF("Stamp %lld this week", state.stamps.days.count)))
             case .stampBonus:
-                enqueue(Toast(symbol: "sparkles", text: nil, spoken: "Weekly bonus"))
+                enqueue(Toast(symbol: "sparkles", text: nil, spoken: L("Weekly bonus")))
             case .weeklyGift(let id):
                 let name = Catalog.item(id)?.name ?? id
-                enqueue(Toast(symbol: "gift.fill", text: name, spoken: "Weekly gift: \(name)"))
+                enqueue(Toast(symbol: "gift.fill", text: name, spoken: LF("Weekly gift: %@", name)))
             case .seasonGift(let id):
                 let name = Catalog.item(id)?.name ?? id
-                enqueue(Toast(symbol: "snowflake", text: name, spoken: "Winter gift: \(name)"))
+                enqueue(Toast(symbol: "snowflake", text: name, spoken: LF("Winter gift: %@", name)))
             case .autoWoke:
                 break
             }
@@ -580,9 +581,9 @@ final class GameModel {
         guard mood != announcedMood else { return }
         defer { announcedMood = mood }
         switch mood {
-        case .furious: Announcer.say("\(state.titleName) is furious. Pet it to calm it down.")
-        case .angry where announcedMood < .angry: Announcer.say("\(state.titleName) is angry.")
-        case .calm where announcedMood >= .angry: Announcer.say("\(state.titleName) has calmed down.")
+        case .furious: Announcer.say(LF("%@ is furious. Pet it to calm it down.", state.titleName))
+        case .angry where announcedMood < .angry: Announcer.say(LF("%@ is angry.", state.titleName))
+        case .calm where announcedMood >= .angry: Announcer.say(LF("%@ has calmed down.", state.titleName))
         default: break
         }
     }
@@ -758,7 +759,7 @@ final class GameModel {
         case "touch": react(.touch, for: 30)
         case "annoyed":
             react(.annoyed, for: 30)
-            showLine("too many pokes.", duration: 30)
+            showLine(L("too many pokes."), duration: 30)
         case "feed":
             _ = feed()
             react(.feed, for: 30)
@@ -766,10 +767,10 @@ final class GameModel {
             game.state.needs.fullness = 95
             _ = feed()
             react(.refuseFood, for: 30)
-        case "dialogue": showLine("my alibi is adorable.", duration: 30)
+        case "dialogue": showLine(L("my alibi is adorable."), duration: 30)
         case "winter":
             // `-LMScreen winter -LMSeason winter`: the home screen during the winter event.
-            showLine("it's snowing. on purpose?", duration: 30)
+            showLine(L("it's snowing. on purpose?"), duration: 30)
         case "stamps":
             // A believable week: stamps so far, one gold, three discoveries, a challenge under way.
             let today = game.days.weekdayIndex(Date())
@@ -782,18 +783,18 @@ final class GameModel {
             game.state.challenge.progress = 1
         case "furious":
             game.state.temper = Tuning.temperMax
-            showLine("not. now.", duration: 30)
+            showLine(L("not. now."), duration: 30)
         case "puke":
             game.state.needs.fullness = 95
             for _ in 0..<Tuning.forceFeedsToPuke { _ = game.feed(now: Date()) }
             react(.puke, for: 30)
-            showLine("bleurgh.", duration: 30)
+            showLine(L("bleurgh."), duration: 30)
         case "spite":
             game.state.needs.energy = 40
             _ = game.sleep(now: Date())
             _ = game.wake(now: Date())
             react(game.sleep(now: Date()).reaction, for: 30)
-            showLine("I'm up. happy?", duration: 30)
+            showLine(L("I'm up. happy?"), duration: 30)
         case "diary":
             // A believable week for the diary and rap sheet.
             let names = ["sock", "cup", "pen", "cable", "remote", "cup", "keys"]

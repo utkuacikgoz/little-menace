@@ -16,25 +16,57 @@ public enum ItemSource: Equatable, Sendable {
 public struct Item: Identifiable, Equatable, Sendable {
     public let id: String
     public let slot: Slot
-    public let name: String
+    /// English name, also the translation key.
+    public let nameKey: String
     public let source: ItemSource
+
+    /// Shown to the player, translated.
+    public var name: String { Loc.t(nameKey) }
+
+    init(id: String, slot: Slot, name: String, source: ItemSource) {
+        self.id = id
+        self.slot = slot
+        self.nameKey = name
+        self.source = source
+    }
 }
 
 public struct Pack: Identifiable, Equatable, Sendable {
     public let id: String // StoreKit product ID
-    public let name: String
+    /// English name, also the translation key. "Midnight Snack" is a brand name: kept in English.
+    public let nameKey: String
     public let itemIDs: [String]
     /// Authored reactions that only play once the collection is owned.
     public let reactionIDs: [String]
     /// Ready-made outfits shown on the collection page.
     public var looks: [Look] = []
+
+    /// Shown to the player, translated.
+    public var name: String { Loc.t(nameKey) }
+
+    init(id: String, name: String, itemIDs: [String], reactionIDs: [String], looks: [Look] = []) {
+        self.id = id
+        self.nameKey = name
+        self.itemIDs = itemIDs
+        self.reactionIDs = reactionIDs
+        self.looks = looks
+    }
 }
 
 /// A named outfit: one item per slot it touches.
 public struct Look: Identifiable, Equatable, Sendable {
-    public var id: String { name }
-    public let name: String
+    public var id: String { nameKey }
+    /// English name, also the translation key.
+    public let nameKey: String
     public let itemIDs: [String]
+
+    /// Shown to the player, translated.
+    public var name: String { Loc.t(nameKey) }
+
+    init(name: String, itemIDs: [String]) {
+        self.nameKey = name
+        self.itemIDs = itemIDs
+    }
 }
 
 public enum Catalog {

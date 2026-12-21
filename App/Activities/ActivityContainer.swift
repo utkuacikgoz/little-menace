@@ -72,8 +72,8 @@ struct ActivityContainer: View {
                 earnedXP = r == "win" ? 26 : 8
                 result = ActivityResult(kind: kind, quality: r == "win" ? 0.8 : 0.25, score: r == "win" ? 6 : 3, won: r == "win")
                 if r == "win" {
-                    debugRewards = [Toast(symbol: "arrow.up.circle.fill", text: "\(model.state.level)", spoken: "Level \(model.state.level)"),
-                                    Toast(symbol: "seal.fill", text: "3", spoken: "Stamp 3 this week")]
+                    debugRewards = [Toast(symbol: "arrow.up.circle.fill", text: "\(model.state.level)", spoken: LF("Level %lld", model.state.level)),
+                                    Toast(symbol: "seal.fill", text: "3", spoken: LF("Stamp %lld this week", 3))]
                 }
             }
         }
@@ -82,10 +82,10 @@ struct ActivityContainer: View {
 
     private var hint: String {
         switch kind {
-        case .snackToss: return "Tap to toss the snack"
-        case .sockTug: return "Pull when it gets tired"
-        case .cushionHunt: return "Watch which cushion"
-        case .copycat: return "Watch, then copy the moves"
+        case .snackToss: return L("Tap to toss the snack")
+        case .sockTug: return L("Pull when it gets tired")
+        case .cushionHunt: return L("Watch which cushion")
+        case .copycat: return L("Watch, then copy the moves")
         }
     }
 

@@ -36,7 +36,7 @@ struct MischiefSheet: View {
 
     private func choice(_ c: MischiefEvent.Choice, indulge: Bool) -> some View {
         // Tall cards: icon over a short word.
-        let word = indulge ? "Let it" : "Stop it"
+        let word = indulge ? L("Let it") : L("Stop it")
         return Button { choose(indulge) } label: {
             VStack(spacing: 8) {
                 Image(systemName: c.symbol).font(.largeTitle.weight(.heavy))

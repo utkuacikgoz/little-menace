@@ -106,7 +106,7 @@ struct SettingsView: View {
                         }
                     }
                     if model.purchases.state == .restored {
-                        Text(model.purchases.entitlements.isEmpty ? "Nothing to restore on this Apple Account." : "Purchases restored.")
+                        Text(model.purchases.entitlements.isEmpty ? L("Nothing to restore on this Apple Account.") : L("Purchases restored."))
                             .font(.footnote).foregroundStyle(.secondary)
                     } else if case .failed(let message) = model.purchases.state {
                         Text(message).font(.footnote).foregroundStyle(.secondary)
@@ -124,7 +124,7 @@ struct SettingsView: View {
                         Label("Start Over", systemImage: "arrow.counterclockwise")
                     }
                 } footer: {
-                    Text("Start Over resets \(model.state.displayName)'s level, points, stamps and discoveries. Purchases stay yours.")
+                    Text(LF("Start Over resets %@'s level, points, stamps and discoveries. Purchases stay yours.", model.state.displayName))
                         .foregroundStyle(Color.primary.opacity(0.8))
                 }
                 .creamSection()

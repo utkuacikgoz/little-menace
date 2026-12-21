@@ -18,13 +18,14 @@ public enum ReminderPolicy {
     /// A mischief note only between these hours, and only if it is at least an hour away.
     static let mischiefHours = 9..<21
 
+    /// Translation keys; `%@` is the gremlin's name (a key may leave it out).
     static let nudges = [
-        "{name} found something shiny. Probably yours.",
-        "{name} is doing a tiny dance. Come see.",
+        "%@ found something shiny. Probably yours.",
+        "%@ is doing a tiny dance. Come see.",
         "The sock is ready for a rematch.",
-        "{name} saved you a snack. Mostly.",
-        "Snack toss? {name} is warming up.",
-        "{name} hid somewhere. Cushions look suspicious.",
+        "%@ saved you a snack. Mostly.",
+        "Snack toss? %@ is warming up.",
+        "%@ hid somewhere. Cushions look suspicious.",
     ]
 
     /// Show the soft offer after a moment that makes reminders useful (a nap, or a few rounds of play):
@@ -49,7 +50,7 @@ public enum ReminderPolicy {
         guard s.prefs.remindersEnabled else { return [] }
         var out: [PlannedReminder] = []
         if let wake = TimeModel.expectedWake(s), wake > now {
-            out.append(.init(id: "wake", date: wake, body: "\(s.titleName) is awake and suspiciously energetic."))
+            out.append(.init(id: "wake", date: wake, body: Loc.f("%@ is awake and suspiciously energetic.", s.titleName)))
         }
         let cal = days.calendar
         let startOfToday = cal.startOfDay(for: now)
@@ -61,7 +62,7 @@ public enum ReminderPolicy {
             guard at > now else { continue }
             let key = days.dayKey(at)
             let body = stampNudge(s, on: at, days: days)
-                ?? nudges[Int(stableHash("nudge:" + key) % UInt64(nudges.count))].replacingOccurrences(of: "{name}", with: s.titleName)
+                ?? Loc.f(nudges[Int(stableHash("nudge:" + key) % UInt64(nudges.count))], s.titleName)
             out.append(.init(id: "nudge-" + key, date: at, body: body))
         }
         // Mischief ready while the player is away: that day's one note says so instead.
@@ -69,7 +70,7 @@ public enum ReminderPolicy {
            at <= cal.date(byAdding: .day, value: daysAhead + 1, to: startOfToday) ?? at {
             let key = days.dayKey(at)
             out.removeAll { $0.id == "nudge-" + key }
-            out.append(.init(id: "mischief", date: at, body: "\(s.titleName) is up to something. Come see."))
+            out.append(.init(id: "mischief", date: at, body: Loc.f("%@ is up to something. Come see.", s.titleName)))
         }
         return out.sorted { $0.date < $1.date }
     }
@@ -79,8 +80,8 @@ public enum ReminderPolicy {
         guard days.weekdayIndex(date) == 6, s.stamps.weekKey == days.weekKey(date),
               !s.stamps.days.contains(days.dayKey(date)) else { return nil }
         switch s.stamps.days.count {
-        case 4: return "One more stamp and \(s.titleName)'s weekly gift is yours. Last day!"
-        case 2: return "One more stamp gets this week's bonus. Last day!"
+        case 4: return Loc.f("One more stamp and %@'s weekly gift is yours. Last day!", s.titleName)
+        case 2: return Loc.t("One more stamp gets this week's bonus. Last day!")
         default: return nil
         }
     }

@@ -6,6 +6,12 @@ struct LittleMenaceApp: App {
     @State private var model = GameModel()
     @Environment(\.scenePhase) private var scenePhase
 
+    init() {
+        // Core text (names, lines, moods) is translated from here on. GameModel.init also does this,
+        // since the property above is initialised before this body runs.
+        L10n.install()
+    }
+
     var body: some Scene {
         WindowGroup {
             HomeView()

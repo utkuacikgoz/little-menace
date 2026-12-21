@@ -22,13 +22,13 @@ struct WidgetGallery: View {
     private var widgetsPage: some View {
         let s = model.state
         return VStack(alignment: .leading, spacing: 18) {
-            caption("Home Screen")
+            caption(L("Home Screen"))
             HStack(spacing: 22) {
                 box(GremlinWidgetView(family: .systemSmall, state: s, interactive: false), w: 158, h: 158, state: s)
                 appIcons
             }
             box(GremlinWidgetView(family: .systemMedium, state: s, interactive: false), w: 338, h: 158, state: s)
-            caption("Lock Screen")
+            caption(L("Lock Screen"))
             HStack(spacing: 14) {
                 GremlinWidgetView(family: .accessoryCircular, state: s, interactive: false)
                     .frame(width: 72, height: 72)

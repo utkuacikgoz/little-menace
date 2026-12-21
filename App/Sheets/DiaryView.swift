@@ -17,7 +17,7 @@ struct DiaryView: View {
                             .frame(width: 360 * 0.62, height: 450 * 0.62)
                             .clipShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
                         if let card {
-                            ShareLink(item: card, preview: SharePreview("\(model.state.titleName)'s rap sheet", image: card)) {
+                            ShareLink(item: card, preview: SharePreview(Text(LF("%@'s rap sheet", model.state.titleName)), image: card)) {
                                 Label("Share the rap sheet", systemImage: "square.and.arrow.up")
                                     .font(.system(.headline, design: .rounded).weight(.heavy))
                                     .frame(maxWidth: .infinity, minHeight: 48)
@@ -47,7 +47,7 @@ struct DiaryView: View {
                 .creamSection()
             }
             .creamForm()
-            .navigationTitle("\(model.state.titleName)'s diary")
+            .navigationTitle(LF("%@'s diary", model.state.titleName))
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }
             .task { renderCard() }
@@ -58,8 +58,8 @@ struct DiaryView: View {
         let f = DateFormatter()
         f.dateFormat = "yyyy-MM-dd"
         guard let date = f.date(from: key) else { return key }
-        if Calendar.current.isDateInToday(date) { return "Today" }
-        if Calendar.current.isDateInYesterday(date) { return "Yesterday" }
+        if Calendar.current.isDateInToday(date) { return L("Today") }
+        if Calendar.current.isDateInYesterday(date) { return L("Yesterday") }
         return date.formatted(.dateTime.weekday(.wide))
     }
 
@@ -105,16 +105,16 @@ struct RapSheetCard: View {
                 HStack {
                     Text(state.titleName.uppercased()).font(.system(size: 22, weight: .black, design: .rounded))
                     Spacer()
-                    Text("No. \(String(format: "%05d", 10_000 + state.xp % 90_000))")
+                    Text(LF("No. %@", String(format: "%05d", 10_000 + state.xp % 90_000)))
                         .font(.system(size: 13, weight: .heavy, design: .monospaced))
                 }
                 Divider().overlay(Ink.eye.opacity(0.4))
-                row("Mischief", sheet.totalMischief)
-                row("Snacks refused", sheet.snacksRefused)
-                row("Pokes resented", sheet.pokesResented)
-                row("Threw up on purpose", sheet.pukes)
+                row(L("Mischief"), sheet.totalMischief)
+                row(L("Snacks refused"), sheet.snacksRefused)
+                row(L("Pokes resented"), sheet.pokesResented)
+                row(L("Threw up on purpose"), sheet.pukes)
                 if let top = sheet.mischief.max(by: { $0.value < $1.value }), let e = MischiefBook.event(top.key) {
-                    Text("Known for: “\(e.line)”")
+                    Text(LF("Known for: “%@”", e.line))
                         .font(.system(size: 14, weight: .bold, design: .rounded))
                         .opacity(0.85)
                         .lineLimit(2)
@@ -129,7 +129,7 @@ struct RapSheetCard: View {
         }
         .frame(width: 360, height: 450)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Rap sheet for \(state.titleName): \(sheet.totalMischief) mischief, \(sheet.snacksRefused) snacks refused, \(sheet.pokesResented) pokes resented.")
+        .accessibilityLabel(LF("Rap sheet for %@: %lld mischief, %lld snacks refused, %lld pokes resented.", state.titleName, sheet.totalMischief, sheet.snacksRefused, sheet.pokesResented))
     }
 
     private func row(_ label: String, _ n: Int) -> some View {

@@ -54,13 +54,13 @@ struct WardrobeView: View {
     private func explainLock(_ item: Item) {
         let note: String
         switch item.source {
-        case .level(let n): note = "Unlocks at level \(n)"
-        case .weeklyGift: note = "A weekly gift: 5 stamps in a week"
-        case .season: note = "A winter gift: visit between 15 December and 6 January"
+        case .level(let n): note = LF("Unlocks at level %lld", n)
+        case .weeklyGift: note = L("A weekly gift: 5 stamps in a week")
+        case .season: note = L("A winter gift: visit between 15 December and 6 January")
         default: return
         }
         lockNote = note
-        Announcer.say("\(item.name). \(note).")
+        Announcer.say(LF("%@. %@.", item.name, note))
         lockNoteTask?.cancel()
         lockNoteTask = Task {
             try? await Task.sleep(for: .seconds(2.2))
@@ -204,7 +204,7 @@ struct WardrobeView: View {
     private var previewLabel: String {
         let w = shownWardrobe
         let parts = [w.fur, w.hat, w.neck, w.theme].compactMap { $0 }.compactMap { Catalog.item($0)?.name }
-        return "\(model.state.titleName) wearing " + (parts.isEmpty ? "nothing" : parts.joined(separator: ", "))
+        return LF("%@ wearing %@", model.state.titleName, parts.isEmpty ? L("nothing") : parts.joined(separator: ", "))
     }
 
     @ViewBuilder private func cell(_ item: Item?) -> some View {
@@ -240,7 +240,7 @@ struct WardrobeView: View {
         }
         .buttonStyle(SquishButtonStyle())
         .accessibilityLabel(cellLabel(item, owned: owned, equipped: equipped))
-        .accessibilityHint(item.map { !owned && isPaid($0) } == true ? "Previews it on your gremlin" : "")
+        .accessibilityHint(item.map { !owned && isPaid($0) } == true ? L("Previews it on your gremlin") : "")
     }
 
     private func isPaid(_ item: Item) -> Bool {
@@ -271,17 +271,17 @@ struct WardrobeView: View {
 
     private func cellLabel(_ item: Item?, owned: Bool, equipped: Bool) -> String {
         guard let item else {
-            let name = slot == .fur ? "Classic fur" : "Nothing"
-            return equipped ? "\(name), selected" : name
+            let name = slot == .fur ? L("Classic fur") : L("Nothing")
+            return equipped ? LF("%@, selected", name) : name
         }
         var label = item.name
-        if equipped { label += ", wearing" }
+        if equipped { label = LF("%@, wearing", label) }
         if !owned {
             switch item.source {
-            case .level(let n): label += ", unlocks at level \(n)"
-            case .weeklyGift: label += ", weekly stamp gift"
-            case .season: label += ", winter gift"
-            case .collection: label += ", in the Midnight Snack collection"
+            case .level(let n): label = LF("%@, unlocks at level %lld", label, n)
+            case .weeklyGift: label = LF("%@, weekly stamp gift", label)
+            case .season: label = LF("%@, winter gift", label)
+            case .collection: label = LF("%@, in the Midnight Snack collection", label)
             case .starter: break
             }
         }
@@ -300,11 +300,11 @@ struct WardrobeView: View {
 
     private func slotName(_ slot: Slot) -> String {
         switch slot {
-        case .hat: return "Hats"
-        case .neck: return "Neck"
-        case .theme: return "Skies"
-        case .sock: return "Socks"
-        case .fur: return "Fur"
+        case .hat: return L("Hats")
+        case .neck: return L("Neck")
+        case .theme: return L("Skies")
+        case .sock: return L("Socks")
+        case .fur: return L("Fur")
         }
     }
 }
@@ -376,8 +376,8 @@ struct BuyBar: View {
         let price = displayPrice
         return HStack(spacing: 12) {
             VStack(alignment: .leading, spacing: 2) {
-                Text(collection?.name ?? "Collection").font(.system(.headline, design: .rounded).weight(.heavy))
-                Text("\(collection?.itemIDs.count ?? 0) items · yours to keep").font(.caption).opacity(0.7)
+                Text(collection?.name ?? L("Collection")).font(.system(.headline, design: .rounded).weight(.heavy))
+                Text(LF("%lld items · yours to keep", collection?.itemIDs.count ?? 0)).font(.caption).opacity(0.7)
             }
             Spacer(minLength: 0)
             Button {
@@ -391,7 +391,7 @@ struct BuyBar: View {
                     case .purchasing: ProgressView().tint(Ink.eye)
                     case .pending: Text("Waiting for approval")
                     default:
-                        if let price { Text("Buy \(price)") }
+                        if let price { Text(LF("Buy %@", price)) }
                         else if model.purchases.isLoadingProducts { ProgressView().tint(Ink.eye) }
                         else { Text("Try again") }
                     }
@@ -403,7 +403,7 @@ struct BuyBar: View {
             }
             .disabled(model.purchases.isLoadingProducts || model.purchases.state == .purchasing || model.purchases.state == .pending)
             .accessibilityIdentifier("buy")
-            .accessibilityLabel(price.map { "Buy \(collection?.name ?? "") for \($0)" } ?? "Store unavailable. Try again")
+            .accessibilityLabel(price.map { LF("Buy %@ for %@", collection?.name ?? "", $0) } ?? L("Store unavailable. Try again"))
         }
         .padding(12)
         .background(Ink.body.opacity(0.06), in: RoundedRectangle(cornerRadius: 22, style: .continuous))
@@ -414,10 +414,10 @@ struct BuyBar: View {
         let price = displayPrice
         VStack(spacing: 10) {
             HStack {
-                Text(collection?.name ?? "Collection")
+                Text(collection?.name ?? L("Collection"))
                     .font(.system(.headline, design: .rounded).weight(.heavy))
                 Spacer()
-                Text("\(collection?.itemIDs.count ?? 0) items")
+                Text(LF("%lld items", collection?.itemIDs.count ?? 0))
                     .font(.subheadline)
                     .foregroundStyle(Ink.body.opacity(0.7))
             }
@@ -432,7 +432,7 @@ struct BuyBar: View {
                                 .frame(maxWidth: .infinity, minHeight: 40)
                                 .background(Ink.body.opacity(0.08), in: Capsule())
                         }
-                        .accessibilityLabel("Preview \(special.name)")
+                        .accessibilityLabel(LF("Preview %@", special.name))
                     }
                 }
             }
@@ -446,7 +446,7 @@ struct BuyBar: View {
                     switch model.purchases.state {
                     case .purchasing: ProgressView().tint(Ink.eye)
                     case .pending: Text("Waiting for approval")
-                    default: Text(price.map { "Buy for \($0)" } ?? (model.purchases.isLoadingProducts ? "Loading price…" : "Store unavailable"))
+                    default: Text(price.map { LF("Buy for %@", $0) } ?? (model.purchases.isLoadingProducts ? L("Loading price…") : L("Store unavailable")))
                     }
                 }
                 .font(.system(.headline, design: .rounded).weight(.heavy))
@@ -456,7 +456,7 @@ struct BuyBar: View {
             }
             .disabled(price == nil || model.purchases.state == .purchasing || model.purchases.state == .pending)
             .accessibilityIdentifier("buy")
-            .accessibilityLabel(price.map { "Buy \(collection?.name ?? "") for \($0)" } ?? "Store unavailable")
+            .accessibilityLabel(price.map { LF("Buy %@ for %@", collection?.name ?? "", $0) } ?? L("Store unavailable"))
 
             if price == nil && !model.purchases.isLoadingProducts {
                 Text("You can still preview everything.").font(.footnote)

@@ -212,9 +212,9 @@ public struct PetState: Codable, Equatable, Sendable {
     public static let maxNameLength = 16
 
     /// For the middle of a sentence: "Feed your gremlin" / "Feed Mo".
-    public var displayName: String { name.isEmpty ? "your gremlin" : name }
+    public var displayName: String { name.isEmpty ? Loc.t("your gremlin") : name }
     /// For the start of a sentence or a label.
-    public var titleName: String { name.isEmpty ? "Your gremlin" : name }
+    public var titleName: String { name.isEmpty ? Loc.t("Your gremlin") : name }
 
     /// Trims, drops line breaks, caps the length. An empty result means unnamed.
     public mutating func rename(_ raw: String) {
@@ -292,10 +292,10 @@ public enum Mood: Int, Comparable, CaseIterable, Sendable {
 
     public var label: String {
         switch self {
-        case .calm: return "Calm"
-        case .annoyed: return "Annoyed"
-        case .angry: return "Angry"
-        case .furious: return "Furious"
+        case .calm: return Loc.t("Calm")
+        case .annoyed: return Loc.t("Annoyed")
+        case .angry: return Loc.t("Angry")
+        case .furious: return Loc.t("Furious")
         }
     }
 }

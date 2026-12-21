@@ -19,7 +19,7 @@ struct CushionHuntView: View {
     @State private var found = false
 
     /// The cushions are identical, so VoiceOver players follow the same thing sighted players do: the swaps.
-    private static let spots = ["left", "middle", "right"]
+    private static let spots = [L("left"), L("middle"), L("right")]
 
     var body: some View {
         GeometryReader { geo in
@@ -41,8 +41,8 @@ struct CushionHuntView: View {
                     .offset(y: lifted.contains(c) ? -90 : 0)
                     .position(x: x(for: c, width: geo.size.width), y: y)
                     .zIndex(Double(slot[c]))
-                    .accessibilityLabel("Cushion, \(Self.spots[slot[c]])")
-                    .accessibilityHint(phase == .guess ? "Look under this one" : "")
+                    .accessibilityLabel(LF("Cushion, %@", Self.spots[slot[c]]))
+                    .accessibilityHint(phase == .guess ? L("Look under this one") : "")
                 }
 
                 HStack(spacing: 10) {
@@ -54,7 +54,7 @@ struct CushionHuntView: View {
                 }
                 .position(x: geo.size.width / 2, y: geo.size.height - 28)
                 .accessibilityElement(children: .ignore)
-                .accessibilityLabel("\(2 - guesses) guesses left")
+                .accessibilityLabel(LF("%lld guesses left", 2 - guesses))
             }
         }
         .task { await play() }
@@ -81,7 +81,7 @@ struct CushionHuntView: View {
             return
         }
         #endif
-        Announcer.say("It's hiding under the \(Self.spots[slot[hidden]]) cushion. Listen for the swaps.")
+        Announcer.say(LF("It's hiding under the %@ cushion. Listen for the swaps.", Self.spots[slot[hidden]]))
         try? await Task.sleep(for: .seconds(1.3))
         withAnimation(.easeIn(duration: 0.3)) { phase = .shuffle }
         model.sounds.play(.whoosh)
@@ -95,13 +95,13 @@ struct CushionHuntView: View {
             let a = Int.random(in: 0...2)
             let b = (a + Int.random(in: 1...2)) % 3
             let cols = [slot[a], slot[b]].sorted()
-            Announcer.say("\(Self.spots[cols[0]].capitalized) and \(Self.spots[cols[1]]) swap.")
+            Announcer.say(LF("%@ and %@ swap.", Self.spots[cols[0]].capitalized, Self.spots[cols[1]]))
             withAnimation(.easeInOut(duration: speed)) { slot.swapAt(a, b) }
             model.haptics.play(.tap, intensity: 0.4)
             try? await Task.sleep(for: .seconds(speed + 0.06))
         }
         phase = .guess
-        Announcer.say("Where did it go?")
+        Announcer.say(L("Where did it go?"))
     }
 
     private func guess(_ c: Int) {
@@ -112,17 +112,17 @@ struct CushionHuntView: View {
             found = true
             model.sounds.play(.pop)
             model.haptics.play(.success)
-            Announcer.say(guesses == 1 ? "Found it, first try!" : "Found it!")
+            Announcer.say(guesses == 1 ? L("Found it, first try!") : L("Found it!"))
             end()
         } else if guesses >= 2 {
             withAnimation(.spring(response: 0.35, dampingFraction: 0.6).delay(0.4)) { _ = lifted.insert(hidden) }
             model.sounds.play(.boing)
-            Announcer.say("Not there. It was under the \(Self.spots[slot[hidden]]) cushion.")
+            Announcer.say(LF("Not there. It was under the %@ cushion.", Self.spots[slot[hidden]]))
             end()
         } else {
             model.haptics.play(.nope)
             model.sounds.play(.miss)
-            Announcer.say("Not there. One guess left.")
+            Announcer.say(L("Not there. One guess left."))
         }
     }
 

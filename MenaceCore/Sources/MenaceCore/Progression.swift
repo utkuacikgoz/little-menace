@@ -27,12 +27,12 @@ public enum ChallengeKind: String, CaseIterable, Sendable {
     /// Short VoiceOver description.
     public var spoken: String {
         switch self {
-        case .catchSix: return "Catch six snacks in one toss"
-        case .winTug: return "Win a sock tug"
-        case .firstTryFind: return "Find the gremlin on the first try"
-        case .petEight: return "Give eight pets"
-        case .restfulNap: return "Let it have a proper nap"
-        case .playAllThree: return "Play three different games"
+        case .catchSix: return Loc.t("Catch six snacks in one toss")
+        case .winTug: return Loc.t("Win a sock tug")
+        case .firstTryFind: return Loc.t("Find the gremlin on the first try")
+        case .petEight: return Loc.t("Give eight pets")
+        case .restfulNap: return Loc.t("Let it have a proper nap")
+        case .playAllThree: return Loc.t("Play three different games")
         }
     }
 
@@ -64,51 +64,51 @@ public enum Discovery: String, CaseIterable, Sendable {
 
     public var spoken: String {
         switch self {
-        case .firstBite: return "First snack"
-        case .firstNap: return "First nap"
-        case .firstTugWin: return "Won a sock tug"
-        case .perfectToss: return "Perfect snack toss"
-        case .firstTryFind: return "Found it on the first try"
-        case .nightOwl: return "Played after midnight"
-        case .menace: return "Turned properly menacing"
-        case .softie: return "Turned soft"
-        case .fullCard: return "Seven stamps in a week"
-        case .regular: return "Visited on five days"
-        case .firstSnow: return "Saw the first snow"
+        case .firstBite: return Loc.t("First snack")
+        case .firstNap: return Loc.t("First nap")
+        case .firstTugWin: return Loc.t("Won a sock tug")
+        case .perfectToss: return Loc.t("Perfect snack toss")
+        case .firstTryFind: return Loc.t("Found it on the first try")
+        case .nightOwl: return Loc.t("Played after midnight")
+        case .menace: return Loc.t("Turned properly menacing")
+        case .softie: return Loc.t("Turned soft")
+        case .fullCard: return Loc.t("Seven stamps in a week")
+        case .regular: return Loc.t("Visited on five days")
+        case .firstSnow: return Loc.t("Saw the first snow")
         }
     }
 
     /// How to earn it, shown when a locked one is tapped.
     public var hint: String {
         switch self {
-        case .firstBite: return "Feed it a snack."
-        case .firstNap: return "Let it nap for 5 minutes."
-        case .firstTugWin: return "Win a sock tug."
-        case .perfectToss: return "Catch all 8 snacks in a toss."
-        case .firstTryFind: return "Find it on your first guess."
-        case .nightOwl: return "Play a round after midnight."
-        case .menace: return "Let its mischief happen. Often."
-        case .softie: return "Stop its mischief. Often."
-        case .fullCard: return "Get a stamp all 7 days of a week."
-        case .regular: return "Visit on 5 different days."
-        case .firstSnow: return "Visit between 15 December and 6 January."
+        case .firstBite: return Loc.t("Feed it a snack.")
+        case .firstNap: return Loc.t("Let it nap for 5 minutes.")
+        case .firstTugWin: return Loc.t("Win a sock tug.")
+        case .perfectToss: return Loc.t("Catch all 8 snacks in a toss.")
+        case .firstTryFind: return Loc.t("Find it on your first guess.")
+        case .nightOwl: return Loc.t("Play a round after midnight.")
+        case .menace: return Loc.t("Let its mischief happen. Often.")
+        case .softie: return Loc.t("Stop its mischief. Often.")
+        case .fullCard: return Loc.t("Get a stamp all 7 days of a week.")
+        case .regular: return Loc.t("Visit on 5 different days.")
+        case .firstSnow: return Loc.t("Visit between 15 December and 6 January.")
         }
     }
 
     /// A nudge in its own voice for one not found yet: enough to chase, not the answer.
     public var teaser: String {
         switch self {
-        case .firstBite: return "Something about snacks…"
-        case .firstNap: return "It’s tired of you. Let it be."
-        case .firstTugWin: return "It won’t let go of something."
-        case .perfectToss: return "Eight for eight."
-        case .firstTryFind: return "One guess. That’s all."
-        case .nightOwl: return "Past its bedtime. And yours."
-        case .menace: return "What if you just… let it?"
-        case .softie: return "What if you always said no?"
-        case .fullCard: return "Every day. All week."
-        case .regular: return "Keep coming back."
-        case .firstSnow: return "Come back when it snows."
+        case .firstBite: return Loc.t("Something about snacks…")
+        case .firstNap: return Loc.t("It’s tired of you. Let it be.")
+        case .firstTugWin: return Loc.t("It won’t let go of something.")
+        case .perfectToss: return Loc.t("Eight for eight.")
+        case .firstTryFind: return Loc.t("One guess. That’s all.")
+        case .nightOwl: return Loc.t("Past its bedtime. And yours.")
+        case .menace: return Loc.t("What if you just… let it?")
+        case .softie: return Loc.t("What if you always said no?")
+        case .fullCard: return Loc.t("Every day. All week.")
+        case .regular: return Loc.t("Keep coming back.")
+        case .firstSnow: return Loc.t("Come back when it snows.")
         }
     }
 }

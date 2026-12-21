@@ -60,7 +60,7 @@ struct SockTugView: View {
             )
             .accessibilityElement()
             .accessibilityLabel("Sock tug")
-            .accessibilityValue(match.gremlinTired ? "Tired. Pull now!" : "Pulling hard")
+            .accessibilityValue(match.gremlinTired ? L("Tired. Pull now!") : L("Pulling hard"))
             .accessibilityAction(named: "Pull") { assistUntil = Date().addingTimeInterval(0.4) }
         }
     }
@@ -97,7 +97,7 @@ struct SockTugView: View {
             wasTired = match.gremlinTired
             if wasTired {
                 model.haptics.play(.tap, intensity: 1)
-                Announcer.now("Now!")
+                Announcer.now(L("Now!"))
             }
         } else if pull > 0.6 && !match.gremlinTired && !match.isWarmingUp && date.timeIntervalSince(lastSlip) > 0.25 {
             lastSlip = date

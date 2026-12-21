@@ -7,21 +7,21 @@ enum CoachTarget: Int, CaseIterable {
 
     var title: String {
         switch self {
-        case .pet: return "Tap to pet"
-        case .feed: return "Feed it"
-        case .play: return "Play for points"
-        case .nap: return "Let it nap"
-        case .points: return "Your points"
+        case .pet: return L("Tap to pet")
+        case .feed: return L("Feed it")
+        case .play: return L("Play for points")
+        case .nap: return L("Let it nap")
+        case .points: return L("Your points")
         }
     }
 
     var body: String {
         switch self {
-        case .pet: return "Pets make it happy. Try the chin, ears, belly and tail: one is today's favourite. Drag to squish, hold for a sly grin. Too many, too fast, and it gets annoyed."
-        case .feed: return "Tap, or drag the snack to its mouth. Don't feed a full belly."
-        case .play: return "Four tiny games. Better rounds earn more points."
-        case .nap: return "Naps restore energy. Waking it early costs points."
-        case .points: return "Care earns points. Neglect costs them. Tap here for the rules."
+        case .pet: return L("Pets make it happy. Try the chin, ears, belly and tail: one is today's favourite. Drag to squish, hold for a sly grin. Too many, too fast, and it gets annoyed.")
+        case .feed: return L("Tap, or drag the snack to its mouth. Don't feed a full belly.")
+        case .play: return L("Four tiny games. Better rounds earn more points.")
+        case .nap: return L("Naps restore energy. Waking it early costs points.")
+        case .points: return L("Care earns points. Neglect costs them. Tap here for the rules.")
         }
     }
 }
@@ -81,7 +81,7 @@ struct CoachMarks: View {
             HStack {
                 Text(target.title).font(.system(.title3, design: .rounded).weight(.heavy))
                 Spacer()
-                Text("\(step + 1) of \(CoachTarget.allCases.count)")
+                Text(LF("%lld of %lld", step + 1, CoachTarget.allCases.count))
                     .font(.system(.subheadline, design: .rounded).weight(.bold))
                     .opacity(0.6)
             }
@@ -96,7 +96,7 @@ struct CoachMarks: View {
                 }
                 Spacer()
                 Button(action: next) {
-                    Text(last ? "Let's go" : "Next")
+                    Text(last ? L("Let's go") : L("Next"))
                         .font(.system(.headline, design: .rounded).weight(.heavy))
                         .padding(.horizontal, 22).frame(minHeight: 44)
                         .background(Ink.body, in: Capsule())
@@ -115,7 +115,7 @@ struct CoachMarks: View {
         if step < CoachTarget.allCases.count - 1 {
             step += 1
             let target = CoachTarget.allCases[step]
-            Announcer.say("\(target.title). \(target.body)")
+            Announcer.say(LF("%@. %@", target.title, target.body))
         } else {
             model.finishHowToPlay()
         }

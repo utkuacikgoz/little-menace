@@ -52,7 +52,7 @@ struct CopycatView: View {
                         .foregroundStyle(Color(hex: 0xFF4FD8))
                         .shadow(color: Color(hex: 0xFF4FD8).opacity(0.8), radius: 8)
                         .position(x: w - 52, y: 40)
-                        .accessibilityLabel("Best \(match.best) moves")
+                        .accessibilityLabel(LF("Best %lld moves", match.best))
                 }
 
                 VStack(spacing: 10) {
@@ -89,9 +89,9 @@ struct CopycatView: View {
 
     private var status: String {
         switch phase {
-        case .watch: return "Watch…"
-        case .copy: return "Your turn"
-        case .over: return match.outcome == true ? "\(match.best) moves!" : "Oops!"
+        case .watch: return L("Watch…")
+        case .copy: return L("Your turn")
+        case .over: return match.outcome == true ? LF("%lld moves!", match.best) : L("Oops!")
         }
     }
 
@@ -169,7 +169,7 @@ struct CopycatView: View {
             guard !Task.isCancelled else { return }
             demoIndex = -1
             phase = .copy
-            Announcer.say("Your turn")
+            Announcer.say(L("Your turn"))
         }
     }
 
@@ -199,7 +199,7 @@ struct CopycatView: View {
         case .mistake, .finished:
             model.haptics.play(match.outcome == true ? .success : .nope)
             if match.outcome != true { model.sounds.play(.miss) }
-            Announcer.say(match.outcome == true ? "\(match.best) moves!" : "Oops. \(match.best) moves.")
+            Announcer.say(match.outcome == true ? LF("%lld moves!", match.best) : LF("Oops. %lld moves.", match.best))
             end()
         }
     }
@@ -246,10 +246,10 @@ struct CopycatView: View {
 
     static func name(_ m: DanceMove) -> String {
         switch m {
-        case .up: return "Up"
-        case .down: return "Down"
-        case .left: return "Left"
-        case .right: return "Right"
+        case .up: return L("Up")
+        case .down: return L("Down")
+        case .left: return L("Left")
+        case .right: return L("Right")
         }
     }
 

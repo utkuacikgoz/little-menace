@@ -5,19 +5,47 @@ import Foundation
 public struct MischiefEvent: Identifiable, Equatable, Sendable {
     public struct Choice: Equatable, Sendable {
         public let symbol: String
-        public let spoken: String
+        /// English VoiceOver text, also the translation key.
+        public let spokenKey: String
         public let personality: Double
         public let joy: Double
         public let fullness: Double
-        public let line: String
+        /// English reply, also the translation key.
+        public let lineKey: String
+
+        /// VoiceOver text for the choice, translated.
+        public var spoken: String { Loc.t(spokenKey) }
+        /// The gremlin's reply, translated.
+        public var line: String { Loc.t(lineKey) }
+
+        init(symbol: String, spoken: String, personality: Double, joy: Double, fullness: Double, line: String) {
+            self.symbol = symbol
+            self.spokenKey = spoken
+            self.personality = personality
+            self.joy = joy
+            self.fullness = fullness
+            self.lineKey = line
+        }
     }
 
     public let id: String
     /// SF Symbol of the prop the gremlin is holding; it is the only on-screen hint.
     public let prop: String
-    public let line: String
+    /// English line, also the translation key.
+    public let lineKey: String
     public let indulge: Choice
     public let redirect: Choice
+
+    /// What the gremlin says, translated.
+    public var line: String { Loc.t(lineKey) }
+
+    init(id: String, prop: String, line: String, indulge: Choice, redirect: Choice) {
+        self.id = id
+        self.prop = prop
+        self.lineKey = line
+        self.indulge = indulge
+        self.redirect = redirect
+    }
 }
 
 public enum MischiefBook {

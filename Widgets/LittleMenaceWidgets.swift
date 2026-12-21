@@ -5,6 +5,11 @@ import MenaceCore
 
 @main
 struct LittleMenaceWidgets: WidgetBundle {
+    init() {
+        // The widget process's own entry point: core text (names, lines, moods) is translated from here on.
+        L10n.install()
+    }
+
     var body: some Widget {
         GremlinWidget()
         NapLiveActivityWidget()

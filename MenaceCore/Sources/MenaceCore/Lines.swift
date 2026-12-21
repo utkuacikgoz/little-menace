@@ -174,6 +174,7 @@ public enum Lines {
 
     /// Excludes the last 50 utterances. Small pools cycle oldest-first when exhausted.
     /// Saving the history alongside the pet prevents relaunch from restarting its voice.
+    /// The history keeps the English keys; the returned line is translated (`Loc`).
     public static func next<G: RandomNumberGenerator>(for reaction: Reaction, state: inout PetState, hour: Int, winter: Bool = false,
                                                       using rng: inout G) -> String? {
         let pool = pool(for: reaction, state: state, hour: hour, winter: winter)
@@ -183,7 +184,7 @@ public enum Lines {
         state.recentLines.removeAll { $0 == line }
         state.recentLines.append(line)
         state.recentLines = Array(state.recentLines.suffix(historyLimit))
-        return line
+        return Loc.t(line)
     }
 
     public static var allLines: [String] { table.values.flatMap { $0 } + contexts.values.flatMap { $0 } }
