@@ -4,7 +4,7 @@
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 
-const { ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, BUNDLE_ID = 'com.belevate.littlemenace', MODE = 'plan', NEW_VERSION = '', SUBMIT_BUILD = '' } = process.env;
+const { ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, BUNDLE_ID = 'com.belevate.littlemenace', MODE = 'plan', NEW_VERSION = '', SUBMIT_BUILD = '', SUBMIT_EVENT = '' } = process.env;
 const APPLY = MODE === 'apply';
 const HOST = 'https://api.appstoreconnect.apple.com';
 
@@ -223,11 +223,25 @@ if (SUBMIT_BUILD && editable && !failures) {
     if (ev && ev.attributes.eventState === 'DRAFT') {
       try {
         await write('add the Snow Day event', 'POST', '/v1/reviewSubmissionItems', { type: 'reviewSubmissionItems', relationships: { ...rel, appEvent: { data: { type: 'appEvents', id: ev.id } } } });
-      } catch (e) { console.log(`  event not added (${e.message.split('\n')[0]}); submit it from In-App Events`); }
+      } catch (e) { console.log(`  event not added; run again with submit_event. ${e.message}`); }
     }
     await write('SUBMIT for review', 'PATCH', `/v1/reviewSubmissions/${sub.id}`, { type: 'reviewSubmissions', id: sub.id, attributes: { submitted: true } });
   });
 }
 
-console.log(failures ? `\n${failures} step(s) failed.` : `\nAll steps finished.${SUBMIT_BUILD && APPLY ? '' : ' Nothing was submitted for review.'}`);
+if (SUBMIT_EVENT) {
+  await step('Submit the Snow Day event on its own', async () => {
+    const ev = (await api('GET', `/v1/apps/${app.id}/appEvents?limit=50`)).data.find((e) => e.attributes.referenceName === EVENT.referenceName);
+    if (!ev || ev.attributes.eventState !== 'DRAFT') return console.log(`  event state: ${ev?.attributes.eventState}, nothing to do`);
+    const sub = (await write('open a review submission', 'POST', '/v1/reviewSubmissions', {
+      type: 'reviewSubmissions', attributes: { platform: 'IOS' }, relationships: { app: { data: { type: 'apps', id: app.id } } },
+    }))?.data;
+    if (!sub) return;
+    await write('add the Snow Day event', 'POST', '/v1/reviewSubmissionItems', { type: 'reviewSubmissionItems', relationships: {
+      reviewSubmission: { data: { type: 'reviewSubmissions', id: sub.id } }, appEvent: { data: { type: 'appEvents', id: ev.id } } } });
+    await write('SUBMIT the event for review', 'PATCH', `/v1/reviewSubmissions/${sub.id}`, { type: 'reviewSubmissions', id: sub.id, attributes: { submitted: true } });
+  });
+}
+
+console.log(failures ? `\n${failures} step(s) failed.` : `\nAll steps finished.${(SUBMIT_BUILD || SUBMIT_EVENT) && APPLY ? '' : ' Nothing was submitted for review.'}`);
 process.exit(failures ? 1 : 0);

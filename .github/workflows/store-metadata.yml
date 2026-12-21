@@ -16,6 +16,10 @@ on:
       submit_build:
         description: Build number to attach and submit for review with the event (apply only); empty submits nothing
         default: ''
+      submit_event:
+        description: Submit the in-app event for review on its own (apply only)
+        type: boolean
+        default: false
 
 jobs:
   listing:
@@ -28,6 +32,7 @@ jobs:
           MODE: ${{ inputs.mode }}
           NEW_VERSION: ${{ inputs.new_version }}
           SUBMIT_BUILD: ${{ inputs.submit_build }}
+          SUBMIT_EVENT: ${{ inputs.submit_event && 'yes' || '' }}
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
           ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
