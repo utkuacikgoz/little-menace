@@ -1,7 +1,7 @@
 name: Store listing
 
 # Updates the App Store listing (text, Spanish (Mexico) listing, in-app event) through the
-# App Store Connect API. "plan" only reads. Nothing is ever submitted for review.
+# App Store Connect API. "plan" only reads. It submits for review only when given a build number.
 on:
   workflow_dispatch:
     inputs:
@@ -13,17 +13,21 @@ on:
       new_version:
         description: Version to create when none is open for editing (e.g. 1.0.5); empty creates none
         default: ''
+      submit_build:
+        description: Build number to attach and submit for review with the event (apply only); empty submits nothing
+        default: ''
 
 jobs:
   listing:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
       - name: Update listing
         env:
           MODE: ${{ inputs.mode }}
           NEW_VERSION: ${{ inputs.new_version }}
+          SUBMIT_BUILD: ${{ inputs.submit_build }}
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
           ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
           ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}

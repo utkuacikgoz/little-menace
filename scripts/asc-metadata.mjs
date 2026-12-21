@@ -1,10 +1,10 @@
 // Updates the App Store listing through the App Store Connect API.
 // MODE=plan only reads and prints what it would change. MODE=apply writes.
-// It never submits anything for review: that stays a button press in App Store Connect.
+// It submits for review only when SUBMIT_BUILD names a build number (apply mode).
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 
-const { ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, BUNDLE_ID = 'com.belevate.littlemenace', MODE = 'plan', NEW_VERSION = '' } = process.env;
+const { ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, BUNDLE_ID = 'com.belevate.littlemenace', MODE = 'plan', NEW_VERSION = '', SUBMIT_BUILD = '' } = process.env;
 const APPLY = MODE === 'apply';
 const HOST = 'https://api.appstoreconnect.apple.com';
 
@@ -12,7 +12,7 @@ const EN = {
   subtitle: 'Virtual Pet & Cozy Mini Games',
   keywords: 'gremlin,cute,kawaii,monster,creature,dress up,care,feed,widget,offline,cat,kitty,animal,digital',
   promotionalText: "Winter is here: it snows in your gremlin's room until 6 January, and your first visit brings a free Bobble Hat.",
-  whatsNew: 'A fresh look on the App Store and small improvements. Winter is still on until 6 January.',
+  whatsNew: 'Now in Japanese, German, French, Portuguese, Spanish, Korean and Chinese. Winter is still on until 6 January.',
   description: fs.readFileSync(new URL('../docs/store-description.txt', import.meta.url), 'utf8').trim(),
 };
 const MX = { ...EN, keywords: 'chibi,fluffy,friend,buddy,critter,cuddle,adopt,squishy,blob,tiny,funny,silly,toy,retro,90s,y2k' };
@@ -196,5 +196,38 @@ await step('In-app event: Snow Day', async () => {
   }
 });
 
-console.log(failures ? `\n${failures} step(s) failed.` : '\nAll steps finished. Nothing was submitted for review.');
+if (SUBMIT_BUILD && editable && !failures) {
+  await step(`Submit ${editable.attributes.versionString} (${SUBMIT_BUILD}) and the event for review`, async () => {
+    const v = editable.attributes.versionString;
+    let build;
+    for (let i = 0; i < 40 && !build; i++) { // a fresh upload can take a while to process
+      const b = (await api('GET', `/v1/builds?filter[app]=${app.id}&filter[version]=${SUBMIT_BUILD}&filter[preReleaseVersion.version]=${v}&limit=1`)).data[0];
+      if (b?.attributes.processingState === 'VALID') build = b;
+      else { console.log(`  build ${SUBMIT_BUILD}: ${b?.attributes.processingState ?? 'not uploaded yet'}, waiting`); await new Promise((r) => setTimeout(r, 30000)); }
+    }
+    if (!build) throw new Error(`build ${SUBMIT_BUILD} never became ready`);
+    if (build.attributes.usesNonExemptEncryption == null)
+      await write('answer export compliance: no non-exempt encryption', 'PATCH', `/v1/builds/${build.id}`, { type: 'builds', id: build.id, attributes: { usesNonExemptEncryption: false } });
+    if (APPLY) await api('PATCH', `/v1/appStoreVersions/${editable.id}/relationships/build`, { type: 'builds', id: build.id });
+    console.log(`  ${APPLY ? 'done' : 'would'}: attach build ${SUBMIT_BUILD}`);
+    const open = (await api('GET', `/v1/reviewSubmissions?filter[app]=${app.id}&filter[platform]=IOS&filter[state]=READY_FOR_REVIEW`)).data[0];
+    const sub = open ?? (await write('open a review submission', 'POST', '/v1/reviewSubmissions', {
+      type: 'reviewSubmissions', attributes: { platform: 'IOS' }, relationships: { app: { data: { type: 'apps', id: app.id } } },
+    }))?.data;
+    if (!sub) return console.log('  would add the version and the event, then submit');
+    const items = (await api('GET', `/v1/reviewSubmissions/${sub.id}/items`)).data;
+    const rel = { reviewSubmission: { data: { type: 'reviewSubmissions', id: sub.id } } };
+    if (!items.some((i) => i.relationships?.appStoreVersion?.data))
+      await write(`add version ${v}`, 'POST', '/v1/reviewSubmissionItems', { type: 'reviewSubmissionItems', relationships: { ...rel, appStoreVersion: { data: { type: 'appStoreVersions', id: editable.id } } } });
+    const ev = (await api('GET', `/v1/apps/${app.id}/appEvents?limit=50`)).data.find((e) => e.attributes.referenceName === EVENT.referenceName);
+    if (ev && ev.attributes.eventState === 'DRAFT') {
+      try {
+        await write('add the Snow Day event', 'POST', '/v1/reviewSubmissionItems', { type: 'reviewSubmissionItems', relationships: { ...rel, appEvent: { data: { type: 'appEvents', id: ev.id } } } });
+      } catch (e) { console.log(`  event not added (${e.message.split('\n')[0]}); submit it from In-App Events`); }
+    }
+    await write('SUBMIT for review', 'PATCH', `/v1/reviewSubmissions/${sub.id}`, { type: 'reviewSubmissions', id: sub.id, attributes: { submitted: true } });
+  });
+}
+
+console.log(failures ? `\n${failures} step(s) failed.` : `\nAll steps finished.${SUBMIT_BUILD && APPLY ? '' : ' Nothing was submitted for review.'}`);
 process.exit(failures ? 1 : 0);
