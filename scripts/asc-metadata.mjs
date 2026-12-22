@@ -12,7 +12,7 @@ const EN = {
   subtitle: 'Virtual Pet & Cozy Mini Games',
   keywords: 'gremlin,cute,kawaii,monster,creature,dress up,care,feed,widget,offline,cat,kitty,animal,digital',
   promotionalText: "Winter is here: it snows in your gremlin's room until 6 January, and your first visit brings a free Bobble Hat.",
-  whatsNew: 'Now in Japanese, German, French, Portuguese, Spanish, Korean and Chinese. Winter is still on until 6 January.',
+  whatsNew: 'Small improvements. Winter is still on until 6 January.',
   description: fs.readFileSync(new URL('../docs/store-description.txt', import.meta.url), 'utf8').trim(),
 };
 const MX = { ...EN, keywords: 'chibi,fluffy,friend,buddy,critter,cuddle,adopt,squishy,blob,tiny,funny,silly,toy,retro,90s,y2k' };
@@ -166,6 +166,8 @@ await step('In-app event: Snow Day', async () => {
     .find((e) => e.attributes.referenceName === EVENT.referenceName);
   let id = existing?.id;
   if (existing) console.log(`  exists (${existing.attributes.eventState}), deep link ${existing.attributes.deepLink}`);
+  if (existing && existing.attributes.eventState !== 'DRAFT' && existing.attributes.deepLink !== EVENT.deepLink)
+    console.log(`  note: deep link is ${existing.attributes.deepLink}; change it in App Store Connect once a build with ${EVENT.deepLink} is live`);
   if (existing?.attributes.eventState === 'DRAFT') {
     // Review needs a deep link and a start in the future; a draft keeps whatever it was created with.
     const sched = existing.attributes.territorySchedules ?? [];
@@ -180,7 +182,7 @@ await step('In-app event: Snow Day', async () => {
       });
     }
   }
-  else {
+  if (!existing) {
     const territories = (await api('GET', '/v1/territories?limit=200')).data.map((t) => t.id);
     const start = new Date(Date.now() + 2 * 3600e3); start.setUTCMinutes(0, 0, 0);
     const made = await write(`create event for ${territories.length} territories, ${start.toISOString()} → ${EVENT.end}`, 'POST', '/v1/appEvents', {
