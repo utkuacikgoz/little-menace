@@ -29,7 +29,7 @@ const EVENT = {
   shortDescription: 'Snow falls. A free hat awaits.',
   longDescription: 'Visit by 6 January for snow, cold opinions and a free Bobble Hat to keep.',
   end: '2027-01-06T23:59:00Z',
-  deepLink: 'https://littlemenace.fun/',
+  deepLink: 'littlemenace://winter',
   card: 'docs/app-store-assets/winter-event/card-1920x1080.jpg',
   details: 'docs/app-store-assets/winter-event/details-1080x1920.jpg',
 };
@@ -165,7 +165,7 @@ await step('In-app event: Snow Day', async () => {
   const existing = (await api('GET', `/v1/apps/${app.id}/appEvents?limit=50`)).data
     .find((e) => e.attributes.referenceName === EVENT.referenceName);
   let id = existing?.id;
-  if (existing) console.log(`  exists (${existing.attributes.eventState})`);
+  if (existing) console.log(`  exists (${existing.attributes.eventState}), deep link ${existing.attributes.deepLink}`);
   if (existing?.attributes.eventState === 'DRAFT') {
     // Review needs a deep link and a start in the future; a draft keeps whatever it was created with.
     const sched = existing.attributes.territorySchedules ?? [];
