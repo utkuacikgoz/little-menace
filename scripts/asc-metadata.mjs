@@ -33,6 +33,7 @@ const EVENT = {
   card: 'docs/app-store-assets/winter-event/card-1920x1080.jpg',
   details: 'docs/app-store-assets/winter-event/details-1080x1920.jpg',
 };
+const LINK_SINCE = '1.0.6'; // first version that registers littlemenace://
 
 const b64 = (x) => Buffer.from(x).toString('base64url');
 function token() {
@@ -166,8 +167,16 @@ await step('In-app event: Snow Day', async () => {
     .find((e) => e.attributes.referenceName === EVENT.referenceName);
   let id = existing?.id;
   if (existing) console.log(`  exists (${existing.attributes.eventState}), deep link ${existing.attributes.deepLink}`);
-  if (existing && existing.attributes.eventState !== 'DRAFT' && existing.attributes.deepLink !== EVENT.deepLink)
-    console.log(`  note: deep link is ${existing.attributes.deepLink}; change it in App Store Connect once a build with ${EVENT.deepLink} is live`);
+  if (existing && existing.attributes.eventState !== 'DRAFT' && existing.attributes.deepLink !== EVENT.deepLink) {
+    // The app link only works once a build that registers it (1.0.6) is live.
+    const ok = live && live.attributes.versionString.localeCompare(LINK_SINCE, undefined, { numeric: true }) >= 0;
+    if (!ok) console.log(`  note: deep link stays ${existing.attributes.deepLink} until ${LINK_SINCE} is live`);
+    else {
+      await write(`switch deep link to ${EVENT.deepLink}`, 'PATCH', `/v1/appEvents/${existing.id}`,
+        { type: 'appEvents', id: existing.id, attributes: { deepLink: EVENT.deepLink } });
+      if (APPLY) console.log(`  event state now: ${(await api('GET', `/v1/appEvents/${existing.id}`)).data.attributes.eventState}`);
+    }
+  }
   if (existing?.attributes.eventState === 'DRAFT') {
     // Review needs a deep link and a start in the future; a draft keeps whatever it was created with.
     const sched = existing.attributes.territorySchedules ?? [];
@@ -249,7 +258,8 @@ if (SUBMIT_BUILD && editable && !failures) {
 if (SUBMIT_EVENT) {
   await step('Submit the Snow Day event on its own', async () => {
     const ev = (await api('GET', `/v1/apps/${app.id}/appEvents?limit=50`)).data.find((e) => e.attributes.referenceName === EVENT.referenceName);
-    if (!ev || ev.attributes.eventState !== 'DRAFT') return console.log(`  event state: ${ev?.attributes.eventState}, nothing to do`);
+    const settled = ['WAITING_FOR_REVIEW', 'IN_REVIEW', 'ACCEPTED', 'APPROVED', 'PUBLISHED', 'PAST', 'ARCHIVED'];
+    if (!ev || settled.includes(ev.attributes.eventState)) return console.log(`  event state: ${ev?.attributes.eventState}, nothing to submit`);
     const sub = (await api('GET', `/v1/reviewSubmissions?filter[app]=${app.id}&filter[platform]=IOS&filter[state]=READY_FOR_REVIEW`)).data[0]
       ?? (await write('open a review submission', 'POST', '/v1/reviewSubmissions', {
         type: 'reviewSubmissions', attributes: { platform: 'IOS' }, relationships: { app: { data: { type: 'apps', id: app.id } } },
