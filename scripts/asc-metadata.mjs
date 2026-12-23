@@ -24,7 +24,10 @@ LOCALES['fr-CA'] = LOCALES['fr-FR'];
 const URLS = { supportUrl: 'https://littlemenace.fun/support', marketingUrl: 'https://littlemenace.fun' };
 
 const EVENT = {
-  referenceName: 'Winter 2026',
+  referenceName: 'Winter 2026 (app link)',
+  // The first copy linked to the website, and a published event's link can't change.
+  // It ends early once this one is approved.
+  replaces: 'Winter 2026',
   name: 'Snow Day at Little Menace',
   shortDescription: 'Snow falls. A free hat awaits.',
   longDescription: 'Visit by 6 January for snow, cold opinions and a free Bobble Hat to keep.',
@@ -166,6 +169,15 @@ await step('In-app event: Snow Day', async () => {
   const existing = (await api('GET', `/v1/apps/${app.id}/appEvents?limit=50`)).data
     .find((e) => e.attributes.referenceName === EVENT.referenceName);
   let id = existing?.id;
+  const old = (await api('GET', `/v1/apps/${app.id}/appEvents?limit=50`)).data.find((e) => e.attributes.referenceName === EVENT.replaces);
+  const ready = ['ACCEPTED', 'APPROVED', 'PUBLISHED'];
+  if (old && existing && ready.includes(existing.attributes.eventState) && (old.attributes.territorySchedules ?? []).some((t) => new Date(t.eventEnd) > new Date(Date.now() + 3600e3))) {
+    // End the old copy when the new one starts, so the store shows one Snow Day.
+    const start = existing.attributes.territorySchedules?.[0]?.eventStart;
+    const end = new Date(Math.max(Date.now() + 2 * 3600e3, start ? Date.parse(start) : 0)).toISOString();
+    await write(`end "${EVENT.replaces}" at ${end}`, 'PATCH', `/v1/appEvents/${old.id}`, { type: 'appEvents', id: old.id, attributes: {
+      territorySchedules: old.attributes.territorySchedules.map((t) => ({ ...t, eventEnd: end })) } });
+  } else if (old) console.log(`  "${EVENT.replaces}" stays until "${EVENT.referenceName}" is approved (now ${existing?.attributes.eventState ?? 'not created'})`);
   if (existing) console.log(`  exists (${existing.attributes.eventState}), deep link ${existing.attributes.deepLink}`);
   if (existing && existing.attributes.eventState !== 'DRAFT' && existing.attributes.deepLink !== EVENT.deepLink) {
     // The app link only works once a build that registers it (1.0.6) is live.
