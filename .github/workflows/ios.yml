@@ -1,12 +1,23 @@
 name: iOS build
 
-# PRs and pushes to main run the quick checks: core tests, a build and the in-app unit tests (a few minutes).
-# The slow UI tests run only alongside a TestFlight build (testflight.yml calls this with ui-tests).
-# A manual run takes screenshots only (no tests).
+# Mac minutes cost 10x Linux minutes, so Mac jobs run only where they catch something:
+# - PRs that touch the app run the quick checks: core tests, a build and the in-app unit tests.
+#   Docs, website and script-only PRs run nothing. Main is not rebuilt after a merge (the PR already was).
+# - The UI tests run only alongside a TestFlight build (testflight.yml calls this with ui-tests), in one job,
+#   so the app is built once.
+# - A manual run takes screenshots only (no tests).
 on:
-  push:
-    branches: [main]
   pull_request:
+    paths:
+      - "App/**"
+      - "Shared/**"
+      - "Widgets/**"
+      - "MenaceCore/**"
+      - "LittleMenaceTests/**"
+      - "LittleMenaceUITests/**"
+      - "LittleMenace.xcodeproj/**"
+      - "Config/**"
+      - ".github/workflows/ios.yml"
   workflow_call:
     inputs:
       ui-tests:
@@ -31,7 +42,7 @@ permissions:
 jobs:
   core:
     name: Core tests
-    if: github.event_name == 'push' || github.event_name == 'pull_request'
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     container: swift:6.2 # the Swift in Xcode 26.3, which builds the shipping app
     timeout-minutes: 10
@@ -40,14 +51,10 @@ jobs:
       - run: swift test --package-path MenaceCore
 
   app-tests:
-    name: UI tests (${{ matrix.shard }}/3)
+    name: UI tests
     if: inputs.ui-tests
     runs-on: macos-15
-    timeout-minutes: 25
-    strategy:
-      fail-fast: false
-      matrix:
-        shard: [0, 1, 2]
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v7
       - name: Use Xcode 26
@@ -62,14 +69,9 @@ jobs:
       - name: Test
         run: |
           set -o pipefail
-          # UI tests are dealt round-robin across the shards; shard 0 also runs the StoreKit unit tests.
-          ARGS=()
-          i=0
-          for t in $(grep -oE 'func test[A-Za-z0-9_]+' LittleMenaceUITests/LittleMenaceUITests.swift | cut -d' ' -f2); do
-            if [ $((i % 3)) -eq ${{ matrix.shard }} ]; then ARGS+=("-only-testing:LittleMenaceUITests/LittleMenaceUITests/$t"); fi
-            i=$((i + 1))
-          done
-          if [ ${{ matrix.shard }} -eq 0 ]; then ARGS+=("-only-testing:LittleMenaceTests"); fi
+          # One job builds once and runs every UI test plus the StoreKit unit tests
+          # (three parallel shards were faster but built the app three times).
+          ARGS=(-only-testing:LittleMenaceUITests -only-testing:LittleMenaceTests)
           # Runner images differ: prefer an iPhone 16 Pro Max, else the newest Pro Max, else any iPhone.
           SIM=$(xcrun simctl list devices available -j | python3 -c '
           import json, sys
@@ -85,8 +87,8 @@ jobs:
 
   quick:
     name: Build and unit tests
-    # Every PR and push to main: the app and widget compile, and the in-app unit tests pass (StoreKit, app settings).
-    if: github.event_name == 'push' || github.event_name == 'pull_request'
+    # Every PR that touches the app: the app and widget compile, and the in-app unit tests pass (StoreKit, app settings).
+    if: github.event_name == 'pull_request'
     runs-on: macos-15
     timeout-minutes: 20
     steps:
