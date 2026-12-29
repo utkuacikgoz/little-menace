@@ -288,9 +288,13 @@ struct HomeView: View {
             // Above the head, never under the top bar.
             return max(center.y - petSize * 0.65 - half, topBarBottom + gap + half)
         }
-        // Below the gremlin (under the puddle's "tap to clean" when there is one), never into the buttons.
-        let top = model.state.mess ? center.y + petSize * 0.58 + 46 + 18 : center.y + petSize * 0.61
-        return min(top + half, bottomTop - gap - half)
+        // Below the gremlin, never into the buttons (the puddle's "tap to clean" makes way).
+        return min(center.y + petSize * 0.61 + half, bottomTop - gap - half)
+    }
+
+    /// The speech bubble sits below the gremlin while the mischief chip holds the spot above.
+    private var bubbleBelow: Bool {
+        model.bubble != nil && model.pendingMischief != nil && !model.showNamePrompt && !model.showReminderOffer
     }
 
     static func rubberBand(_ t: CGSize, limit: CGFloat) -> CGSize {
@@ -344,10 +348,13 @@ struct HomeView: View {
                 .position(spot)
                 .accessibilityLabel("Puddle")
                 .accessibilityHint("Double tap to clean it up")
-            CleanChip(text: L("tap to clean"))
-                .allowsHitTesting(false)
-                .accessibilityHidden(true) // the puddle button already says it
-                .position(x: spot.x, y: spot.y + 46)
+            // The label steps aside when the speech bubble, a card or the game picker needs the room.
+            if !bubbleBelow && spot.y + 46 + 18 < bottomTop - 6 {
+                CleanChip(text: L("tap to clean"))
+                    .allowsHitTesting(false)
+                    .accessibilityHidden(true) // the puddle button already says it
+                    .position(x: spot.x, y: spot.y + 46)
+            }
         }
     }
 
@@ -468,6 +475,8 @@ struct HomeView: View {
             HStack(spacing: 8) {
                 Image(systemName: event.prop)
                 Text("Up to something…")
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
             }
             .font(.system(.headline, design: .rounded).weight(.heavy))
             .foregroundStyle(Ink.body)
@@ -513,6 +522,7 @@ private struct PlayPicker: View {
         .overlay(alignment: .topTrailing) {
             Text("NEW")
                 .font(.system(size: badgeSize, weight: .black, design: .rounded))
+                .fixedSize()
                 .foregroundStyle(.white)
                 .padding(.horizontal, 6).padding(.vertical, 3)
                 .background(Color(hex: 0xFF3B7F), in: Capsule())

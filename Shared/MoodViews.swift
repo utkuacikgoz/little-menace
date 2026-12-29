@@ -19,6 +19,8 @@ struct MoodMeter: View {
             .frame(width: 90, height: 10)
             Text(mood == .furious ? L("Pet to calm") : mood.label)
                 .font(.system(.subheadline, design: .rounded).weight(.heavy))
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
                 .foregroundStyle(Ink.eye)
         }
         .dynamicTypeSize(...DynamicTypeSize.xxLarge)

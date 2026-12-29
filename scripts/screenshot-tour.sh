@@ -14,7 +14,7 @@ boot() { xcrun simctl boot "$1" || true; xcrun simctl bootstatus "$1" -b >/dev/n
 shot() { # udid name [launch args...]; every shot starts from a fresh gremlin
   local U=$1 N=$2; shift 2
   xcrun simctl launch --terminate-running-process "$U" $BID -LMReset YES "$@" >/dev/null
-  sleep 3
+  sleep 6 # Intel simulators relaunch slowly, longest after a language change
   xcrun simctl io "$U" screenshot "$OUT/$N.png" >/dev/null 2>&1
 }
 
