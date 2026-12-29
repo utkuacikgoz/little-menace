@@ -21,6 +21,10 @@ on:
         type: boolean
         default: false
 
+# Reads the repository only; App Store Connect is reached with the API key, not the GitHub token.
+permissions:
+  contents: read
+
 jobs:
   listing:
     runs-on: ubuntu-latest
