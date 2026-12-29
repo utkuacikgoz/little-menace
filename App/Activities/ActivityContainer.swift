@@ -31,12 +31,19 @@ struct ActivityContainer: View {
             if result == nil {
                 // A one-line hint at the top while a round is on.
                 VStack {
+                    // Level with the close button and clear of it, so it stays off the gremlin on small phones.
                     Text(hint)
                         .font(.system(.subheadline, design: .rounded).weight(.heavy))
+                        .dynamicTypeSize(...DynamicTypeSize.xxLarge)
+                        .multilineTextAlignment(.center)
+                        .lineLimit(2)
+                        .minimumScaleFactor(0.8)
                         .foregroundStyle(Ink.eye)
                         .padding(.horizontal, 14).padding(.vertical, 8)
                         .background(Ink.body.opacity(0.85), in: Capsule())
-                        .padding(.top, 70)
+                        .frame(minHeight: 48)
+                        .padding(.horizontal, 72)
+                        .padding(.top, 16)
                     Spacer()
                 }
                 .allowsHitTesting(false)

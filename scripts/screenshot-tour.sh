@@ -56,11 +56,30 @@ elif [ "$PART" = new ]; then
     local S=$1 N=$2; shift 2
     for V in A B C D; do shot "$PM" "v-$N-$V" -LMVariant "$S$V" "$@"; done
   }
-  # Translation check: the busiest screens in German (longest text) and Japanese (widest glyphs).
-  for L in de ja; do
-    for S in home dialogue namePrompt playPicker wardrobe stamps points settings mischiefSheet share; do
-      shot "$PM" "l10n-$L-$S" -LMScreen "$S" -AppleLanguages "($L)" -AppleLocale "$L"
-    done
+  # Overlap check: the busiest home screens (score row, temper gauge, mischief chip, bubble, puddle),
+  # in English and German, on the biggest and smallest phones, at normal and the largest allowed text.
+  busy() { # udid prefix [launch args...]
+    local U=$1 P=$2; shift 2
+    shot "$U" "$P-1-mischief-angry" -LMScreen mischief -LMDebt 24 -LMLoss 3 -LMTemper 45 -LMLine "gentle. or not at all." "$@"
+    shot "$U" "$P-2-mischief-mess" -LMScreen mischief -LMMess YES -LMTemper 80 -LMLine "my alibi is adorable." "$@"
+    shot "$U" "$P-3-angry-line" -LMScreen annoyed -LMDelta 12 -LMTemper 45 "$@"
+    shot "$U" "$P-4-furious" -LMScreen furious -LMDebt 24 "$@"
+    shot "$U" "$P-5-play-picker" -LMScreen playPicker -LMMess YES -LMTemper 45 -LMLine "pick one. quickly." "$@"
+    shot "$U" "$P-6-name-prompt" -LMScreen namePrompt -LMTemper 45 -LMLine "who are you again?" "$@"
+    shot "$U" "$P-7-snack-toss" -LMScreen snackToss "$@"
+    shot "$U" "$P-8-sock-tug" -LMScreen sockTug -LMFreeze YES "$@"
+  }
+  for U in "$PM" SE; do
+    if [ "$U" = SE ]; then
+      xcrun simctl shutdown "$PM"
+      U=$(udid "iPhone SE (3rd generation)"); [ -n "$U" ] || break
+      boot "$U"; N=se
+    else N=pm; fi
+    xcrun simctl ui "$U" content_size large
+    busy "$U" "$N-en"
+    busy "$U" "$N-de" -AppleLanguages "(de)" -AppleLocale de
+    xcrun simctl ui "$U" content_size extra-extra-extra-large
+    busy "$U" "$N-xxxl"
   done
 elif [ "$PART" = a ]; then
   shot "$PM" 01-home -LMScreen home

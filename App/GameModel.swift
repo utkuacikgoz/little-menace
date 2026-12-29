@@ -749,6 +749,10 @@ final class GameModel {
         // `-LMDebt 24` shows a score of −24 (a leading minus would read as a flag).
         let debt = UserDefaults.standard.integer(forKey: "LMDebt")
         if debt > 0 { game.state.points.total = -debt }
+        // Overlap checks: `-LMTemper 40` shows the temper gauge, `-LMLine "…"` a speech bubble, `-LMMess YES` the puddle.
+        let temper = UserDefaults.standard.double(forKey: "LMTemper")
+        if temper > 0 { game.state.temper = min(Tuning.temperMax, temper) }
+        if UserDefaults.standard.bool(forKey: "LMMess") { game.state.mess = true }
         switch screen {
         case "asleep": _ = game.sleep(now: Date())
         case "grumpy":
@@ -830,6 +834,7 @@ final class GameModel {
             return .settings
         default: break
         }
+        if let line = UserDefaults.standard.string(forKey: "LMLine") { showLine(line, duration: 30) }
         if let kind = ActivityKind(rawValue: screen) { startActivity(kind) }
         return HomeSheet(rawValue: screen)
     }
