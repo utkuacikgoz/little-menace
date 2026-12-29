@@ -118,8 +118,9 @@ jobs:
   screenshots:
     name: Screenshots (${{ matrix.part }})
     if: github.event_name == 'workflow_dispatch' && inputs.tour != ''
-    runs-on: macos-15
-    timeout-minutes: 20
+    # Intel: same price as Apple-chip Macs and usually free when those are full (Dec 2026: queued for hours).
+    runs-on: macos-15-intel
+    timeout-minutes: 45
     strategy:
       matrix:
         part: ${{ fromJSON(inputs.tour == 'store' && '["store"]' || inputs.tour == 'new' && '["new"]' || '["a","b"]') }}
