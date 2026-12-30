@@ -20,7 +20,7 @@ struct ShareCardView: View {
         else { scoreCard }
     }
 
-    private var scoreCard: some View {
+    @ViewBuilder private var scoreCard: some View {
         let palette = ThemePalette.forID(state.wardrobe.theme)
         ZStack {
             palette.day
