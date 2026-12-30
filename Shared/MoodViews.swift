@@ -9,19 +9,11 @@ struct MoodMeter: View {
     private static let steps = [Color(hex: 0xFFD166), Color(hex: 0xFF8A3D), Color(hex: 0xFF3B3B)]
 
     var body: some View {
-        HStack(spacing: 8) {
-            Image(systemName: "flame.fill").foregroundStyle(Self.steps[max(0, mood.rawValue - 1)])
-            ZStack(alignment: .leading) {
-                Capsule().fill(.white.opacity(0.22))
-                Capsule().fill(LinearGradient(colors: Self.steps, startPoint: .leading, endPoint: .trailing))
-                    .frame(width: 90 * min(1, temper / Tuning.temperMax))
-            }
-            .frame(width: 90, height: 10)
-            Text(mood == .furious ? L("Pet to calm") : mood.label)
-                .font(.system(.subheadline, design: .rounded).weight(.heavy))
-                .lineLimit(1)
-                .minimumScaleFactor(0.7)
-                .foregroundStyle(Ink.eye)
+        // Long labels (German) on small phones get the room from a shorter bar, not an ellipsis.
+        ViewThatFits(in: .horizontal) {
+            row(bar: 90)
+            row(bar: 54)
+            row(bar: 30)
         }
         .dynamicTypeSize(...DynamicTypeSize.xxLarge)
         .padding(.horizontal, 12).padding(.vertical, 6)
@@ -29,6 +21,23 @@ struct MoodMeter: View {
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(LF("Mood: %@", mood.label))
         .accessibilityHint(mood == .furious ? L("Pet it to calm it down") : "")
+    }
+
+    private func row(bar: CGFloat) -> some View {
+        HStack(spacing: 8) {
+            Image(systemName: "flame.fill").foregroundStyle(Self.steps[max(0, mood.rawValue - 1)])
+            ZStack(alignment: .leading) {
+                Capsule().fill(.white.opacity(0.22))
+                Capsule().fill(LinearGradient(colors: Self.steps, startPoint: .leading, endPoint: .trailing))
+                    .frame(width: bar * min(1, temper / Tuning.temperMax))
+            }
+            .frame(width: bar, height: 10)
+            Text(mood == .furious ? L("Pet to calm") : mood.label)
+                .font(.system(.subheadline, design: .rounded).weight(.heavy))
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
+                .foregroundStyle(Ink.eye)
+        }
     }
 }
 
