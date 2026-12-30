@@ -22,8 +22,9 @@ concurrency:
 
 jobs:
   upload:
-    runs-on: macos-15
-    timeout-minutes: 45
+    # Intel, like the other Mac jobs: same price, and free when Apple-chip Macs are full.
+    runs-on: macos-15-intel
+    timeout-minutes: 70
     env:
       APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
       ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}

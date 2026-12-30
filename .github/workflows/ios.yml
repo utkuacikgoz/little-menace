@@ -53,8 +53,9 @@ jobs:
   app-tests:
     name: UI tests
     if: inputs.ui-tests
-    runs-on: macos-15
-    timeout-minutes: 50
+    # Intel: same price as Apple-chip Macs, and free when those are full (they were for hours in Dec 2026).
+    runs-on: macos-15-intel
+    timeout-minutes: 80
     steps:
       - uses: actions/checkout@v7
       - name: Use Xcode 26
@@ -89,8 +90,8 @@ jobs:
     name: Build and unit tests
     # Every PR that touches the app: the app and widget compile, and the in-app unit tests pass (StoreKit, app settings).
     if: github.event_name == 'pull_request'
-    runs-on: macos-15
-    timeout-minutes: 20
+    runs-on: macos-15-intel
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v7
       - name: Use Xcode 26
@@ -118,7 +119,6 @@ jobs:
   screenshots:
     name: Screenshots (${{ matrix.part }})
     if: github.event_name == 'workflow_dispatch' && inputs.tour != ''
-    # Intel: same price as Apple-chip Macs and usually free when those are full (Dec 2026: queued for hours).
     runs-on: macos-15-intel
     timeout-minutes: 45
     strategy:
