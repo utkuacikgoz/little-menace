@@ -30,6 +30,11 @@ struct HomeView: View {
     /// Snack being dragged from the feed button, in the home coordinate space.
     @State private var snackAt: CGPoint?
     @State private var snackEaten = false
+    // Measured in the "home" space, so the bubble and the mischief chip never sit on the top bar or the buttons.
+    @State private var topBarBottom: CGFloat = 160
+    @State private var bottomTop: CGFloat = 10_000
+    @State private var bubbleHeight: CGFloat = 44
+    @State private var chipHeight: CGFloat = 44
 
     var body: some View {
         @Bindable var model = model
@@ -72,7 +77,8 @@ struct HomeView: View {
                     SpeechBubble(text: bubble.text)
                         .accessibilityIdentifier("pet-dialogue")
                         .frame(maxWidth: geo.size.width - 64)
-                        .position(x: center.x, y: model.pendingMischief == nil ? max(center.y - petSize * 0.72, topClear + 10) : min(center.y + petSize * 0.68, geo.size.height - 180))
+                        .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { bubbleHeight = $0 }
+                        .position(x: center.x, y: bubbleY(petSize: petSize, center: center))
                         .transition(.opacity)
                         .id(bubble.id)
                 }
@@ -88,7 +94,10 @@ struct HomeView: View {
 
                 if let event = model.pendingMischief {
                     mischiefProp(event)
-                        .position(x: center.x, y: max(center.y - petSize * 0.85, topClear))
+                        .frame(maxWidth: geo.size.width - 140)
+                        .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { chipHeight = $0 }
+                        // Under the top bar, clear of the bob (8 pt up), and above the head when there's room.
+                        .position(x: center.x, y: max(center.y - petSize * 0.85, topBarBottom + 20 + chipHeight / 2))
                 }
 
                 if let snackAt {
@@ -101,11 +110,15 @@ struct HomeView: View {
 
                 VStack {
                     topBar
+                        .onGeometryChange(for: CGFloat.self) { $0.frame(in: .named("home")).maxY } action: { topBarBottom = $0 }
                     Spacer()
-                    // The play picker opens in the same spot, so the cards step aside while it's open.
-                    if model.showNamePrompt && !showPlay { NamePrompt() }
-                    else if model.showReminderOffer && !showPlay { ReminderOffer() }
-                    controls(mouth: mouth)
+                    VStack {
+                        // The play picker opens in the same spot, so the cards step aside while it's open.
+                        if model.showNamePrompt && !showPlay { NamePrompt() }
+                        else if model.showReminderOffer && !showPlay { ReminderOffer() }
+                        controls(mouth: mouth)
+                    }
+                    .onGeometryChange(for: CGFloat.self) { $0.frame(in: .named("home")).minY } action: { bottomTop = $0 }
                 }
                 .padding(.horizontal, 16)
                 .padding(.bottom, 8)
@@ -267,12 +280,21 @@ struct HomeView: View {
         return parts.joined(separator: ", ")
     }
 
-    /// Centre line for things placed under the scoreboard at the top.
-    static let belowScore: CGFloat = 116
+    /// Where the speech bubble's centre goes. Measured, not guessed: the top bar grows with the
+    /// day's score row, the temper gauge and the text size, and the bottom with cards and the play picker.
+    private func bubbleY(petSize: CGFloat, center: CGPoint) -> CGFloat {
+        let half = bubbleHeight / 2, gap: CGFloat = 12
+        if model.pendingMischief == nil {
+            // Above the head, never under the top bar.
+            return max(center.y - petSize * 0.65 - half, topBarBottom + gap + half)
+        }
+        // Below the gremlin, never into the buttons (the puddle's "tap to clean" makes way).
+        return min(center.y + petSize * 0.61 + half, bottomTop - gap - half)
+    }
 
-    /// The first free height under the top bar: lower while the temper gauge sits under the score.
-    private var topClear: CGFloat {
-        model.state.mood > .calm && !model.state.isAsleep ? Self.belowScore + 42 : Self.belowScore
+    /// The speech bubble sits below the gremlin while the mischief chip holds the spot above.
+    private var bubbleBelow: Bool {
+        model.bubble != nil && model.pendingMischief != nil && !model.showNamePrompt && !model.showReminderOffer
     }
 
     static func rubberBand(_ t: CGSize, limit: CGFloat) -> CGSize {
@@ -294,6 +316,8 @@ struct HomeView: View {
                         .transition(.scale.combined(with: .opacity))
                 }
             }
+            // Keeps clear of the menu button on both sides, so it stays centred.
+            .padding(.horizontal, 56)
             HStack {
                 Spacer()
                 menu
@@ -324,10 +348,13 @@ struct HomeView: View {
                 .position(spot)
                 .accessibilityLabel("Puddle")
                 .accessibilityHint("Double tap to clean it up")
-            CleanChip(text: L("tap to clean"))
-                .allowsHitTesting(false)
-                .accessibilityHidden(true) // the puddle button already says it
-                .position(x: spot.x, y: spot.y + 46)
+            // The label steps aside when the speech bubble, a card or the game picker needs the room.
+            if !bubbleBelow && spot.y + 46 + 18 < bottomTop - 6 {
+                CleanChip(text: L("tap to clean"))
+                    .allowsHitTesting(false)
+                    .accessibilityHidden(true) // the puddle button already says it
+                    .position(x: spot.x, y: spot.y + 46)
+            }
         }
     }
 
@@ -448,6 +475,8 @@ struct HomeView: View {
             HStack(spacing: 8) {
                 Image(systemName: event.prop)
                 Text("Up to something…")
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
             }
             .font(.system(.headline, design: .rounded).weight(.heavy))
             .foregroundStyle(Ink.body)
@@ -493,6 +522,7 @@ private struct PlayPicker: View {
         .overlay(alignment: .topTrailing) {
             Text("NEW")
                 .font(.system(size: badgeSize, weight: .black, design: .rounded))
+                .fixedSize()
                 .foregroundStyle(.white)
                 .padding(.horizontal, 6).padding(.vertical, 3)
                 .background(Color(hex: 0xFF3B7F), in: Capsule())
