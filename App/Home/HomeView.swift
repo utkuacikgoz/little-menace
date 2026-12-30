@@ -92,8 +92,8 @@ struct HomeView: View {
                         .accessibilityHidden(true)
                 }
 
-                // Back after a long absence: one tap shares its grudge (options S37B–D).
-                if let away = model.grudge, Variant.on("S37D"), !model.state.isAsleep {
+                // Back after a long absence: a stamp across the gremlin, and one tap shares its grudge.
+                if let away = model.grudge, !model.state.isAsleep {
                     GrudgeStamp(away: away) { sheet = .share }
                         .position(x: center.x + petSize * 0.22, y: center.y + petSize * 0.3)
                 }
@@ -122,8 +122,6 @@ struct HomeView: View {
                         // The play picker opens in the same spot, so the cards step aside while it's open.
                         if model.showNamePrompt && !showPlay { NamePrompt() }
                         else if model.showReminderOffer && !showPlay { ReminderOffer() }
-                        else if let away = model.grudge, !showPlay, Variant.on("S37C") { GrudgeBanner(away: away) { sheet = .share } }
-                        else if model.grudge != nil, !showPlay, Variant.on("S37B") { GrudgeChip { sheet = .share } }
                         controls(mouth: mouth)
                     }
                     .onGeometryChange(for: CGFloat.self) { $0.frame(in: .named("home")).minY } action: { bottomTop = $0 }

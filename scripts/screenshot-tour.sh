@@ -56,10 +56,21 @@ elif [ "$PART" = new ]; then
     local S=$1 N=$2; shift 2
     for V in A B C D; do shot "$PM" "v-$N-$V" -LMVariant "$S$V" "$@"; done
   }
-  # Grudge share: S37 how home offers it after 52 hours away, S38 the card it shares.
-  # Re-shoot of the two that missed (a launch that lost its arguments, a frame before the bubble).
-  shot "$PM" v-grudge-home-C -LMVariant S37C -LMScreen home -LMAway 52 -LMNeeds 15,40,20
-  shot "$PM" v-grudge-card-B -LMVariant S38B -LMScreen share -LMAway 52
+  # Grudge share as shipped: the stamp after 52 hours away, and the receipt it shares,
+  # in English, German (longest) and Japanese, on the biggest and smallest phones.
+  for L in en de ja; do
+    shot "$PM" "grudge-home-$L" -LMScreen home -LMAway 52 -LMNeeds 15,40,20 -AppleLanguages "($L)" -AppleLocale "$L"
+    shot "$PM" "grudge-card-$L" -LMScreen share -LMAway 52 -AppleLanguages "($L)" -AppleLocale "$L"
+  done
+  xcrun simctl shutdown "$PM"
+  SE=$(udid "iPhone SE (3rd generation)")
+  if [ -n "$SE" ]; then
+    boot "$SE"
+    for L in en de; do
+      shot "$SE" "se-grudge-home-$L" -LMScreen home -LMAway 52 -LMNeeds 15,40,20 -AppleLanguages "($L)" -AppleLocale "$L"
+      shot "$SE" "se-grudge-card-$L" -LMScreen share -LMAway 52 -AppleLanguages "($L)" -AppleLocale "$L"
+    done
+  fi
 elif [ "$PART" = a ]; then
   shot "$PM" 01-home -LMScreen home
   shot "$PM" 02-name-prompt -LMScreen namePrompt

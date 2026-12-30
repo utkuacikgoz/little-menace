@@ -14,10 +14,7 @@ struct ShareCardView: View {
     var grudge: TimeInterval? = nil
 
     var body: some View {
-        if let grudge, Variant.on("S38B") { GrudgeCard(state: state, away: grudge, time: time) }
-        else if let grudge, Variant.on("S38C") { GrudgeReceipt(state: state, away: grudge, time: time) }
-        else if let grudge, Variant.on("S38D") { MissingPoster(state: state, away: grudge, time: time) }
-        else { scoreCard }
+        if let grudge { GrudgeReceipt(state: state, away: grudge, time: time) } else { scoreCard }
     }
 
     @ViewBuilder private var scoreCard: some View {
