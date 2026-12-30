@@ -79,6 +79,11 @@ final class GameModel {
     /// The winter event is on (15 December to 6 January).
     var isWinter: Bool { game.days.isWinter(now) }
 
+    /// How long the player was just away, once it's long enough to hold a grudge over. Cleared once shared.
+    private(set) var grudge: TimeInterval?
+    func clearGrudge() { grudge = nil }
+    static let grudgeAfter: TimeInterval = 8 * 3600
+
 
     init() {
         L10n.install()
@@ -161,6 +166,8 @@ final class GameModel {
         NSTimeZone.resetSystemTimeZone()
         game.days = Self.clock()
         now = Date()
+        let away = now.timeIntervalSince(game.state.lastSimulated)
+        if away >= Self.grudgeAfter { grudge = away }
         handle(game.tick(now: now))
         if game.state.pendingWake {
             game.acknowledgeWake()
@@ -749,6 +756,9 @@ final class GameModel {
         // `-LMDebt 24` shows a score of −24 (a leading minus would read as a flag).
         let debt = UserDefaults.standard.integer(forKey: "LMDebt")
         if debt > 0 { game.state.points.total = -debt }
+        // `-LMAway 52`: just back after 52 hours away (the grudge share).
+        let awayHours = UserDefaults.standard.double(forKey: "LMAway")
+        if awayHours > 0 { grudge = awayHours * 3600 }
         // Overlap checks: `-LMTemper 40` shows the temper gauge, `-LMLine "…"` a speech bubble, `-LMMess YES` the puddle.
         let temper = UserDefaults.standard.double(forKey: "LMTemper")
         if temper > 0 { game.state.temper = min(Tuning.temperMax, temper) }

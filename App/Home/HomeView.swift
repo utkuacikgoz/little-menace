@@ -92,6 +92,12 @@ struct HomeView: View {
                         .accessibilityHidden(true)
                 }
 
+                // Back after a long absence: one tap shares its grudge (options S37B–D).
+                if let away = model.grudge, Variant.on("S37D"), !model.state.isAsleep {
+                    GrudgeStamp(away: away) { sheet = .share }
+                        .position(x: center.x + petSize * 0.22, y: center.y + petSize * 0.3)
+                }
+
                 if let event = model.pendingMischief {
                     mischiefProp(event)
                         .frame(maxWidth: geo.size.width - 140)
@@ -116,6 +122,8 @@ struct HomeView: View {
                         // The play picker opens in the same spot, so the cards step aside while it's open.
                         if model.showNamePrompt && !showPlay { NamePrompt() }
                         else if model.showReminderOffer && !showPlay { ReminderOffer() }
+                        else if let away = model.grudge, !showPlay, Variant.on("S37C") { GrudgeBanner(away: away) { sheet = .share } }
+                        else if model.grudge != nil, !showPlay, Variant.on("S37B") { GrudgeChip { sheet = .share } }
                         controls(mouth: mouth)
                     }
                     .onGeometryChange(for: CGFloat.self) { $0.frame(in: .named("home")).minY } action: { bottomTop = $0 }
@@ -147,7 +155,10 @@ struct HomeView: View {
                 if !covered { model.cancelSpecial() }
             }
             .onChange(of: model.activity) { _, _ in snackAt = nil }
-            .onChange(of: sheet) { _, _ in snackAt = nil }
+            .onChange(of: sheet) { old, _ in
+                snackAt = nil
+                if old == .share { model.clearGrudge() }
+            }
             .onChange(of: stretch) { _, value in
                 // Gesture cancelled or released: eyes return to the player.
                 if value == .zero { model.endAttention() }
