@@ -57,8 +57,9 @@ elif [ "$PART" = new ]; then
     for V in A B C D; do shot "$PM" "v-$N-$V" -LMVariant "$S$V" "$@"; done
   }
   # Grudge share: S37 how home offers it after 52 hours away, S38 the card it shares.
-  abcd S37 grudge-home -LMScreen home -LMAway 52 -LMNeeds 15,40,20
-  abcd S38 grudge-card -LMScreen share -LMAway 52
+  # Re-shoot of the two that missed (a launch that lost its arguments, a frame before the bubble).
+  shot "$PM" v-grudge-home-C -LMVariant S37C -LMScreen home -LMAway 52 -LMNeeds 15,40,20
+  shot "$PM" v-grudge-card-B -LMVariant S38B -LMScreen share -LMAway 52
 elif [ "$PART" = a ]; then
   shot "$PM" 01-home -LMScreen home
   shot "$PM" 02-name-prompt -LMScreen namePrompt
