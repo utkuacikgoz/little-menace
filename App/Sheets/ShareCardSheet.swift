@@ -10,8 +10,14 @@ struct ShareCardView: View {
     var line: String? = nil
     /// A moment on the timeline, for one frame of the moving card.
     var time: Double? = nil
+    /// Just back after this long away: the card is about the grudge instead.
+    var grudge: TimeInterval? = nil
 
     var body: some View {
+        if let grudge { GrudgeReceipt(state: state, away: grudge, time: time) } else { scoreCard }
+    }
+
+    @ViewBuilder private var scoreCard: some View {
         let palette = ThemePalette.forID(state.wardrobe.theme)
         ZStack {
             palette.day
@@ -93,7 +99,7 @@ struct ShareCardSheet: View {
             let pose = cardPose
             TimelineView(.animation(minimumInterval: 1 / 30)) { ctx in
                 ShareCardView(state: model.state, pose: pose, line: line,
-                              time: ctx.date.timeIntervalSinceReferenceDate.truncatingRemainder(dividingBy: 4))
+                              time: ctx.date.timeIntervalSinceReferenceDate.truncatingRemainder(dividingBy: 4), grudge: model.grudge)
                     .clipShape(RoundedRectangle(cornerRadius: 24, style: .continuous))
                     .shadow(color: .black.opacity(0.15), radius: 10, y: 4)
                     // Bottom corner, clear of the speech bubble, which can be wide in other languages.
@@ -152,10 +158,10 @@ struct ShareCardSheet: View {
     }
 
     private func makeVideo() async {
-        let pose = cardPose, state = model.state, line = line
+        let pose = cardPose, state = model.state, line = line, grudge = model.grudge
         do {
             video = try await CardVideo.make(size: CGSize(width: 360, height: 450)) { t in
-                ShareCardView(state: state, pose: pose, line: line, time: t)
+                ShareCardView(state: state, pose: pose, line: line, time: t, grudge: grudge)
             }
         } catch {
             failed = true

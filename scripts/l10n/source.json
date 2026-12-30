@@ -492,6 +492,10 @@
     "context" : "Gremlin speech bubble (context: hungry). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
   },
   {
+    "key" : "Apologies",
+    "context" : "GrudgeShare."
+  },
+  {
     "key" : "Argyle Sock",
     "context" : "Wardrobe item name: sock for the Sock Tug game. Short (shown under a 60 pt swatch)."
   },
@@ -1172,6 +1176,10 @@
     "context" : "Points history row: why the score changed. Short."
   },
   {
+    "key" : "FORGIVEN",
+    "context" : "GrudgeShare."
+  },
+  {
     "key" : "Found %@ under a cushion. It was not pleased.",
     "context" : "Result screen after a mini-game. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
   },
@@ -1326,6 +1334,10 @@
   {
     "key" : "grr. hi.",
     "context" : "Gremlin speech bubble (reaction: grumpyWake). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
+  },
+  {
+    "key" : "GRUDGE RECEIPT",
+    "context" : "GrudgeShare."
   },
   {
     "key" : "Guard the door",
@@ -1740,6 +1752,14 @@
     "context" : "Gremlin speech bubble (reaction: idle). Its own voice: small, smug, playful; mostly lowercase. bubble ≤32"
   },
   {
+    "key" : "IGNORED",
+    "context" : "GrudgeShare."
+  },
+  {
+    "key" : "Ignored for %@. Share",
+    "context" : "GrudgeShare. Placeholders: %@ = text filled in by the app. Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
+  },
+  {
     "key" : "important paper. now confetti",
     "context" : "Diary fragment for the mischief line “Important paper. Now confetti.”: lowercase, mid-sentence (joined into a list of what happened that day; the first letter is capitalised in code)."
   },
@@ -1822,6 +1842,10 @@
   {
     "key" : "Keep coming back.",
     "context" : "Discovery not found yet: a cryptic nudge in the gremlin's voice. Enough to chase, not the answer."
+  },
+  {
+    "key" : "keep this receipt. it will.",
+    "context" : "GrudgeShare."
   },
   {
     "key" : "Known for: “%@”",
@@ -2236,6 +2260,10 @@
     "context" : "Wardrobe item name: hat. Short (shown under a 60 pt swatch)."
   },
   {
+    "key" : "NO",
+    "context" : "GrudgeShare."
+  },
+  {
     "key" : "No collection purchases to restore.",
     "context" : "Midnight Snack collection screen."
   },
@@ -2542,6 +2570,10 @@
   {
     "key" : "Pets make it happy. Try the chin, ears, belly and tail: one is today's favourite. Drag to squish, hold for a sly grin. Too many, too fast, and it gets annoyed.",
     "context" : "First-run guide."
+  },
+  {
+    "key" : "Pets owed",
+    "context" : "GrudgeShare."
   },
   {
     "key" : "Petted",
@@ -2968,6 +3000,10 @@
     "context" : "notification: daily reminder body. Placeholders: %@ = the gremlin's name (or 'Your gremlin'). Keep them all; reorder with the numbered form (%1$@, %2$lld) if needed."
   },
   {
+    "key" : "Snacks owed",
+    "context" : "GrudgeShare."
+  },
+  {
     "key" : "Snacks refused",
     "context" : "Diary sheet / rap sheet card."
   },
@@ -3130,6 +3166,10 @@
   {
     "key" : "Tap to pet",
     "context" : "First-run guide."
+  },
+  {
+    "key" : "tap to share",
+    "context" : "GrudgeShare. button label. short."
   },
   {
     "key" : "Tap to toss the snack",
@@ -3362,6 +3402,10 @@
   {
     "key" : "Time",
     "context" : "Settings: label of the reminder time picker. Short."
+  },
+  {
+    "key" : "Time ignored",
+    "context" : "GrudgeShare."
   },
   {
     "key" : "tiny inspection underway.",

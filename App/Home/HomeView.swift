@@ -92,6 +92,12 @@ struct HomeView: View {
                         .accessibilityHidden(true)
                 }
 
+                // Back after a long absence: a stamp across the gremlin, and one tap shares its grudge.
+                if let away = model.grudge, !model.state.isAsleep {
+                    GrudgeStamp(away: away) { sheet = .share }
+                        .position(x: center.x + petSize * 0.22, y: center.y + petSize * 0.3)
+                }
+
                 if let event = model.pendingMischief {
                     mischiefProp(event)
                         .frame(maxWidth: geo.size.width - 140)
@@ -147,7 +153,10 @@ struct HomeView: View {
                 if !covered { model.cancelSpecial() }
             }
             .onChange(of: model.activity) { _, _ in snackAt = nil }
-            .onChange(of: sheet) { _, _ in snackAt = nil }
+            .onChange(of: sheet) { old, _ in
+                snackAt = nil
+                if old == .share { model.clearGrudge() }
+            }
             .onChange(of: stretch) { _, value in
                 // Gesture cancelled or released: eyes return to the player.
                 if value == .zero { model.endAttention() }
