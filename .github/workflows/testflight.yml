@@ -22,9 +22,10 @@ concurrency:
 
 jobs:
   upload:
-    # Intel, like the other Mac jobs: same price, and free when Apple-chip Macs are full.
-    runs-on: macos-15-intel
-    timeout-minutes: 70
+    # Apple chip: on Intel runners Xcode's cloud signing finds a development certificate "for this machine"
+    # left by an earlier run, without its private key, and refuses to sign (build 24).
+    runs-on: macos-15
+    timeout-minutes: 45
     env:
       APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
       ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
