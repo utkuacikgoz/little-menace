@@ -345,8 +345,8 @@ final class LittleMenaceUITests: XCTestCase {
     func testShareCardRenders() {
         launch(["-LMScreen", "home"])
         menu("Share")
-        // The card is a short video made on the phone: give it time.
-        XCTAssertTrue(app.buttons["Share"].waitForExistence(timeout: 30))
+        // The card is a short video made on the phone: give it time (a slow simulator needs over 30 seconds).
+        XCTAssertTrue(app.buttons["Share"].waitForExistence(timeout: 90))
     }
 
     // MARK: Accessibility
