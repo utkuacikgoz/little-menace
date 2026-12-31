@@ -4,3 +4,11 @@ DerivedData/
 .build/
 .swiftpm/
 *.xcuserstate
+
+# Keys and local secrets never belong in the repo.
+.env
+.env.*
+*.p8
+*.p12
+*.pem
+*.mobileprovision
