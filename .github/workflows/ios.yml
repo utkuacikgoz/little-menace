@@ -53,9 +53,9 @@ jobs:
   app-tests:
     name: UI tests
     if: inputs.ui-tests
-    # Intel: same price as Apple-chip Macs, and free when those are full (they were for hours in Dec 2026).
-    runs-on: macos-15-intel
-    timeout-minutes: 80
+    # Apple chip: the Intel simulator is too slow for these (accessibility audits time out, menus lag).
+    runs-on: macos-15
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v7
       - name: Use Xcode 26
