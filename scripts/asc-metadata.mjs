@@ -12,7 +12,7 @@ const EN = {
   subtitle: 'Virtual Pet & Cozy Mini Games',
   keywords: 'gremlin,cute,kawaii,monster,creature,dress up,care,feed,widget,offline,cat,kitty,animal,digital',
   promotionalText: "Winter is here: it snows in your gremlin's room until 6 January, and your first visit brings a free Bobble Hat.",
-  whatsNew: 'Small improvements. Winter is still on until 6 January.',
+  whatsNew: 'Leave it alone too long and it holds a grudge: tap the IGNORED stamp to share the receipt. Also fixed: overlapping text on small screens and with large text.',
   description: fs.readFileSync(new URL('../docs/store-description.txt', import.meta.url), 'utf8').trim(),
 };
 const MX = { ...EN, keywords: 'chibi,fluffy,friend,buddy,critter,cuddle,adopt,squishy,blob,tiny,funny,silly,toy,retro,90s,y2k' };
